@@ -344,6 +344,19 @@ input[dir="ltr"]{text-align:left}
 .field-err{color:#ff9d8a;font-size:.92rem;margin-top:6px;display:none}
 form .btn{width:100%}
 .form-note{color:var(--faint);font-size:.9rem;text-align:center}
+.consent-row{display:grid;grid-template-columns:22px 1fr;gap:10px 12px;align-items:start;
+  background:var(--bg);border:1px solid var(--line-soft);border-radius:12px;padding:12px 14px}
+.consent-row input[type="checkbox"]{appearance:none;-webkit-appearance:none;width:22px;height:22px;min-height:22px;
+  margin:2px 0 0;padding:0;border:1.5px solid var(--gold);border-radius:6px;background:var(--navy);
+  cursor:pointer;flex:none;display:grid;place-items:center}
+.consent-row input[type="checkbox"]::after{content:"";width:6px;height:11px;border:solid var(--navy);
+  border-width:0 2.5px 2.5px 0;transform:rotate(45deg) scale(0);margin-top:-2px}
+.consent-row input[type="checkbox"]:checked{background:linear-gradient(180deg,var(--gold-2),var(--gold));border-color:var(--gold)}
+.consent-row input[type="checkbox"]:checked::after{transform:rotate(45deg) scale(1)}
+.consent-row input[type="checkbox"]:focus{outline:2px solid var(--gold);outline-offset:2px;border-color:var(--gold)}
+.consent-row input[type="checkbox"][aria-invalid="true"]{outline:2px solid #ff9d8a;outline-offset:2px;border-color:#ff9d8a}
+.consent-row label{display:block;margin:0;font-weight:600;font-size:.95rem;color:var(--ink);line-height:1.45;cursor:pointer}
+.consent-row .field-err{grid-column:1 / -1;margin-top:0;text-align:start}
 
 .faq{max-width:820px}
 .faq details{border-top:1px solid var(--line-soft)}
@@ -405,6 +418,23 @@ footer .foot-links{display:flex;flex-wrap:wrap;gap:16px;align-items:center}
 .privacy-dialog ul{margin:8px 0 0;padding-inline-start:1.2em}
 .privacy-dialog .btn{margin-top:18px;width:100%}
 </style>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1746700940411963');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1746700940411963&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
 </head>
 <body>
 
@@ -520,6 +550,11 @@ footer .foot-links{display:flex;flex-wrap:wrap;gap:16px;align-items:center}
             <label for="leadEmail">כתובת מייל</label>
             <input id="leadEmail" name="email" type="email" required dir="ltr" autocomplete="email" inputmode="email" placeholder="כתובת מייל" aria-describedby="e-email">
             <p class="field-err" id="e-email" data-for="leadEmail" role="alert">נא למלא כתובת מייל תקינה</p>
+          </div>
+          <div class="consent-row">
+            <input id="leadConsent" name="marketing_consent" type="checkbox" required aria-describedby="e-consent">
+            <label for="leadConsent">אני מאשר/ת קבלת עדכונים ותכנים מ־ALL IN ONE ACADEMY בוואטסאפ ובמייל (ניתן להסיר בכל עת)</label>
+            <p class="field-err" id="e-consent" data-for="leadConsent" role="alert">נא לאשר קבלת עדכונים ותכנים כדי לפתוח את השיעור</p>
           </div>
           <button class="btn" type="submit">פתחו לי את שיעור 12 בחינם</button>
           <p class="form-note">הפרטים משמשים לפתיחת השיעור ולעדכוני האקדמיה. <button class="privacy-link" type="button" data-privacy-open>מדיניות פרטיות</button></p>
@@ -993,6 +1028,24 @@ footer .foot-links{display:flex;flex-wrap:wrap;gap:16px;align-items:center}
     return /^05\d{8}$/.test(d) || /^0[2-489]\d{7}$/.test(d) || /^07\d{8}$/.test(d);
   }
   var lessonVideo = null;
+  var lesson12ViewContentFired = false;
+  function trackPixel(eventName, params){
+    try{
+      if(typeof window.fbq === 'function'){
+        if(params) window.fbq('track', eventName, params);
+        else window.fbq('track', eventName);
+      }
+    }catch(e){}
+  }
+  function trackLesson12ViewContent(){
+    if(lesson12ViewContentFired) return;
+    try{
+      if(typeof window.fbq === 'function'){
+        window.fbq('track', 'ViewContent', { content_name: 'Lesson 12 Free Trial' });
+        lesson12ViewContentFired = true;
+      }
+    }catch(e){}
+  }
   function setErr(id, bad){
     var err = document.getElementById(id);
     err.style.display = bad ? 'block' : 'none';
@@ -1055,10 +1108,12 @@ footer .foot-links{display:flex;flex-wrap:wrap;gap:16px;align-items:center}
       name ? 'השיעור פתוח, ' + name + '. צפייה נעימה!' : 'השיעור פתוח. צפייה נעימה!';
     document.getElementById('freeUnlocked').classList.add('show');
     stage.scrollIntoView({behavior:'smooth', block:'start'});
+    trackLesson12ViewContent();
   }
 
   function playLesson(){
     if(!lessonVideo) return;
+    trackLesson12ViewContent();
     var stage = document.getElementById('freeStage');
     stage.scrollIntoView({behavior:'smooth', block:'center'});
     var p = lessonVideo.play();
@@ -1071,6 +1126,7 @@ footer .foot-links{display:flex;flex-wrap:wrap;gap:16px;align-items:center}
     var nameEl = document.getElementById('f-name');
     var phoneEl = document.getElementById('f-phone');
     var emailEl = document.getElementById('leadEmail');
+    var consentEl = document.getElementById('leadConsent');
     var name = nameEl.value.trim().replace(/\s+/g, ' ');
     var phoneRaw = phoneEl.value.trim();
     var email = emailEl.value.trim();
@@ -1080,6 +1136,7 @@ footer .foot-links{display:flex;flex-wrap:wrap;gap:16px;align-items:center}
     ok = setErr('e-name', nameBad) && ok;
     ok = setErr('e-phone', !isValidIsraeliPhone(phoneRaw)) && ok;
     ok = setErr('e-email', !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) && ok;
+    ok = setErr('e-consent', !consentEl.checked) && ok;
     if(!ok){
       var firstBad = form.querySelector('[aria-invalid="true"]');
       if(firstBad) firstBad.focus({preventScroll:false});
@@ -1091,11 +1148,13 @@ footer .foot-links{display:flex;flex-wrap:wrap;gap:16px;align-items:center}
       name: name,
       phone: phone,
       email: email,
+      marketing_consent: true,
       source: 'all-in-one-academy',
       created_at: new Date().toISOString()
     };
     saveLeadLocally(lead);
     sendLeadToWebhook(lead);
+    trackPixel('Lead');
 
     var msg = 'אקדמיה\n' +
       'שם: ' + name + '\n' +
