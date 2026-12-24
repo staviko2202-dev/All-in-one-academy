@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://staviko2202-dev.github.io/All-in-one-academy/sitemap.xml
+Sitemap: https://allinonegroup.co.il/sitemap.xml
