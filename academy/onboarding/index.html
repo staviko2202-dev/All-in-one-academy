@@ -1,0 +1,747 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="robots" content="noindex">
+<meta name="description" content="לפני שמתחילים את קורס המכירות של ALL IN ONE ACADEMY: עונים על כמה שאלות קצרות ומקבלים תוכנית עבודה אישית ל־4 שבועות ומכתב אישי מסתיו נחמיאס.">
+<link rel="icon" href="data:,">
+<title>לפני שמתחילים · תוכנית עבודה אישית | ALL IN ONE ACADEMY</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#070d1a; --bg2:#0b1425; --panel:#101c31; --panel2:#14233d;
+  --line:rgba(212,162,74,.28); --line-soft:rgba(255,255,255,.09);
+  --gold:#d4a24a; --gold-2:#e8c07a; --ink:#f4f6fb; --muted:#a9b4c8; --faint:#71809a; --radius:18px;}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Heebo",system-ui,sans-serif;line-height:1.65}
+a{color:inherit}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+h1,h2,h3{line-height:1.18;margin:0;font-weight:900}
+p{margin:0}
+.gold{color:var(--gold-2)}
+section{padding:40px 0 64px}
+.sec-head{max-width:760px;margin-bottom:30px}
+.sec-head h2{font-size:clamp(1.8rem,5.4vw,2.7rem)}
+.sec-head p{color:var(--muted);font-size:1.08rem;margin-top:12px}
+.hero-kicker{color:var(--gold);font-weight:800;font-size:1rem;margin-bottom:10px}
+.topbar{position:sticky;top:0;z-index:20;background:rgba(7,13,26,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line-soft)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.brand{font-weight:900;letter-spacing:.14em;font-size:.95rem;direction:ltr;text-align:left}
+.brand small{display:block;letter-spacing:.42em;font-weight:500;color:var(--gold);font-size:.62rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--gold);color:#171106;
+  font-weight:800;text-decoration:none;border:0;border-radius:999px;padding:14px 30px;font-size:1.05rem;cursor:pointer;
+  font-family:inherit;min-height:52px;transition:background .15s}
+.btn:hover{background:var(--gold-2)}
+.btn.small{padding:9px 22px;min-height:44px;font-size:.98rem}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn.ghost:hover{border-color:var(--gold);color:var(--gold-2)}
+footer{border-top:1px solid var(--line-soft);padding:28px 0;color:var(--muted);text-align:center}
+footer a{color:var(--gold);font-weight:700;text-decoration:none}
+
+/* AIO-ONBOARDING v1 — styles (scoped to #onboardingSection, uses the academy theme tokens) */
+#onboardingSection{scroll-margin-top:76px;background:linear-gradient(180deg,var(--bg),var(--bg2));border-block:1px solid var(--line-soft)}
+#onboardingSection .ob-card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:22px 18px;box-shadow:0 18px 50px rgba(0,0,0,.28)}
+@media(min-width:760px){#onboardingSection .ob-card{padding:34px 36px}}
+#onboardingSection .ob-field{border:0;margin:0 0 26px;padding:0;min-width:0}
+#onboardingSection .ob-field legend,#onboardingSection .ob-label{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.08rem;padding:0;margin-bottom:12px;color:var(--ink)}
+#onboardingSection .ob-num{flex:none;width:28px;height:28px;border-radius:50%;background:rgba(212,162,74,.16);color:var(--gold-2);display:grid;place-items:center;font-size:.9rem;font-weight:900}
+#onboardingSection .ob-input{width:100%;min-height:54px;border-radius:14px;border:1px solid var(--line-soft);background:var(--bg2);color:var(--ink);font:inherit;font-size:1.05rem;padding:12px 16px}
+#onboardingSection .ob-input:focus{outline:2px solid var(--gold);outline-offset:1px;border-color:var(--gold)}
+#onboardingSection .ob-opts{display:grid;gap:10px}
+@media(min-width:760px){#onboardingSection .ob-opts.two{grid-template-columns:1fr 1fr}#onboardingSection .ob-opts.three{grid-template-columns:1fr 1fr}}
+#onboardingSection .ob-opt{position:relative;display:flex;align-items:center;gap:12px;min-height:58px;padding:12px 16px;border-radius:14px;border:1px solid var(--line-soft);background:var(--panel2);cursor:pointer;transition:border-color .15s,background .15s;-webkit-tap-highlight-color:transparent}
+#onboardingSection .ob-opt:hover{border-color:var(--line)}
+#onboardingSection .ob-opt input{position:absolute;opacity:0;width:1px;height:1px;margin:0;pointer-events:none}
+#onboardingSection .ob-dot{flex:none;width:22px;height:22px;border-radius:50%;border:2px solid var(--faint);display:grid;place-items:center}
+#onboardingSection .ob-dot::after{content:"";width:10px;height:10px;border-radius:50%;background:var(--gold);transform:scale(0);transition:transform .12s}
+#onboardingSection .ob-txt{display:block}
+#onboardingSection .ob-txt b{display:block;font-weight:700;font-size:1rem;line-height:1.35}
+#onboardingSection .ob-txt small{display:block;color:var(--muted);font-size:.88rem;margin-top:2px}
+#onboardingSection .ob-opt:has(input:checked){border-color:var(--gold);background:rgba(212,162,74,.12)}
+#onboardingSection .ob-opt:has(input:checked) .ob-dot{border-color:var(--gold)}
+#onboardingSection .ob-opt:has(input:checked) .ob-dot::after{transform:scale(1)}
+#onboardingSection .ob-opt:has(input:focus-visible){outline:2px solid var(--gold-2);outline-offset:2px}
+#onboardingSection .ob-err{display:none;color:#ffb4a8;font-size:.92rem;margin-top:8px;font-weight:600}
+#onboardingSection .ob-invalid .ob-err{display:block}
+#onboardingSection .ob-invalid .ob-input{border-color:#ffb4a8}
+#onboardingSection .ob-hp{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
+#onboardingSection .ob-submit{width:100%}
+@media(min-width:760px){#onboardingSection .ob-submit{width:auto}}
+#onboardingSection .ob-note{color:var(--faint);font-size:.9rem;margin-top:12px}
+#onboardingSection [hidden]{display:none!important}
+
+/* result */
+#onboardingSection .ob-result-head{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-bottom:18px}
+#onboardingSection .ob-badge{display:inline-block;background:var(--gold);color:#171106;font-weight:900;border-radius:999px;padding:6px 16px;font-size:.95rem}
+#onboardingSection .ob-chips{display:flex;flex-wrap:wrap;gap:8px}
+#onboardingSection .ob-chip{border:1px solid var(--line);color:var(--gold-2);border-radius:999px;padding:4px 12px;font-size:.88rem;font-weight:600}
+#onboardingSection .ob-track-name{font-size:clamp(1.5rem,4.6vw,2.1rem);margin-bottom:8px}
+#onboardingSection .ob-focus{color:var(--muted);margin-bottom:22px}
+#onboardingSection .ob-focus b{color:var(--ink)}
+#onboardingSection .ob-h{font-size:1.25rem;margin:26px 0 12px;color:var(--gold-2)}
+#onboardingSection .ob-weeks{display:grid;gap:12px}
+@media(min-width:860px){#onboardingSection .ob-weeks{grid-template-columns:1fr 1fr}}
+#onboardingSection .ob-week{background:var(--panel2);border:1px solid var(--line-soft);border-radius:14px;padding:16px 18px}
+#onboardingSection .ob-week h4{margin:0 0 8px;font-size:1.05rem;font-weight:800}
+#onboardingSection .ob-week h4 span{color:var(--gold);margin-inline-end:6px}
+#onboardingSection .ob-week ul,#onboardingSection .ob-list{margin:0;padding-inline-start:20px;color:var(--muted)}
+#onboardingSection .ob-week li,#onboardingSection .ob-list li{margin:4px 0}
+#onboardingSection .ob-lessons{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+#onboardingSection .ob-lessons li{display:flex;gap:12px;align-items:flex-start;background:var(--panel2);border:1px solid var(--line-soft);border-radius:12px;padding:10px 14px}
+#onboardingSection .ob-lessons .n{flex:none;color:var(--gold);font-weight:900;min-width:2em}
+#onboardingSection .ob-lessons .free{color:#171106;background:var(--gold);border-radius:999px;font-size:.78rem;font-weight:800;padding:1px 9px;margin-inline-start:6px;white-space:nowrap}
+#onboardingSection .ob-kpis{list-style:none;margin:0;padding:0;display:grid;gap:10px;counter-reset:k}
+@media(min-width:760px){#onboardingSection .ob-kpis{grid-template-columns:repeat(3,1fr)}}
+#onboardingSection .ob-kpis li{counter-increment:k;background:var(--panel2);border:1px solid var(--line);border-radius:14px;padding:14px 16px;color:var(--muted)}
+#onboardingSection .ob-kpis li::before{content:"KPI " counter(k);display:block;color:var(--gold);font-weight:900;font-size:.85rem;letter-spacing:.06em;direction:ltr;text-align:right}
+#onboardingSection .ob-letter{margin-top:28px;background:linear-gradient(180deg,#14233d,#101c31);border:1px solid var(--gold);border-radius:var(--radius);padding:22px 18px;position:relative}
+@media(min-width:760px){#onboardingSection .ob-letter{padding:32px 36px}}
+#onboardingSection .ob-letter h3{font-size:1.35rem;margin-bottom:14px}
+#onboardingSection .ob-letter p{margin:0 0 12px;color:var(--ink)}
+#onboardingSection .ob-letter ol{margin:0 0 12px;padding-inline-start:22px}
+#onboardingSection .ob-letter li{margin:6px 0}
+#onboardingSection .ob-sign{margin-top:16px;color:var(--gold-2);font-weight:800}
+#onboardingSection .ob-sign small{display:block;color:var(--muted);font-weight:500}
+#onboardingSection .ob-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+#onboardingSection .ob-actions .btn{flex:1 1 auto}
+#onboardingSection .ob-toast{position:fixed;left:50%;top:calc(76px + env(safe-area-inset-top,0px));bottom:auto;transform:translateX(-50%) translateY(-20px);background:var(--gold);color:#171106;font-weight:800;border-radius:999px;padding:10px 22px;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:60;max-width:calc(100vw - 32px);text-align:center}
+#onboardingSection .ob-toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+@media(min-width:860px){#onboardingSection .ob-toast{top:84px}}
+
+@media print{
+  body{background:#fff!important;color:#111!important;padding:0!important}
+  body *{visibility:hidden!important}
+  #onboardingSection .ob-result,#onboardingSection .ob-result *{visibility:visible!important}
+  #onboardingSection .ob-result{position:absolute;inset-inline-start:0;top:0;width:100%;background:#fff!important;color:#111!important;border:0!important;box-shadow:none!important;padding:0!important}
+  #onboardingSection .ob-result *{color:#111!important;background:transparent!important;border-color:#bbb!important;box-shadow:none!important}
+  #onboardingSection .ob-badge{border:1.5px solid #111!important}
+  #onboardingSection .ob-actions,#onboardingSection .ob-toast{display:none!important}
+  #onboardingSection .ob-week,#onboardingSection .ob-letter{break-inside:avoid}
+}
+</style>
+<!-- AIO-TRACKING v1 START: unified UTM/click-id attribution + Meta Pixel helper (no-op while META_PIXEL_ID is empty) -->
+<script>
+/* ALL IN ONE — unified tracking (AIO-TRACKING v1). Identical on all 4 core sites.
+   Go-live config (ONLY after Stav's explicit approval), placed BEFORE this block:
+     <script>
+       window.AIO_CONFIG = { META_PIXEL_ID: '1234567890', LEAD_WEBHOOK_URL: 'https://hook.eu1.make.com/...' };
+     <\/script>
+   - META_PIXEL_ID empty  -> nothing loads, no network calls, no console output.
+   - LEAD_WEBHOOK_URL set -> overrides the site's own *_LEAD_WEBHOOK_URL constant (https:// only). */
+(function(){
+  'use strict';
+  if(window.AIO_TRACKING_V1) return;
+  var VENTURE = 'academy';
+  var cfg = window.AIO_CONFIG = window.AIO_CONFIG || {};
+  if(typeof cfg.META_PIXEL_ID !== 'string') cfg.META_PIXEL_ID = (typeof window.META_PIXEL_ID === 'string' ? window.META_PIXEL_ID : '');
+  if(typeof window.META_PIXEL_ID !== 'string') window.META_PIXEL_ID = cfg.META_PIXEL_ID;
+  cfg.VENTURE = cfg.VENTURE || VENTURE;
+
+  /* ---------- 1. Attribution: capture on load, persist in sessionStorage (aio_utm_v1) ---------- */
+  var STORE_KEY = 'aio_utm_v1';
+  var PARAMS = ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid','gclid'];
+  function readStore(){ try{ var v = JSON.parse(sessionStorage.getItem(STORE_KEY) || 'null'); return (v && typeof v === 'object') ? v : null; }catch(e){ return null; } }
+  function writeStore(v){ try{ sessionStorage.setItem(STORE_KEY, JSON.stringify(v)); }catch(e){} }
+  function capture(){
+    var stored = readStore() || {};
+    var p; try{ p = new URLSearchParams(window.location.search); }catch(e){ p = {get:function(){return null;}}; }
+    var fresh = false, i, k, val;
+    for(i=0;i<PARAMS.length;i++){ if(p.get(PARAMS[i])) fresh = true; }
+    var out = {};
+    for(i=0;i<PARAMS.length;i++){
+      k = PARAMS[i]; val = p.get(k) || '';
+      /* new campaign click (any param present) replaces the old set; otherwise keep first touch of this session */
+      out[k] = fresh ? String(val).slice(0,500) : (stored[k] || '');
+    }
+    out.referrer = stored.referrer || document.referrer || '';
+    out.landing_url = stored.landing_url || String(location.href).split('#')[0];
+    writeStore(out);
+    return out;
+  }
+  var attribution = capture();
+  window.aioGetAttribution = function(){
+    var s = readStore() || attribution, o = {}, keys = PARAMS.concat(['referrer','landing_url']);
+    for(var i=0;i<keys.length;i++) o[keys[i]] = s[keys[i]] || '';
+    return o;
+  };
+
+  /* ---------- 2. Merge attribution into every lead payload (JSON.stringify of a lead object) ---------- */
+  function looksLikeLead(v){
+    if(!v || typeof v !== 'object' || Array.isArray(v)) return false;
+    if(Object.prototype.toString.call(v) !== '[object Object]') return false;
+    var hasContact = ('phone' in v) || ('full_name' in v) || ('email' in v);
+    var hasLeadMeta = ('venture' in v) || ('form_id' in v) || ('source' in v);
+    return hasContact && hasLeadMeta;
+  }
+  function israelTime(d){
+    try{ return d.toLocaleString('he-IL', {timeZone:'Asia/Jerusalem'}); }catch(e){ return d.toString(); }
+  }
+  function enrichLead(lead){
+    try{
+      var a = window.aioGetAttribution(), i, k;
+      for(i=0;i<PARAMS.length;i++){ k = PARAMS[i]; if(lead[k] === undefined || lead[k] === null || lead[k] === '') lead[k] = a[k]; }
+      if(!lead.referrer) lead.referrer = a.referrer;
+      if(!lead.landing_url) lead.landing_url = a.landing_url;
+      if(!lead.venture) lead.venture = VENTURE;
+      if(!lead.full_name && lead.name) lead.full_name = lead.name;
+      if(!lead.name && lead.full_name) lead.name = lead.full_name;
+      if(!lead.page) lead.page = String(location.href).split('#')[0];
+      if(!lead.timestamp_il) lead.timestamp_il = lead.timestampLocal || israelTime(new Date());
+      if(!lead.timestampLocal) lead.timestampLocal = lead.timestamp_il;
+    }catch(e){}
+    return lead;
+  }
+  window.aioEnrichLead = enrichLead;
+  var nativeStringify = JSON.stringify;
+  try{
+    JSON.stringify = function(value, replacer, space){
+      try{
+        if(looksLikeLead(value)) value = enrichLead(value);
+        else if(Array.isArray(value)){ for(var i=0;i<value.length;i++){ if(looksLikeLead(value[i])) enrichLead(value[i]); } }
+      }catch(e){}
+      return nativeStringify.call(JSON, value, replacer, space);
+    };
+  }catch(e){}
+
+  /* Optional single go-live constant: AIO_CONFIG.LEAD_WEBHOOK_URL overrides the per-site constant */
+  try{
+    var hook = cfg.LEAD_WEBHOOK_URL;
+    if(typeof hook === 'string' && /^https:\/\//.test(hook)){
+      var siteVar = {academy:'ACADEMY_LEAD_WEBHOOK_URL', motors:'MOTORS_LEAD_WEBHOOK_URL', electric:'ELECTRIC_LEAD_WEBHOOK_URL', realestate:'REALESTATE_LEAD_WEBHOOK_URL'}[VENTURE];
+      if(siteVar) window[siteVar] = hook;
+    }
+  }catch(e){}
+
+  /* ---------- 3. Meta Pixel helper (safe no-op when META_PIXEL_ID is empty) ---------- */
+  var pixelLoaded = false;
+  function pixelId(){
+    var id = (window.AIO_CONFIG && window.AIO_CONFIG.META_PIXEL_ID) || window.META_PIXEL_ID || '';
+    id = String(id).trim();
+    return /^\d{5,20}$/.test(id) ? id : '';
+  }
+  function loadPixel(id){
+    if(pixelLoaded) return;
+    pixelLoaded = true;
+    if(!window.fbq){
+      var n = window.fbq = function(){ n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); };
+      if(!window._fbq) window._fbq = n;
+      n.push = n; n.loaded = true; n.version = '2.0'; n.queue = [];
+      var t = document.createElement('script'); t.async = true; t.src = 'https://connect.facebook.net/en_US/fbevents.js';
+      var s = document.getElementsByTagName('script')[0];
+      if(s && s.parentNode) s.parentNode.insertBefore(t, s); else (document.head || document.documentElement).appendChild(t);
+    }
+    window.fbq('init', id);
+    window.fbq('track', 'PageView');
+  }
+  window.aioTrack = function(eventName, params){
+    try{
+      var id = pixelId();
+      if(!id || !eventName) return false;
+      loadPixel(id);
+      if(typeof window.fbq === 'function') window.fbq('track', String(eventName), params || {});
+      return true;
+    }catch(e){ return false; }
+  };
+  try{ var pid0 = pixelId(); if(pid0) loadPixel(pid0); }catch(e){} /* loads pixel + one PageView, only when configured */
+
+  /* Lead: fired once per successful submit (a lead saved to the site's local backup right after validation) */
+  var LEAD_KEYS = {academy_lesson12_leads:1, aio_motors_leads:1, aio_electric_leads:1, aio_realestate_leads:1};
+  var lastLeadSig = '', lastLeadAt = 0;
+  function onLeadSaved(raw){
+    try{
+      var list = nativeStringify ? JSON.parse(raw || '[]') : [];
+      var lead = Array.isArray(list) && list.length ? list[list.length - 1] : null;
+      if(!lead || typeof lead !== 'object') lead = {};
+      if(lead.hp) return;
+      var sig = String(lead.phone || '') + '|' + String(lead.timestamp || '');
+      var now = Date.now();
+      if(sig === lastLeadSig && now - lastLeadAt < 10000) return;
+      lastLeadSig = sig; lastLeadAt = now;
+      window.aioTrack('Lead', {content_name: VENTURE, content_category: String(lead.form_id || ''), venture: VENTURE});
+    }catch(e){}
+  }
+  try{
+    var nativeSetItem = Storage.prototype.setItem;
+    Storage.prototype.setItem = function(key, value){
+      var r = nativeSetItem.apply(this, arguments);
+      try{ if(this === window.localStorage && LEAD_KEYS[key]) onLeadSaved(value); }catch(e){}
+      return r;
+    };
+  }catch(e){}
+
+  /* Contact: any WhatsApp link click */
+  document.addEventListener('click', function(ev){
+    try{
+      var t = ev.target, a = t && t.closest ? t.closest('a[href]') : null;
+      if(!a) return;
+      var href = a.getAttribute('href') || '';
+      if(/^(https?:)?\/\/(wa\.me|api\.whatsapp\.com|chat\.whatsapp\.com|wa\.link)\//i.test(href) || /^whatsapp:/i.test(href)){
+        window.aioTrack('Contact', {content_name: VENTURE, content_category: 'whatsapp', venture: VENTURE});
+      }
+    }catch(e){}
+  }, true);
+
+  window.AIO_TRACKING_V1 = true;
+})();
+</script>
+<!-- AIO-TRACKING v1 END -->
+<link rel="canonical" href="https://allinonegroup.co.il/academy/onboarding/" />
+<meta property="og:url" content="https://allinonegroup.co.il/academy/onboarding/" />
+<meta property="og:locale" content="he_IL">
+<meta property="og:site_name" content="ALL IN ONE ACADEMY">
+<meta property="og:title" content="לפני שמתחילים · תוכנית עבודה אישית | ALL IN ONE ACADEMY">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="../#free-lesson" style="text-decoration:none">ALL IN ONE<small>ACADEMY</small></a>
+    <a class="btn small ghost" href="../#free-lesson">שיעור 12 בחינם</a>
+  </div>
+</header>
+<main>
+<!-- AIO-ONBOARDING v1 START: pre-course onboarding (tailored work plan + personal letter from Stav). Local draft, no network calls while ONBOARDING_WEBHOOK_URL is blank. -->
+<section id="onboardingSection" aria-labelledby="obTitle">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="hero-kicker">לפני שמתחילים · כ־2 דקות</p>
+      <h2 id="obTitle">לפני שמתחילים: <span class="gold">התאמת תוכנית עבודה אישית ומכתב מסתיו</span></h2>
+      <p>ענו על כמה שאלות קצרות על הרקע שלכם במכירות, וקבלו מיד תוכנית עבודה אישית ל־4 שבועות ומכתב אישי מסתיו נחמיאס, מותאמים בדיוק לנקודת ההתחלה ולמטרה שלכם.</p>
+    </div>
+
+    <div class="ob-card ob-form-card" id="obFormCard">
+      <form id="preCourseOnboarding" novalidate>
+        <div class="ob-field" data-ob-field="name">
+          <label class="ob-label" for="ob-name"><span class="ob-num" aria-hidden="true">1</span>שם פרטי / שם מלא</label>
+          <input class="ob-input" id="ob-name" name="name" type="text" autocomplete="name" required maxlength="120" placeholder="איך קוראים לכם?" aria-describedby="ob-e-name">
+          <p class="ob-err" id="ob-e-name" role="alert">נא למלא שם (לפחות 2 אותיות)</p>
+        </div>
+
+        <fieldset class="ob-field" data-ob-field="experience">
+          <legend><span class="ob-num" aria-hidden="true">2</span>רקע במכירות (ניסיון)</legend>
+          <div class="ob-opts three">
+        <label class="ob-opt"><input type="radio" name="ob_experience" value="none"><span class="ob-dot" aria-hidden="true"></span><span class="ob-txt"><b>אין לי רקע במכירות בכלל</b><small>ללא ניסיון</small></span></label>
+        <label class="ob-opt"><input type="radio" name="ob_experience" value="basic"><span class="ob-dot" aria-hidden="true"></span><span class="ob-txt"><b>ניסיון בסיסי / מתחיל</b><small>עד שנה או מכירות מזדמנות</small></span></label>
+        <label class="ob-opt"><input type="radio" name="ob_experience" value="experienced"><span class="ob-dot" aria-hidden="true"></span><span class="ob-txt"><b>יש לי ניסיון במכירות</b><small>מוכר פעיל שרוצה לשדרג אחוזי סגירה והכנסה</small></span></label>
+          </div>
+          <p class="ob-err" role="alert">נא לבחור את הרקע שלך במכירות</p>
+        </fieldset>
+
+        <fieldset class="ob-field" data-ob-field="track">
+          <legend><span class="ob-num" aria-hidden="true">3</span>תחום / סוג המכירות שלך</legend>
+          <div class="ob-opts two">
+        <label class="ob-opt"><input type="radio" name="ob_track" value="scratch"><span class="ob-dot" aria-hidden="true"></span><span class="ob-txt"><b>ללא תחום עדיין — מתחיל מאפס</b></span></label>
+        <label class="ob-opt"><input type="radio" name="ob_track" value="b2b"><span class="ob-dot" aria-hidden="true"></span><span class="ob-txt"><b>מכירות B2B (עסקים לעסקים)</b></span></label>
+        <label class="ob-opt"><input type="radio" name="ob_track" value="field"><span class="ob-dot" aria-hidden="true"></span><span class="ob-txt"><b>מכירות שטח (פגישות פרונטליות)</b></span></label>
+        <label class="ob-opt"><input type="radio" name="ob_track" value="phone"><span class="ob-dot" aria-hidden="true"></span><span class="ob-txt"><b>מכירות טלפוניות / זום (Inside Sales)</b></span></label>
+        <label class="ob-opt"><input type="radio" name="ob_track" value="retail"><span class="ob-dot" aria-hidden="true"></span><span class="ob-txt"><b>מכירות בחנות / קמעונאות</b></span></label>
+        <label class="ob-opt"><input type="radio" name="ob_track" value="highticket"><span class="ob-dot" aria-hidden="true"></span><span class="ob-txt"><b>עסקאות גבוהות / נדל"ן</b></span></label>
+        <label class="ob-opt"><input type="radio" name="ob_track" value="owner"><span class="ob-dot" aria-hidden="true"></span><span class="ob-txt"><b>בעל עסק שמוכר את השירות שלו</b></span></label>
+          </div>
+          <p class="ob-err" role="alert">נא לבחור את תחום המכירות שלך</p>
+        </fieldset>
+
+        <fieldset class="ob-field" data-ob-field="goal">
+          <legend><span class="ob-num" aria-hidden="true">4</span>המטרה המרכזית שלך מהקורס</legend>
+          <div class="ob-opts two">
+        <label class="ob-opt"><input type="radio" name="ob_goal" value="enter"><span class="ob-dot" aria-hidden="true"></span><span class="ob-txt"><b>להיכנס לתחום ולהתחיל להרוויח ממכירות</b></span></label>
+        <label class="ob-opt"><input type="radio" name="ob_goal" value="close"><span class="ob-dot" aria-hidden="true"></span><span class="ob-txt"><b>להעלות אחוזי סגירה ולהתמודד עם התנגדויות</b></span></label>
+        <label class="ob-opt"><input type="radio" name="ob_goal" value="value"><span class="ob-dot" aria-hidden="true"></span><span class="ob-txt"><b>להגדיל שווי עסקה וביטחון בשיחות מכירה</b></span></label>
+        <label class="ob-opt"><input type="radio" name="ob_goal" value="system"><span class="ob-dot" aria-hidden="true"></span><span class="ob-txt"><b>לבנות שיטת מכירה מסודרת לעסק שלי</b></span></label>
+          </div>
+          <p class="ob-err" role="alert">נא לבחור את המטרה המרכזית שלך</p>
+        </fieldset>
+
+        <div class="ob-hp" aria-hidden="true"><label>אל תמלאו שדה זה<input type="text" name="ob_hp" tabindex="-1" autocomplete="off"></label></div>
+
+        <button class="btn ob-submit" type="submit">הכינו לי תוכנית עבודה אישית ומכתב מסתיו</button>
+        <p class="ob-note">התשובות נשמרות רק במכשיר שלכם, כדי שתוכלו לחזור לתוכנית ולמכתב בכל זמן. שיעור 12 נשאר פתוח לצפייה בחינם.</p>
+      </form>
+    </div>
+
+    <div class="ob-card ob-result" id="obResult" hidden aria-live="polite">
+      <div class="ob-result-head">
+        <span class="ob-badge" id="obBadge"></span>
+        <div class="ob-chips" id="obChips"></div>
+      </div>
+      <h3 class="ob-track-name" id="obTrackName"></h3>
+      <p class="ob-focus" id="obFocus"></p>
+
+      <h3 class="ob-h">תוכנית עבודה אישית ל־4 שבועות</h3>
+      <div class="ob-weeks" id="obWeeks"></div>
+
+      <h3 class="ob-h">שיעורים מומלצים למיקוד</h3>
+      <ul class="ob-lessons" id="obLessons"></ul>
+
+      <h3 class="ob-h">תרגולים יומיים (כ־15 דקות ביום)</h3>
+      <ul class="ob-list" id="obDrills"></ul>
+
+      <h3 class="ob-h">3 מדדים למעקב (KPI)</h3>
+      <ol class="ob-kpis" id="obKpis"></ol>
+
+      <article class="ob-letter" id="obLetter" aria-labelledby="obLetterTitle">
+        <h3 id="obLetterTitle">מכתב אישי מסתיו נחמיאס</h3>
+        <div id="obLetterBody"></div>
+        <p class="ob-sign">סתיו נחמיאס<small>מייסד ALL IN ONE ACADEMY</small></p>
+      </article>
+
+      <div class="ob-actions">
+        <button class="btn" type="button" id="obCopy">העתק תוכנית ומכתב</button>
+        <button class="btn ghost" type="button" id="obPrint">הדפס / שמור PDF</button>
+        <button class="btn ghost" type="button" id="obEdit">ערוך תשובות</button>
+      </div>
+    </div>
+    <div class="ob-toast" id="obToast" role="status" aria-live="polite"></div>
+  </div>
+</section>
+<!-- AIO-ONBOARDING v1 END -->
+</main>
+<footer>
+  <div class="wrap">
+    <p>ALL IN ONE ACADEMY · סתיו נחמיאס · <a href="../#free-lesson">לצפייה בשיעור 12 בחינם ←</a></p>
+  </div>
+</footer>
+<!-- AIO-ONBOARDING v1 SCRIPT START -->
+<script>
+/* Optional hook (ONLY after Stav's explicit go-live approval):
+     <script>window.ONBOARDING_WEBHOOK_URL = 'https://hook.eu1.make.com/...';<\/script>
+   Blank = safe no-op: nothing is sent anywhere, answers stay in this browser's localStorage. */
+window.ONBOARDING_WEBHOOK_URL = window.ONBOARDING_WEBHOOK_URL || '';
+(function(){
+  'use strict';
+  var root = document.getElementById('onboardingSection');
+  if(!root || root.getAttribute('data-ob-ready')) return;
+  root.setAttribute('data-ob-ready', '1');
+  var STORE = 'aio_academy_onboarding_v1';
+  var form = document.getElementById('preCourseOnboarding');
+  var formCard = document.getElementById('obFormCard');
+  var result = document.getElementById('obResult');
+
+  var LESSONS = {'01':'הצגת המוצר או השירות','02':'לתת ערך למוצר','03':'שיווק','04':'לגעת ברגש',
+    '05':'לא לפחד להקריב סטייק בשביל פרה','06':'להתגבר על התנגדויות','07':'פסיכולוגיה במכירות',
+    '08':'לא לצאת מהתודעה של הלקוח','09':'יותר שקט ללקוח, יותר כסף בשבילי','10':'ביטחון עצמי וכריזמה',
+    '11':'סדר, ארגון ופרקטיות','12':'שפה מכירתית','13':'לתת הרגשה של משפחה','14':'נוכחות ונראות',
+    '15':'אפסייל ומוצרים משלימים','16':'חיבור עם הלקוח','17':'הצבת מטרות','18':'טיפול בלידים',
+    '19':'אין במלאי','20':'לא לפחד לתת הנחות','21':'לצאת מהקופסה','22':'פעילות ברשתות החברתיות',
+    '23':'להכיר את הצורך של הלקוח','24':'הבסיס למשא ומתן','25':'קשרים בעולם העסקים והמכירות'};
+
+  var EXP = {
+    none: {label:'ללא רקע במכירות', chip:'ללא ניסיון',
+      week:'שבוע בסיס: צפו בשיעורים פעם אחת בלי לחץ, וכתבו לעצמכם 3 משפטים שאתם רוצים לאמץ.',
+      letter:'אתם מתחילים מאפס, וזה דווקא יתרון: אין לכם הרגלים ישנים לתקן. אל תנסו ללמוד הכול ביום אחד — קחו שיעור אחד, תרגלו אותו באותו יום, ורק אז תמשיכו הלאה.',
+      mind:'אל תחכו להרגיש "מוכנים". ביטחון במכירות נבנה מתוך תרגול, לא לפניו.'},
+    basic: {label:'ניסיון בסיסי / מתחיל', chip:'ניסיון בסיסי',
+      week:'שבוע חיזוק: השוו כל שיעור לשיחות שכבר עשיתם, וסמנו הרגל אחד שאתם משנים השבוע.',
+      letter:'יש לכם כבר טעימה מהתחום, וזה אומר שאתם יודעים איך מרגישה שיחת מכירה. עכשיו המטרה היא להפוך את מה שעשיתם באופן טבעי לשיטה מסודרת שאפשר לחזור עליה בכל שיחה.',
+      mind:'זהו הרגל אחד שחוזר אצלכם בשיחות ומוריד לכם סגירות, ועבדו רק עליו השבוע.'},
+    experienced: {label:'יש לי ניסיון במכירות', chip:'מוכר פעיל',
+      week:'שבוע שדרוג: בחרו 5 שיחות אחרונות, נתחו איפה הלקוח נעצר, והתאימו לזה את השיעורים של השבוע.',
+      letter:'אתם כבר מוכרים, אז לא אבזבז את הזמן שלכם על דברים שאתם כבר יודעים. השתמשו בקורס כמו במראה: בכל שיעור תשאלו את עצמכם איפה בדיוק אתם מאבדים עסקאות היום, ומה תשנו כבר בשיחה הבאה.',
+      mind:'מדדו לפני שאתם משנים: רשמו את אחוז הסגירה הנוכחי שלכם, כדי שתוכלו לראות בסוף החודש מה באמת השתפר.'}
+  };
+
+  var GOAL = {
+    enter: {label:'להיכנס לתחום ולהתחיל להרוויח ממכירות',
+      week4:'יעד לסיום: שיחת מכירה מלאה ראשונה (אמיתית או סימולציה מוקלטת) ומשוב עליה.',
+      letter:'המטרה שלכם היא להיכנס לתחום ולהתחיל להרוויח ממכירות. הדרך לשם עוברת דרך כמות של תרגול ושיחות, ולכן כדאי להתחיל לדבר עם אנשים כבר בשבוע הראשון.',
+      mind:'כל שיחה, גם כזו שלא נסגרה, היא אימון. ספרו שיחות, לא רק סגירות.'},
+    close: {label:'להעלות אחוזי סגירה ולהתמודד עם התנגדויות',
+      week4:'יעד לסיום: בנק של 5 התנגדויות נפוצות עם תשובה כתובה ומתורגלת לכל אחת.',
+      letter:'המטרה שלכם היא להעלות אחוזי סגירה ולהתמודד טוב יותר עם התנגדויות. התנגדות היא לרוב סימן שהלקוח מתעניין אבל עדיין לא בטוח — התפקיד שלכם הוא להבין מה עומד מאחוריה, לא להתווכח.',
+      mind:'כשלקוח מתנגד, קודם שאלו שאלה. רק אחר כך תענו.'},
+    value: {label:'להגדיל שווי עסקה וביטחון בשיחות מכירה',
+      week4:'יעד לסיום: הצעת "בסיסי, סטנדרטי ופרימיום" מוכנה, ותרגול של הצעת מוצר משלים בכל שיחה.',
+      letter:'המטרה שלכם היא להגדיל את שווי העסקה ואת הביטחון שלכם בשיחות. ביטחון מגיע כשיודעים בדיוק מה הערך שנותנים, ולכן כדאי להתחיל מלהסביר את הערך לפני שמדברים על מחיר.',
+      mind:'אל תורידו מחיר לפני שהצגתם ערך. ותמיד תציעו גם את האפשרות הגבוהה יותר.'},
+    system: {label:'לבנות שיטת מכירה מסודרת לעסק שלי',
+      week4:'יעד לסיום: תהליך מכירה כתוב בשלבים, מהפנייה הראשונה ועד המעקב אחרי העסקה.',
+      letter:'המטרה שלכם היא לבנות שיטת מכירה מסודרת. שיטה טובה היא כזו שאפשר לחזור עליה, למדוד ולשפר — לכן כדאי לתעד כל שלב כבר מהשיחה הראשונה.',
+      mind:'מה שלא נמדד ולא נרשם — לא משתפר. נהלו מעקב פשוט של כל פנייה.'}
+  };
+
+  var TRACKS = {
+    scratch: {badge:'מסלול יסודות', name:'מסלול יסודות והמראה מאפס',
+      focus:'לבנות בסיס יציב: שפה מכירתית, ביטחון, הבנת הצורך של הלקוח ותרגול שיחות ראשונות.',
+      weeks:[
+        ['יסודות ושפה מכירתית', ['צפייה בשיעור 12 (בחינם) ורישום 5 מילים שכדאי להחליף בשיחה','שיעור 01 — הצגת המוצר או השירות','שיעור 10 — ביטחון עצמי וכריזמה']],
+        ['להבין את הלקוח', ['שיעור 23 — להכיר את הצורך של הלקוח','שיעור 02 — לתת ערך למוצר','שיעור 04 — לגעת ברגש']],
+        ['שיחה ראשונה והתנגדויות', ['שיעור 06 — להתגבר על התנגדויות','שיעור 07 — פסיכולוגיה במכירות','שיעור 16 — חיבור עם הלקוח']],
+        ['סדר והצעד הבא', ['שיעור 11 — סדר, ארגון ופרקטיות','שיעור 17 — הצבת מטרות','סיכום אישי: מה עבד, מה לשפר, ויעד לחודש הבא']]
+      ],
+      lessons:['12','01','10','23','06','17'],
+      drills:['כל בוקר: להציג מוצר או שירות ב־30 שניות מול המראה או בהקלטה','לשאול היום אדם אחד 3 שאלות על הצורך שלו, ולהקשיב יותר מלדבר','לכתוב בסוף היום משפט אחד שלמדת ומשפט אחד שתשפר מחר'],
+      kpis:['מספר שיחות או סימולציות מכירה בשבוע','מספר שיעורים שהושלמו ותרגול שלהם באותו יום','רמת ביטחון אישית בשיחה (1–10), פעם בשבוע'],
+      letter:'בחרתם להתחיל מאפס, וזה בדיוק המקום שבו נבנים אנשי מכירות טובים. במסלול היסודות נתחיל מהבסיס: איך לדבר עם לקוח, איך להבין מה הוא באמת צריך, ואיך להציג ערך בלי להתנצל.'},
+    b2b: {badge:'מסלול B2B', name:'מסלול B2B ועסקאות ארוכות',
+      focus:'לנהל תהליך מכירה ארוך מול עסקים: אבחון צורך, כמה מקבלי החלטות, מעקב עקבי ומשא ומתן.',
+      weeks:[
+        ['אבחון צורך עסקי', ['צפייה בשיעור 12 (בחינם) והתאמת השפה לשיחה עם מנהלים','שיעור 23 — להכיר את הצורך של הלקוח','שיעור 18 — טיפול בלידים']],
+        ['ערך והחזר השקעה', ['שיעור 02 — לתת ערך למוצר','שיעור 01 — הצגת המוצר או השירות','שיעור 09 — יותר שקט ללקוח, יותר כסף בשבילי']],
+        ['התנגדויות ומשא ומתן', ['שיעור 06 — להתגבר על התנגדויות','שיעור 24 — הבסיס למשא ומתן','שיעור 20 — לא לפחד לתת הנחות']],
+        ['מעקב וקשרים ארוכי טווח', ['שיעור 08 — לא לצאת מהתודעה של הלקוח','שיעור 25 — קשרים בעולם העסקים והמכירות','שיעור 11 — סדר, ארגון ופרקטיות']]
+      ],
+      lessons:['12','23','18','02','24','25'],
+      drills:['להכין לפני כל פגישה 3 שאלות אבחון על הצורך העסקי של הלקוח','לשלוח סיכום קצר ומסודר אחרי כל שיחה עם עסק, כולל הצעד הבא','לעבור פעם ביום על רשימת הלידים ולוודא שלכל ליד פתוח יש מועד מעקב'],
+      kpis:['מספר פגישות או שיחות אבחון עם עסקים בשבוע','אחוז הלידים שקיבלו מעקב בזמן','אחוז ההצעות שהפכו לעסקה'],
+      letter:'במכירות B2B העסקה כמעט אף פעם לא נסגרת בשיחה אחת. שם מנצח מי שמבין לעומק את הצורך של העסק, יודע לדבר עם כמה מקבלי החלטות, ושומר על מעקב עקבי בלי להיעלם.'},
+    field: {badge:'מסלול שטח', name:'מסלול אלופי שטח ופגישות',
+      focus:'לנצל כל פגישה פרונטלית: נוכחות, חיבור אישי, קריאת שפת גוף וסגירה במקום.',
+      weeks:[
+        ['נוכחות ורושם ראשוני', ['צפייה בשיעור 12 (בחינם) ותרגול השפה בפגישה','שיעור 14 — נוכחות ונראות','שיעור 10 — ביטחון עצמי וכריזמה']],
+        ['חיבור ואמון בפגישה', ['שיעור 16 — חיבור עם הלקוח','שיעור 04 — לגעת ברגש','שיעור 13 — לתת הרגשה של משפחה']],
+        ['התנגדויות וסגירה בשטח', ['שיעור 06 — להתגבר על התנגדויות','שיעור 05 — לא לפחד להקריב סטייק בשביל פרה','שיעור 24 — הבסיס למשא ומתן']],
+        ['מעקב והפניות', ['שיעור 08 — לא לצאת מהתודעה של הלקוח','שיעור 25 — קשרים בעולם העסקים והמכירות','שיעור 17 — הצבת מטרות']]
+      ],
+      lessons:['12','14','16','04','06','08'],
+      drills:['לתכנן כל פגישה ב־5 דקות: מטרה, 3 שאלות ומשפט סגירה','אחרי כל פגישה לרשום מה הלקוח אמר ומה היה הרגע שבו הוא התעניין','לבקש מכל לקוח מרוצה המלצה או הפניה אחת'],
+      kpis:['מספר פגישות פרונטליות בשבוע','אחוז הפגישות שהסתיימו בסגירה או בצעד הבא מוגדר','מספר הפניות וההמלצות שהתקבלו מלקוחות'],
+      letter:'במכירות שטח אתם נמצאים מול הלקוח, וכל פרט בפגישה משפיע: איך אתם נכנסים, איך אתם מקשיבים, ואיך אתם יוצרים חיבור אמיתי. מי שיודע לבנות אמון בפגישה, יוצא ממנה עם החלטה ולא עם "אני אחשוב על זה".'},
+    phone: {badge:'מסלול טלפוניה וזום', name:'מסלול טלפוניה וזום מהיר',
+      focus:'למקסם שיחות קצרות: פתיחה חזקה, הקשבה, טיפול מהיר בהתנגדויות ומעקב שלא נותן לליד להתקרר.',
+      weeks:[
+        ['פתיחת שיחה ושפה', ['צפייה בשיעור 12 (בחינם) וכתיבת פתיח שיחה חדש','שיעור 01 — הצגת המוצר או השירות','שיעור 10 — ביטחון עצמי וכריזמה']],
+        ['לידים ואבחון מהיר', ['שיעור 18 — טיפול בלידים','שיעור 23 — להכיר את הצורך של הלקוח','שיעור 07 — פסיכולוגיה במכירות']],
+        ['התנגדויות בטלפון ובזום', ['שיעור 06 — להתגבר על התנגדויות','שיעור 09 — יותר שקט ללקוח, יותר כסף בשבילי','שיעור 15 — אפסייל ומוצרים משלימים']],
+        ['מעקב ושיפור ביצועים', ['שיעור 08 — לא לצאת מהתודעה של הלקוח','שיעור 11 — סדר, ארגון ופרקטיות','שיעור 17 — הצבת מטרות']]
+      ],
+      lessons:['12','18','23','06','09','08'],
+      drills:['להקליט שיחה או סימולציה אחת ביום (באישור הצד השני) ולהקשיב לה שוב','לתרגל את 10 השניות הראשונות של השיחה עד שהן יוצאות טבעי','לחזור באותו יום לכל ליד שביקש "תחזרו אליי"'],
+      kpis:['מספר שיחות יוצאות ביום','אחוז השיחות שהפכו לפגישה, להדגמה או לסגירה','זמן תגובה ממוצע לליד חדש'],
+      letter:'במכירות טלפוניות ובזום יש לכם מעט זמן כדי לתפוס את תשומת הלב של הלקוח. הקול, הקצב והשאלה הראשונה קובעים אם השיחה תימשך. ומי שמטפל בלידים מהר ובעקביות, סוגר יותר.'},
+    retail: {badge:'מסלול קמעונאות', name:'מסלול קמעונאות וחוויית לקוח',
+      focus:'להפוך כניסה לחנות לחוויה: קבלת פנים, הבנת הצורך, מוצרים משלימים ולקוחות שחוזרים.',
+      weeks:[
+        ['קבלת פנים והצגת מוצר', ['צפייה בשיעור 12 (בחינם) ותרגול השפה מול לקוחות בחנות','שיעור 01 — הצגת המוצר או השירות','שיעור 14 — נוכחות ונראות']],
+        ['צורך וחוויית לקוח', ['שיעור 23 — להכיר את הצורך של הלקוח','שיעור 13 — לתת הרגשה של משפחה','שיעור 16 — חיבור עם הלקוח']],
+        ['מוצרים משלימים ומצבי מלאי', ['שיעור 15 — אפסייל ומוצרים משלימים','שיעור 19 — אין במלאי','שיעור 02 — לתת ערך למוצר']],
+        ['לקוחות חוזרים', ['שיעור 08 — לא לצאת מהתודעה של הלקוח','שיעור 20 — לא לפחד לתת הנחות','שיעור 22 — פעילות ברשתות החברתיות']]
+      ],
+      lessons:['12','01','23','13','15','19'],
+      drills:['לפתוח כל שיחה עם לקוח בשאלה על הצורך שלו, לא ב"אפשר לעזור?"','להציע לכל לקוח מוצר משלים אחד שמתאים למה שבחר','לרשום בסוף המשמרת כמה לקוחות נכנסו וכמה קנו'],
+      kpis:['אחוז המבקרים שביצעו רכישה','ממוצע פריטים או שווי לקנייה','מספר לקוחות חוזרים או המלצות'],
+      letter:'בקמעונאות הלקוח מחליט מהר, ולפעמים כבר בדקות הראשונות בחנות. הדרך להשפיע היא לא ללחוץ, אלא לגרום לו להרגיש שמישהו באמת מבין מה הוא מחפש ורוצה לעזור לו.'},
+    highticket: {badge:'מסלול High-Ticket', name:'מסלול High-Ticket ונדל"ן',
+      focus:'לבנות אמון בעסקאות גדולות: הבנת צורך לעומק, הצגת ערך, סבלנות בתהליך ומשא ומתן מקצועי.',
+      weeks:[
+        ['אמון ושפה של ערך', ['צפייה בשיעור 12 (בחינם) והחלפת שפת מחיר בשפת ערך','שיעור 10 — ביטחון עצמי וכריזמה','שיעור 02 — לתת ערך למוצר']],
+        ['אבחון צורך לעומק', ['שיעור 23 — להכיר את הצורך של הלקוח','שיעור 09 — יותר שקט ללקוח, יותר כסף בשבילי','שיעור 07 — פסיכולוגיה במכירות']],
+        ['התנגדויות ומשא ומתן', ['שיעור 06 — להתגבר על התנגדויות','שיעור 24 — הבסיס למשא ומתן','שיעור 05 — לא לפחד להקריב סטייק בשביל פרה']],
+        ['ליווי העסקה וקשרים', ['שיעור 08 — לא לצאת מהתודעה של הלקוח','שיעור 13 — לתת הרגשה של משפחה','שיעור 25 — קשרים בעולם העסקים והמכירות']]
+      ],
+      lessons:['12','02','23','09','24','25'],
+      drills:['להכין לכל לקוח סיכום של הצרכים והחששות שלו לפני הפגישה הבאה','לתרגל תשובה רגועה לשאלה על מחיר, בלי להתנצל ובלי להוריד מיד','ליצור קשר יזום עם לקוח אחד בתהליך, רק כדי לעדכן ולתת ערך'],
+      kpis:['מספר פגישות איכות עם לקוחות רלוונטיים בשבוע','אחוז הלקוחות שהמשיכו לשלב הבא בתהליך','שווי עסקה ממוצע'],
+      letter:'בעסקאות גבוהות ובנדל"ן הלקוח לא קונה רק מוצר — הוא מקבל החלטה גדולה, ולכן הוא צריך לסמוך עליכם. כאן סבלנות, הקשבה ומקצועיות שוות יותר מכל טכניקת לחץ.'},
+    owner: {badge:'מסלול בעלי עסקים', name:'מסלול בעלי עסקים',
+      focus:'למכור את השירות של העסק בשיטה: הצגת ערך, תמחור בביטחון, טיפול בפניות ולקוחות שמפנים אחרים.',
+      weeks:[
+        ['להציג את השירות שלי', ['צפייה בשיעור 12 (בחינם) ובדיקת השפה שבה אתם מציגים את העסק','שיעור 01 — הצגת המוצר או השירות','שיעור 03 — שיווק']],
+        ['ערך ונראות', ['שיעור 02 — לתת ערך למוצר','שיעור 22 — פעילות ברשתות החברתיות','שיעור 21 — לצאת מהקופסה']],
+        ['פניות, מחיר והתנגדויות', ['שיעור 18 — טיפול בלידים','שיעור 06 — להתגבר על התנגדויות','שיעור 20 — לא לפחד לתת הנחות']],
+        ['שיטה ולקוחות קבועים', ['שיעור 15 — אפסייל ומוצרים משלימים','שיעור 13 — לתת הרגשה של משפחה','שיעור 11 — סדר, ארגון ופרקטיות']]
+      ],
+      lessons:['12','01','03','02','18','20'],
+      drills:['לכתוב ולתרגל הצגה של השירות שלכם ב־30 שניות','לחזור לכל פנייה שהתקבלה באותו יום','לבקש מלקוח מרוצה אחד חוות דעת או המלצה'],
+      kpis:['מספר פניות חדשות בשבוע','אחוז הפניות שהפכו ללקוחות משלמים','שווי עסקה ממוצע ומספר שירותים משלימים שנמכרו'],
+      letter:'כבעלי עסק אתם המוצר, השירות ואיש המכירות באותו זמן. הרבה בעלי עסקים טובים מפסידים עבודות לא כי השירות שלהם פחות טוב, אלא כי הם לא יודעים להציג את הערך שלו ולנהל את הפניות בצורה מסודרת.'}
+  };
+
+  function $(id){ return document.getElementById(id); }
+  function esc(s){ return String(s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+  function firstName(full){ return String(full || '').trim().split(/\s+/)[0] || ''; }
+  function checked(name){ var el = form.querySelector('input[name="' + name + '"]:checked'); return el ? el.value : ''; }
+
+  function buildPlan(a){
+    var t = TRACKS[a.track], e = EXP[a.experience], g = GOAL[a.goal];
+    var weeks = t.weeks.map(function(w, i){
+      var items = w[1].slice();
+      if(i === 0) items.push(e.week);
+      if(i === 3) items.push(g.week4);
+      return {title: 'שבוע ' + (i + 1) + ' · ' + w[0], items: items};
+    });
+    var lessons = ['12'].concat(t.lessons.filter(function(n){ return n !== '12'; }));
+    if(a.experience === 'none' && lessons.indexOf('10') < 0) lessons.splice(1, 0, '10');
+    if(a.goal === 'close' && lessons.indexOf('06') < 0) lessons.push('06');
+    if(a.goal === 'value' && lessons.indexOf('15') < 0) lessons.push('15');
+    if(a.goal === 'system' && lessons.indexOf('11') < 0) lessons.push('11');
+    lessons = lessons.slice(0, 7);
+    return {track: t, exp: e, goal: g, weeks: weeks, lessons: lessons};
+  }
+
+  function letterParagraphs(a, p){
+    var n = firstName(a.name);
+    return [
+      'היי ' + n + ',',
+      'שמח שהצטרפתם ל־ALL IN ONE ACADEMY, ותודה שעניתם על השאלות. ככה אוכל לכוון אתכם כבר מהיום הראשון.',
+      p.track.letter,
+      p.exp.letter,
+      p.goal.letter,
+      {list: [p.exp.mind, p.goal.mind, 'תתחילו משיעור 12, "שפה מכירתית", שפתוח לצפייה בחינם. זה שיעור קצר שמראה איך מילה אחת יכולה לשנות שיחה, והוא נותן טעימה אמיתית מהדרך שבה אני מלמד בקורס.']},
+      'אני מאמין בכם ובתהליך. עבדו לפי התוכנית, צעד אחרי צעד, ואני כאן בשבילכם לאורך הדרך.'
+    ];
+  }
+
+  function render(a){
+    var p = buildPlan(a);
+    $('obBadge').textContent = p.track.badge;
+    $('obTrackName').textContent = p.track.name;
+    $('obChips').innerHTML = [firstName(a.name), p.exp.chip, p.goal.label].map(function(c){ return '<span class="ob-chip">' + esc(c) + '</span>'; }).join('');
+    $('obFocus').innerHTML = '<b>' + esc(firstName(a.name)) + ', המיקוד שלכם:</b> ' + esc(p.track.focus);
+    $('obWeeks').innerHTML = p.weeks.map(function(w){
+      return '<div class="ob-week"><h4><span>◆</span>' + esc(w.title) + '</h4><ul>' + w.items.map(function(it){ return '<li>' + esc(it) + '</li>'; }).join('') + '</ul></div>';
+    }).join('');
+    $('obLessons').innerHTML = p.lessons.map(function(n){
+      return '<li><span class="n">' + n + '</span><span>שיעור ' + n + ' · ' + esc(LESSONS[n]) + (n === '12' ? '<span class="free">חינם · נקודת הפתיחה</span>' : '') + '</span></li>';
+    }).join('');
+    $('obDrills').innerHTML = p.track.drills.map(function(d){ return '<li>' + esc(d) + '</li>'; }).join('');
+    $('obKpis').innerHTML = p.track.kpis.map(function(k){ return '<li>' + esc(k) + '</li>'; }).join('');
+    $('obLetterBody').innerHTML = letterParagraphs(a, p).map(function(par){
+      if(typeof par === 'object') return '<p><b>שלושה דברים לשבוע הראשון:</b></p><ol>' + par.list.map(function(x){ return '<li>' + esc(x) + '</li>'; }).join('') + '</ol>';
+      return '<p>' + esc(par) + '</p>';
+    }).join('');
+    formCard.hidden = true;
+    result.hidden = false;
+    return p;
+  }
+
+  function plainText(a){
+    var p = buildPlan(a), out = [];
+    out.push('ALL IN ONE ACADEMY — תוכנית עבודה אישית עבור ' + a.name);
+    out.push(p.track.badge + ' | ' + p.track.name);
+    out.push('רקע: ' + p.exp.label + ' | מטרה: ' + p.goal.label);
+    out.push('המיקוד שלכם: ' + p.track.focus, '');
+    out.push('תוכנית עבודה ל־4 שבועות:');
+    p.weeks.forEach(function(w){ out.push(w.title); w.items.forEach(function(it){ out.push('  • ' + it); }); });
+    out.push('', 'שיעורים מומלצים למיקוד:');
+    p.lessons.forEach(function(n){ out.push('  ' + n + ' · ' + LESSONS[n] + (n === '12' ? ' (חינם)' : '')); });
+    out.push('', 'תרגולים יומיים:');
+    p.track.drills.forEach(function(d){ out.push('  • ' + d); });
+    out.push('', '3 מדדים למעקב:');
+    p.track.kpis.forEach(function(k, i){ out.push('  ' + (i + 1) + '. ' + k); });
+    out.push('', '──────────', 'מכתב אישי מסתיו נחמיאס', '');
+    letterParagraphs(a, p).forEach(function(par){
+      if(typeof par === 'object'){ out.push('שלושה דברים לשבוע הראשון:'); par.list.forEach(function(x, i){ out.push('  ' + (i + 1) + '. ' + x); }); }
+      else out.push(par);
+    });
+    out.push('', 'סתיו נחמיאס', 'מייסד ALL IN ONE ACADEMY');
+    return out.join('\n');
+  }
+
+  function toast(msg){
+    var t = $('obToast'); t.textContent = msg; t.classList.add('show');
+    clearTimeout(toast._t); toast._t = setTimeout(function(){ t.classList.remove('show'); }, 2600);
+  }
+  function save(a){ try{ localStorage.setItem(STORE, JSON.stringify(a)); }catch(e){} }
+  function load(){ try{ var v = JSON.parse(localStorage.getItem(STORE) || 'null'); return valid(v) ? v : null; }catch(e){ return null; } }
+  function valid(v){ return !!(v && typeof v === 'object' && typeof v.name === 'string' && v.name.trim().length >= 2 && EXP[v.experience] && TRACKS[v.track] && GOAL[v.goal]); }
+
+  function payload(a, p){
+    var lead = {
+      venture: 'academy',
+      form_id: 'preCourseOnboarding',
+      source: 'academy-precourse-onboarding',
+      name: a.name,
+      full_name: a.name,
+      experience: a.experience,
+      experience_label: EXP[a.experience].label,
+      sales_track: a.track,
+      sales_track_label: form.querySelector('input[name="ob_track"][value="' + a.track + '"]').parentNode.querySelector('b').textContent,
+      track_name: p.track.name,
+      goal: a.goal,
+      goal_label: GOAL[a.goal].label,
+      page: String(location.href).split('#')[0],
+      timestamp: new Date().toISOString(),
+      timestampLocal: (function(){ try{ return new Date().toLocaleString('he-IL', {timeZone:'Asia/Jerusalem'}); }catch(e){ return ''; } })(),
+      hp: a.hp || ''
+    };
+    if(typeof window.aioEnrichLead === 'function'){ try{ lead = window.aioEnrichLead(lead); }catch(e){} }
+    else if(typeof window.aioGetAttribution === 'function'){ try{ var at = window.aioGetAttribution(); for(var k in at){ if(lead[k] === undefined) lead[k] = at[k]; } }catch(e){} }
+    return lead;
+  }
+  function sendHook(lead){
+    var url = window.ONBOARDING_WEBHOOK_URL;
+    if(!url || typeof url !== 'string' || !/^https:\/\//.test(url) || lead.hp) return false;
+    var body = JSON.stringify(lead);
+    try{
+      if(navigator.sendBeacon && navigator.sendBeacon(url, new Blob([body], {type:'text/plain;charset=UTF-8'}))) return true;
+      if(window.fetch){ fetch(url, {method:'POST', mode:'no-cors', keepalive:true, headers:{'Content-Type':'text/plain;charset=UTF-8'}, body: body}).catch(function(){}); return true; }
+    }catch(e){}
+    return false;
+  }
+
+  function setInvalid(field, bad){
+    var box = form.querySelector('[data-ob-field="' + field + '"]');
+    if(box) box.classList.toggle('ob-invalid', !!bad);
+    return !bad;
+  }
+
+  var current = null;
+  form.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var name = $('ob-name').value.trim();
+    var a = {name: name, experience: checked('ob_experience'), track: checked('ob_track'), goal: checked('ob_goal'),
+             hp: (form.querySelector('[name="ob_hp"]') || {}).value || '', savedAt: new Date().toISOString()};
+    var ok = true, firstBad = null;
+    [['name', name.length < 2 || !/[A-Za-z\u0590-\u05FF]/.test(name)], ['experience', !a.experience], ['track', !a.track], ['goal', !a.goal]].forEach(function(pair){
+      var good = setInvalid(pair[0], pair[1]);
+      if(!good && !firstBad) firstBad = pair[0];
+      ok = good && ok;
+    });
+    if(!ok){
+      var box = form.querySelector('[data-ob-field="' + firstBad + '"]');
+      if(box){ box.scrollIntoView({behavior:'smooth', block:'center'}); var f = box.querySelector('input'); if(f && firstBad === 'name') f.focus({preventScroll:true}); }
+      return;
+    }
+    save(a);
+    current = a;
+    var p = render(a);
+    sendHook(payload(a, p));
+    result.scrollIntoView({behavior:'smooth', block:'start'});
+  });
+  form.addEventListener('change', function(ev){
+    var box = ev.target.closest && ev.target.closest('[data-ob-field]');
+    if(box) box.classList.remove('ob-invalid');
+  });
+  $('ob-name').addEventListener('input', function(){ setInvalid('name', false); });
+
+  function fill(a){
+    $('ob-name').value = a.name || '';
+    [['ob_experience', a.experience], ['ob_track', a.track], ['ob_goal', a.goal]].forEach(function(pair){
+      var el = pair[1] && form.querySelector('input[name="' + pair[0] + '"][value="' + pair[1] + '"]');
+      if(el) el.checked = true;
+    });
+  }
+  $('obEdit').addEventListener('click', function(){
+    if(current) fill(current);
+    result.hidden = true;
+    formCard.hidden = false;
+    formCard.scrollIntoView({behavior:'smooth', block:'start'});
+  });
+  $('obPrint').addEventListener('click', function(){ window.print(); });
+  $('obCopy').addEventListener('click', function(){
+    if(!current) return;
+    var text = plainText(current);
+    function done(){ toast('התוכנית והמכתב הועתקו ✓'); }
+    function fallback(){
+      try{
+        var ta = document.createElement('textarea'); ta.value = text; ta.setAttribute('readonly','');
+        ta.style.position = 'fixed'; ta.style.opacity = '0'; document.body.appendChild(ta); ta.select();
+        var ok = document.execCommand('copy'); document.body.removeChild(ta);
+        if(ok) done(); else toast('לא הצלחנו להעתיק אוטומטית — אפשר להדפיס או לשמור PDF');
+      }catch(e){ toast('לא הצלחנו להעתיק אוטומטית — אפשר להדפיס או לשמור PDF'); }
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(text).then(done, fallback); }
+    else fallback();
+  });
+
+  var saved = load();
+  if(saved){ current = saved; fill(saved); render(saved); }
+  window.AIO_ONBOARDING = {tracks: Object.keys(TRACKS), build: function(a){ return valid(a) ? buildPlan(a) : null; }, text: function(){ return current ? plainText(current) : ''; }};
+})();
+</script>
+<!-- AIO-ONBOARDING v1 SCRIPT END -->
+</body>
+</html>
