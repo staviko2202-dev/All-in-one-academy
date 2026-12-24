@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
 <meta name="robots" content="noindex">
-<meta name="description" content="לפני שמתחילים את קורס המכירות של ALL IN ONE ACADEMY: עונים על כמה שאלות קצרות ומקבלים תוכנית עבודה אישית ל־4 שבועות ומכתב אישי מסתיו נחמיאס.">
+<meta name="description" content="לפני שמתחילים את קורס המכירות של ALL IN ONE ACADEMY: עונים על כמה שאלות קצרות ומקבלים תוכנית עבודה אישית ל־14 יום ומכתב אישי מסתיו נחמיאס.">
 <link rel="icon" href="data:,">
 <title>לפני שמתחילים · תוכנית עבודה אישית | ALL IN ONE ACADEMY</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -122,6 +122,12 @@ footer a{color:var(--gold);font-weight:700;text-decoration:none}
   #onboardingSection .ob-actions,#onboardingSection .ob-toast{display:none!important}
   #onboardingSection .ob-week,#onboardingSection .ob-letter{break-inside:avoid}
 }
+
+/* Lesson 12 direct CTA inside the results card */
+#onboardingSection .ob-l12-cta{margin-top:26px;padding:20px 16px;border-radius:var(--radius);border:1px solid var(--gold);background:linear-gradient(180deg,rgba(212,162,74,.16),rgba(212,162,74,.05));text-align:center}
+#onboardingSection .ob-l12-btn{width:100%;max-width:460px;font-size:1.12rem;min-height:58px;box-shadow:0 8px 26px rgba(212,162,74,.28)}
+#onboardingSection .ob-l12-note{margin-top:10px;color:var(--muted);font-size:.95rem}
+@media print{#onboardingSection .ob-l12-cta{display:none!important}}
 </style>
 <!-- AIO-TRACKING v1 START: unified UTM/click-id attribution + Meta Pixel helper (no-op while META_PIXEL_ID is empty) -->
 <script>
@@ -307,9 +313,9 @@ footer a{color:var(--gold);font-weight:700;text-decoration:none}
 <section id="onboardingSection" aria-labelledby="obTitle">
   <div class="wrap">
     <div class="sec-head">
-      <p class="hero-kicker">לפני שמתחילים · כ־2 דקות</p>
-      <h2 id="obTitle">לפני שמתחילים: <span class="gold">התאמת תוכנית עבודה אישית ומכתב מסתיו</span></h2>
-      <p>ענו על כמה שאלות קצרות על הרקע שלכם במכירות, וקבלו מיד תוכנית עבודה אישית ל־4 שבועות ומכתב אישי מסתיו נחמיאס, מותאמים בדיוק לנקודת ההתחלה ולמטרה שלכם.</p>
+      <p class="hero-kicker">לפני שמתחילים · פחות מדקה</p>
+      <h2 id="obTitle">לפני שמתחילים: <span class="gold">תוכנית עבודה אישית ומכתב מסתיו</span></h2>
+      <p>ענו על כמה שאלות קצרות על הרקע שלכם במכירות, וקבלו מיד תוכנית עבודה אישית ל־14 יום, שפותחת בשיעור 12 (בחינם), ומכתב אישי מסתיו נחמיאס, מותאמים בדיוק לרקע שלכם במכירות.</p>
     </div>
 
     <div class="ob-card ob-form-card" id="obFormCard">
@@ -333,13 +339,14 @@ footer a{color:var(--gold);font-weight:700;text-decoration:none}
         <fieldset class="ob-field" data-ob-field="track">
           <legend><span class="ob-num" aria-hidden="true">3</span>תחום / סוג המכירות שלך</legend>
           <div class="ob-opts two">
-        <label class="ob-opt"><input type="radio" name="ob_track" value="scratch"><span class="ob-dot" aria-hidden="true"></span><span class="ob-txt"><b>ללא תחום עדיין — מתחיל מאפס</b></span></label>
+        <label class="ob-opt"><input type="radio" name="ob_track" value="scratch"><span class="ob-dot" aria-hidden="true"></span><span class="ob-txt"><b>ללא רקע במכירות — מתחיל מאפס</b></span></label>
         <label class="ob-opt"><input type="radio" name="ob_track" value="b2b"><span class="ob-dot" aria-hidden="true"></span><span class="ob-txt"><b>מכירות B2B (עסקים לעסקים)</b></span></label>
-        <label class="ob-opt"><input type="radio" name="ob_track" value="field"><span class="ob-dot" aria-hidden="true"></span><span class="ob-txt"><b>מכירות שטח (פגישות פרונטליות)</b></span></label>
+        <label class="ob-opt"><input type="radio" name="ob_track" value="field"><span class="ob-dot" aria-hidden="true"></span><span class="ob-txt"><b>מכירות שטח (פגישות פנים אל פנים)</b></span></label>
         <label class="ob-opt"><input type="radio" name="ob_track" value="phone"><span class="ob-dot" aria-hidden="true"></span><span class="ob-txt"><b>מכירות טלפוניות / זום (Inside Sales)</b></span></label>
-        <label class="ob-opt"><input type="radio" name="ob_track" value="retail"><span class="ob-dot" aria-hidden="true"></span><span class="ob-txt"><b>מכירות בחנות / קמעונאות</b></span></label>
+        <label class="ob-opt"><input type="radio" name="ob_track" value="retail"><span class="ob-dot" aria-hidden="true"></span><span class="ob-txt"><b>מכירות פרונטליות / חנות / שירות</b></span></label>
         <label class="ob-opt"><input type="radio" name="ob_track" value="highticket"><span class="ob-dot" aria-hidden="true"></span><span class="ob-txt"><b>עסקאות גבוהות / נדל"ן</b></span></label>
-        <label class="ob-opt"><input type="radio" name="ob_track" value="owner"><span class="ob-dot" aria-hidden="true"></span><span class="ob-txt"><b>בעל עסק שמוכר את השירות שלו</b></span></label>
+        <label class="ob-opt"><input type="radio" name="ob_track" value="digital"><span class="ob-dot" aria-hidden="true"></span><span class="ob-txt"><b>מכירות בדיגיטל / וואטסאפ / אינסטגרם</b></span></label>
+        <label class="ob-opt"><input type="radio" name="ob_track" value="owner"><span class="ob-dot" aria-hidden="true"></span><span class="ob-txt"><b>עצמאי / בעל עסק שמוכר את השירות שלו</b></span></label>
           </div>
           <p class="ob-err" role="alert">נא לבחור את תחום המכירות שלך</p>
         </fieldset>
@@ -347,7 +354,7 @@ footer a{color:var(--gold);font-weight:700;text-decoration:none}
         <fieldset class="ob-field" data-ob-field="goal">
           <legend><span class="ob-num" aria-hidden="true">4</span>המטרה המרכזית שלך מהקורס</legend>
           <div class="ob-opts two">
-        <label class="ob-opt"><input type="radio" name="ob_goal" value="enter"><span class="ob-dot" aria-hidden="true"></span><span class="ob-txt"><b>להיכנס לתחום ולהתחיל להרוויח ממכירות</b></span></label>
+        <label class="ob-opt"><input type="radio" name="ob_goal" value="enter"><span class="ob-dot" aria-hidden="true"></span><span class="ob-txt"><b>להתקבל לעבודה במכירות</b></span></label>
         <label class="ob-opt"><input type="radio" name="ob_goal" value="close"><span class="ob-dot" aria-hidden="true"></span><span class="ob-txt"><b>להעלות אחוזי סגירה ולהתמודד עם התנגדויות</b></span></label>
         <label class="ob-opt"><input type="radio" name="ob_goal" value="value"><span class="ob-dot" aria-hidden="true"></span><span class="ob-txt"><b>להגדיל שווי עסקה וביטחון בשיחות מכירה</b></span></label>
         <label class="ob-opt"><input type="radio" name="ob_goal" value="system"><span class="ob-dot" aria-hidden="true"></span><span class="ob-txt"><b>לבנות שיטת מכירה מסודרת לעסק שלי</b></span></label>
@@ -357,8 +364,8 @@ footer a{color:var(--gold);font-weight:700;text-decoration:none}
 
         <div class="ob-hp" aria-hidden="true"><label>אל תמלאו שדה זה<input type="text" name="ob_hp" tabindex="-1" autocomplete="off"></label></div>
 
-        <button class="btn ob-submit" type="submit">הכינו לי תוכנית עבודה אישית ומכתב מסתיו</button>
-        <p class="ob-note">התשובות נשמרות רק במכשיר שלכם, כדי שתוכלו לחזור לתוכנית ולמכתב בכל זמן. שיעור 12 נשאר פתוח לצפייה בחינם.</p>
+        <button class="btn ob-submit" type="submit">הכינו לי תוכנית אישית ומכתב מסתיו</button>
+        <p class="ob-note">התשובות נשמרות רק במכשיר שלכם, כדי שתוכלו לחזור לתוכנית ולמכתב בכל זמן. שיעור 12, ״שפה מכירתית״, פתוח לצפייה בחינם.</p>
       </form>
     </div>
 
@@ -370,7 +377,7 @@ footer a{color:var(--gold);font-weight:700;text-decoration:none}
       <h3 class="ob-track-name" id="obTrackName"></h3>
       <p class="ob-focus" id="obFocus"></p>
 
-      <h3 class="ob-h">תוכנית עבודה אישית ל־4 שבועות</h3>
+      <h3 class="ob-h">תוכנית עבודה אישית ל־14 יום</h3>
       <div class="ob-weeks" id="obWeeks"></div>
 
       <h3 class="ob-h">שיעורים מומלצים למיקוד</h3>
@@ -387,6 +394,11 @@ footer a{color:var(--gold);font-weight:700;text-decoration:none}
         <div id="obLetterBody"></div>
         <p class="ob-sign">סתיו נחמיאס<small>מייסד ALL IN ONE ACADEMY</small></p>
       </article>
+
+      <div class="ob-l12-cta" id="obLesson12Cta">
+        <a class="btn ob-l12-btn" id="obLesson12Btn" href="../#free-lesson" data-ob-l12>התחל עכשיו עם שיעור 12 בחינם ←</a>
+        <p class="ob-l12-note">שיעור 12, ״שפה מכירתית״, הוא נקודת הפתיחה של התוכנית שלכם, והוא פתוח לצפייה בחינם.</p>
+      </div>
 
       <div class="ob-actions">
         <button class="btn" type="button" id="obCopy">העתק תוכנית ומכתב</button>
@@ -430,34 +442,34 @@ window.ONBOARDING_WEBHOOK_URL = window.ONBOARDING_WEBHOOK_URL || '';
 
   var EXP = {
     none: {label:'ללא רקע במכירות', chip:'ללא ניסיון',
-      week:'שבוע בסיס: צפו בשיעורים פעם אחת בלי לחץ, וכתבו לעצמכם 3 משפטים שאתם רוצים לאמץ.',
+      week:'שלב בסיס: צפו בשיעורים פעם אחת בלי לחץ, וכתבו לעצמכם 3 משפטים שאתם רוצים לאמץ.',
       letter:'אתם מתחילים מאפס, וזה דווקא יתרון: אין לכם הרגלים ישנים לתקן. אל תנסו ללמוד הכול ביום אחד — קחו שיעור אחד, תרגלו אותו באותו יום, ורק אז תמשיכו הלאה.',
       mind:'אל תחכו להרגיש "מוכנים". ביטחון במכירות נבנה מתוך תרגול, לא לפניו.'},
     basic: {label:'ניסיון בסיסי / מתחיל', chip:'ניסיון בסיסי',
-      week:'שבוע חיזוק: השוו כל שיעור לשיחות שכבר עשיתם, וסמנו הרגל אחד שאתם משנים השבוע.',
+      week:'שלב חיזוק: השוו כל שיעור לשיחות שכבר עשיתם, וסמנו הרגל אחד שאתם משנים השבוע.',
       letter:'יש לכם כבר טעימה מהתחום, וזה אומר שאתם יודעים איך מרגישה שיחת מכירה. עכשיו המטרה היא להפוך את מה שעשיתם באופן טבעי לשיטה מסודרת שאפשר לחזור עליה בכל שיחה.',
       mind:'זהו הרגל אחד שחוזר אצלכם בשיחות ומוריד לכם סגירות, ועבדו רק עליו השבוע.'},
     experienced: {label:'יש לי ניסיון במכירות', chip:'מוכר פעיל',
-      week:'שבוע שדרוג: בחרו 5 שיחות אחרונות, נתחו איפה הלקוח נעצר, והתאימו לזה את השיעורים של השבוע.',
+      week:'שלב שדרוג: בחרו 5 שיחות אחרונות, נתחו איפה הלקוח נעצר, והתאימו לזה את השיעורים של השבוע.',
       letter:'אתם כבר מוכרים, אז לא אבזבז את הזמן שלכם על דברים שאתם כבר יודעים. השתמשו בקורס כמו במראה: בכל שיעור תשאלו את עצמכם איפה בדיוק אתם מאבדים עסקאות היום, ומה תשנו כבר בשיחה הבאה.',
-      mind:'מדדו לפני שאתם משנים: רשמו את אחוז הסגירה הנוכחי שלכם, כדי שתוכלו לראות בסוף החודש מה באמת השתפר.'}
+      mind:'מדדו לפני שאתם משנים: רשמו את אחוז הסגירה הנוכחי שלכם, כדי שתוכלו לראות בסוף 14 הימים מה באמת השתפר.'}
   };
 
   var GOAL = {
-    enter: {label:'להיכנס לתחום ולהתחיל להרוויח ממכירות',
-      week4:'יעד לסיום: שיחת מכירה מלאה ראשונה (אמיתית או סימולציה מוקלטת) ומשוב עליה.',
-      letter:'המטרה שלכם היא להיכנס לתחום ולהתחיל להרוויח ממכירות. הדרך לשם עוברת דרך כמות של תרגול ושיחות, ולכן כדאי להתחיל לדבר עם אנשים כבר בשבוע הראשון.',
+    enter: {label:'להתקבל לעבודה במכירות',
+      week4:'יעד לסיום 14 הימים: שיחת מכירה מלאה ראשונה (אמיתית או סימולציה מוקלטת) ומשוב עליה.',
+      letter:'המטרה שלכם היא להתקבל לעבודה במכירות. מעסיקים מחפשים אנשים שמדברים נכון, מקשיבים ולא מפחדים לבקש. תתאמנו על זה כבר מהשיעורים הראשונים, ותוכלו להראות את זה בראיון.',
       mind:'כל שיחה, גם כזו שלא נסגרה, היא אימון. ספרו שיחות, לא רק סגירות.'},
     close: {label:'להעלות אחוזי סגירה ולהתמודד עם התנגדויות',
-      week4:'יעד לסיום: בנק של 5 התנגדויות נפוצות עם תשובה כתובה ומתורגלת לכל אחת.',
+      week4:'יעד לסיום 14 הימים: בנק של 5 התנגדויות נפוצות עם תשובה כתובה ומתורגלת לכל אחת.',
       letter:'המטרה שלכם היא להעלות אחוזי סגירה ולהתמודד טוב יותר עם התנגדויות. התנגדות היא לרוב סימן שהלקוח מתעניין אבל עדיין לא בטוח — התפקיד שלכם הוא להבין מה עומד מאחוריה, לא להתווכח.',
       mind:'כשלקוח מתנגד, קודם שאלו שאלה. רק אחר כך תענו.'},
     value: {label:'להגדיל שווי עסקה וביטחון בשיחות מכירה',
-      week4:'יעד לסיום: הצעת "בסיסי, סטנדרטי ופרימיום" מוכנה, ותרגול של הצעת מוצר משלים בכל שיחה.',
+      week4:'יעד לסיום 14 הימים: הצעת "בסיסי, סטנדרטי ופרימיום" מוכנה, ותרגול של הצעת מוצר משלים בכל שיחה.',
       letter:'המטרה שלכם היא להגדיל את שווי העסקה ואת הביטחון שלכם בשיחות. ביטחון מגיע כשיודעים בדיוק מה הערך שנותנים, ולכן כדאי להתחיל מלהסביר את הערך לפני שמדברים על מחיר.',
       mind:'אל תורידו מחיר לפני שהצגתם ערך. ותמיד תציעו גם את האפשרות הגבוהה יותר.'},
     system: {label:'לבנות שיטת מכירה מסודרת לעסק שלי',
-      week4:'יעד לסיום: תהליך מכירה כתוב בשלבים, מהפנייה הראשונה ועד המעקב אחרי העסקה.',
+      week4:'יעד לסיום 14 הימים: תהליך מכירה כתוב בשלבים, מהפנייה הראשונה ועד המעקב אחרי העסקה.',
       letter:'המטרה שלכם היא לבנות שיטת מכירה מסודרת. שיטה טובה היא כזו שאפשר לחזור עליה, למדוד ולשפר — לכן כדאי לתעד כל שלב כבר מהשיחה הראשונה.',
       mind:'מה שלא נמדד ולא נרשם — לא משתפר. נהלו מעקב פשוט של כל פנייה.'}
   };
@@ -511,7 +523,7 @@ window.ONBOARDING_WEBHOOK_URL = window.ONBOARDING_WEBHOOK_URL || '';
       drills:['להקליט שיחה או סימולציה אחת ביום (באישור הצד השני) ולהקשיב לה שוב','לתרגל את 10 השניות הראשונות של השיחה עד שהן יוצאות טבעי','לחזור באותו יום לכל ליד שביקש "תחזרו אליי"'],
       kpis:['מספר שיחות יוצאות ביום','אחוז השיחות שהפכו לפגישה, להדגמה או לסגירה','זמן תגובה ממוצע לליד חדש'],
       letter:'במכירות טלפוניות ובזום יש לכם מעט זמן כדי לתפוס את תשומת הלב של הלקוח. הקול, הקצב והשאלה הראשונה קובעים אם השיחה תימשך. ומי שמטפל בלידים מהר ובעקביות, סוגר יותר.'},
-    retail: {badge:'מסלול קמעונאות', name:'מסלול קמעונאות וחוויית לקוח',
+    retail: {badge:'מסלול פרונטלי', name:'מסלול מכירות פרונטליות, חנות ושירות',
       focus:'להפוך כניסה לחנות לחוויה: קבלת פנים, הבנת הצורך, מוצרים משלימים ולקוחות שחוזרים.',
       weeks:[
         ['קבלת פנים והצגת מוצר', ['צפייה בשיעור 12 (בחינם) ותרגול השפה מול לקוחות בחנות','שיעור 01 — הצגת המוצר או השירות','שיעור 14 — נוכחות ונראות']],
@@ -535,6 +547,18 @@ window.ONBOARDING_WEBHOOK_URL = window.ONBOARDING_WEBHOOK_URL || '';
       drills:['להכין לכל לקוח סיכום של הצרכים והחששות שלו לפני הפגישה הבאה','לתרגל תשובה רגועה לשאלה על מחיר, בלי להתנצל ובלי להוריד מיד','ליצור קשר יזום עם לקוח אחד בתהליך, רק כדי לעדכן ולתת ערך'],
       kpis:['מספר פגישות איכות עם לקוחות רלוונטיים בשבוע','אחוז הלקוחות שהמשיכו לשלב הבא בתהליך','שווי עסקה ממוצע'],
       letter:'בעסקאות גבוהות ובנדל"ן הלקוח לא קונה רק מוצר — הוא מקבל החלטה גדולה, ולכן הוא צריך לסמוך עליכם. כאן סבלנות, הקשבה ומקצועיות שוות יותר מכל טכניקת לחץ.'},
+    digital: {badge:'מסלול דיגיטל', name:'מסלול מכירות בדיגיטל, וואטסאפ ואינסטגרם',
+      focus:'להפוך הודעות ושיחות קצרות ללקוחות: תגובה מהירה, שפה נכונה בכתב, הבנת הצורך בכמה הודעות, ומעקב שלא נותן לשיחה להיעלם.',
+      weeks:[
+        ['שפה שמוכרת גם בכתב', ['צפייה בשיעור 12 (בחינם) ובדיקת המילים שאתם כותבים ללקוחות בהודעות','שיעור 03 — שיווק','מעבר על 5 שיחות וואטסאפ או אינסטגרם אחרונות וסימון מילים שכדאי להחליף']],
+        ['לידים ונוכחות ברשתות', ['שיעור 18 — טיפול בלידים','שיעור 22 — פעילות ברשתות החברתיות','חזרה באותו יום לכל פנייה שנשארה פתוחה, עם הודעת המשך קצרה למי שלא ענה']],
+        ['צורך והתנגדויות בהודעות', ['שיעור 23 — להכיר את הצורך של הלקוח','שיעור 06 — להתגבר על התנגדויות','שיעור 16 — חיבור עם הלקוח']],
+        ['מעקב ולקוחות שממליצים', ['שיעור 08 — לא לצאת מהתודעה של הלקוח','שיעור 15 — אפסייל ומוצרים משלימים','שיעור 13 — לתת הרגשה של משפחה']]
+      ],
+      lessons:['12','18','22','23','06','08'],
+      drills:['לחזור לכל פנייה באותו יום','לשאול 2 שאלות לפני שליחת מחיר','לבדוק פעם ביום אילו שיחות נעצרו'],
+      kpis:['זמן תגובה ממוצע לפנייה','אחוז השיחות שהפכו להזמנה או לפגישה','מספר שיחות שנפתחו מחדש אחרי מעקב'],
+      letter:'במכירות בדיגיטל, בוואטסאפ ובאינסטגרם, הלקוח שופט אתכם לפי מה שכתבתם וכמה מהר עניתם. כל הודעה היא הזדמנות לבנות אמון או לאבד אותו. אל תשלחו מחיר לפני שהבנתם מה הלקוח צריך: תשאלו, תקשיבו, ותכתבו קצר וברור. ואם השיחה נעצרה, אל תחכו — תחזרו עם ערך.'},
     owner: {badge:'מסלול בעלי עסקים', name:'מסלול בעלי עסקים',
       focus:'למכור את השירות של העסק בשיטה: הצגת ערך, תמחור בביטחון, טיפול בפניות ולקוחות שמפנים אחרים.',
       weeks:[
@@ -556,11 +580,13 @@ window.ONBOARDING_WEBHOOK_URL = window.ONBOARDING_WEBHOOK_URL || '';
 
   function buildPlan(a){
     var t = TRACKS[a.track], e = EXP[a.experience], g = GOAL[a.goal];
+    var DAYS = ['ימים 1–3', 'ימים 4–7', 'ימים 8–10', 'ימים 11–14'];
     var weeks = t.weeks.map(function(w, i){
       var items = w[1].slice();
+      if(i === 0 && !items.some(function(x){ return x.indexOf('שיעור 12') >= 0; })) items.unshift('צפייה בשיעור 12, "שפה מכירתית" (בחינם).');
       if(i === 0) items.push(e.week);
       if(i === 3) items.push(g.week4);
-      return {title: 'שבוע ' + (i + 1) + ' · ' + w[0], items: items};
+      return {title: 'שלב ' + (i + 1) + ' · ' + DAYS[i] + ' · ' + w[0], items: items};
     });
     var lessons = ['12'].concat(t.lessons.filter(function(n){ return n !== '12'; }));
     if(a.experience === 'none' && lessons.indexOf('10') < 0) lessons.splice(1, 0, '10');
@@ -579,8 +605,9 @@ window.ONBOARDING_WEBHOOK_URL = window.ONBOARDING_WEBHOOK_URL || '';
       p.track.letter,
       p.exp.letter,
       p.goal.letter,
-      {list: [p.exp.mind, p.goal.mind, 'תתחילו משיעור 12, "שפה מכירתית", שפתוח לצפייה בחינם. זה שיעור קצר שמראה איך מילה אחת יכולה לשנות שיחה, והוא נותן טעימה אמיתית מהדרך שבה אני מלמד בקורס.']},
-      'אני מאמין בכם ובתהליך. עבדו לפי התוכנית, צעד אחרי צעד, ואני כאן בשבילכם לאורך הדרך.'
+      {list: ['תתחילו משיעור 12, "שפה מכירתית", שפתוח לצפייה בחינם. זה שיעור קצר שמראה איך מילה אחת יכולה לשנות שיחה, והוא נותן טעימה אמיתית מהדרך שבה אני מלמד בקורס.', p.exp.mind, p.goal.mind]},
+      '✦ וכשתגיעו לשיעור 10, "ביטחון עצמי וכריזמה", מחכה לכם שם הפתעה סודית. לא אגלה מה היא, רק אגיד ששווה להגיע אליה.',
+      'אל תחכו להרגיש מוכנים. תתחילו היום, שיעור אחד ותרגיל אחד.'
     ];
   }
 
@@ -599,7 +626,7 @@ window.ONBOARDING_WEBHOOK_URL = window.ONBOARDING_WEBHOOK_URL || '';
     $('obDrills').innerHTML = p.track.drills.map(function(d){ return '<li>' + esc(d) + '</li>'; }).join('');
     $('obKpis').innerHTML = p.track.kpis.map(function(k){ return '<li>' + esc(k) + '</li>'; }).join('');
     $('obLetterBody').innerHTML = letterParagraphs(a, p).map(function(par){
-      if(typeof par === 'object') return '<p><b>שלושה דברים לשבוע הראשון:</b></p><ol>' + par.list.map(function(x){ return '<li>' + esc(x) + '</li>'; }).join('') + '</ol>';
+      if(typeof par === 'object') return '<p><b>שלושה דברים שתעשו כבר היום:</b></p><ol>' + par.list.map(function(x){ return '<li>' + esc(x) + '</li>'; }).join('') + '</ol>';
       return '<p>' + esc(par) + '</p>';
     }).join('');
     formCard.hidden = true;
@@ -613,7 +640,7 @@ window.ONBOARDING_WEBHOOK_URL = window.ONBOARDING_WEBHOOK_URL || '';
     out.push(p.track.badge + ' | ' + p.track.name);
     out.push('רקע: ' + p.exp.label + ' | מטרה: ' + p.goal.label);
     out.push('המיקוד שלכם: ' + p.track.focus, '');
-    out.push('תוכנית עבודה ל־4 שבועות:');
+    out.push('תוכנית עבודה ל־14 יום (4 שלבים):');
     p.weeks.forEach(function(w){ out.push(w.title); w.items.forEach(function(it){ out.push('  • ' + it); }); });
     out.push('', 'שיעורים מומלצים למיקוד:');
     p.lessons.forEach(function(n){ out.push('  ' + n + ' · ' + LESSONS[n] + (n === '12' ? ' (חינם)' : '')); });
@@ -623,7 +650,7 @@ window.ONBOARDING_WEBHOOK_URL = window.ONBOARDING_WEBHOOK_URL || '';
     p.track.kpis.forEach(function(k, i){ out.push('  ' + (i + 1) + '. ' + k); });
     out.push('', '──────────', 'מכתב אישי מסתיו נחמיאס', '');
     letterParagraphs(a, p).forEach(function(par){
-      if(typeof par === 'object'){ out.push('שלושה דברים לשבוע הראשון:'); par.list.forEach(function(x, i){ out.push('  ' + (i + 1) + '. ' + x); }); }
+      if(typeof par === 'object'){ out.push('שלושה דברים שתעשו כבר היום:'); par.list.forEach(function(x, i){ out.push('  ' + (i + 1) + '. ' + x); }); }
       else out.push(par);
     });
     out.push('', 'סתיו נחמיאס', 'מייסד ALL IN ONE ACADEMY');
@@ -736,6 +763,33 @@ window.ONBOARDING_WEBHOOK_URL = window.ONBOARDING_WEBHOOK_URL || '';
     if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(text).then(done, fallback); }
     else fallback();
   });
+
+  // Lesson 12 CTA: on academy.html it smooth-scrolls to #free-lesson; on the standalone page
+  // (/academy/onboarding/ when deployed, or academy-onboarding.html locally) it goes to the academy page.
+  (function(){
+    var btn = $('obLesson12Btn');
+    if(!btn) return;
+    if(document.getElementById('free-lesson')){
+      btn.setAttribute('href', '#free-lesson');
+      btn.addEventListener('click', function(ev){
+        var t = document.getElementById('free-lesson');
+        if(!t) return;
+        ev.preventDefault();
+        try{ history.replaceState(null, '', '#free-lesson'); }catch(e){}
+        t.scrollIntoView({behavior: 'smooth', block: 'start'});
+      });
+    } else {
+      var local = /(^|\/)academy-onboarding\.html$/i.test(location.pathname);
+      btn.setAttribute('href', local ? 'academy.html#free-lesson' : '../#free-lesson');
+    }
+  })();
+
+  (function(){
+    if(document.getElementById('free-lesson')) return;
+    if(!/(^|\/)academy-onboarding\.html$/i.test(location.pathname)) return;
+    var links = document.querySelectorAll('a[href="../#free-lesson"]');
+    for(var i = 0; i < links.length; i++) links[i].setAttribute('href', 'academy.html#free-lesson');
+  })();
 
   var saved = load();
   if(saved){ current = saved; fill(saved); render(saved); }
