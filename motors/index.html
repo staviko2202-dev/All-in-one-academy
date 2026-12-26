@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="icon" href="data:,">
 <meta name="color-scheme" content="dark">
-<meta name="robots" content="noindex, nofollow">
-<meta name="description" content="All in One Motors — הזמנת רכבי יוקרה בהתאמה אישית. יבוא אישי ומקביל מקצה לקצה.">
+<meta name="robots" content="index, follow">
+<meta name="description" content="All in One Motors: ייבוא מקביל ואישי של רכבי יוקרה, ספורט ואספנות, הזמנת רכבים בהתאמה אישית, ותיווך ומציאת לקוח לרכב שלכם.">
 <title>All in One Motors | הזמנת רכבי יוקרה בהתאמה אישית</title>
 <style>
 :root{--navy:#0B132B;--navy2:#111b3a;--navy3:#18244a;--gold:#D4AF37;--gold2:#f1d98a;--white:#fff;--muted:#b9c0d4;--line:rgba(212,175,55,.28)}
@@ -95,17 +95,38 @@ footer p{color:var(--muted);font-size:13px;margin:6px 0}
 @media (max-width:760px){.sticky{display:block}body{padding-bottom:78px}}
 @media (min-width:760px){.hero h1{font-size:58px}.hero .cta{flex-direction:row}.models{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}.opts.two{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:360px){.hero h1{font-size:32px}}
+
+.stock{display:grid;gap:18px}
+.scar{background:linear-gradient(160deg,var(--navy3),var(--navy2));border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.scar .ph{position:relative;background:#070c1c;aspect-ratio:4/3;overflow:hidden}
+.scar .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.scar .badge{position:absolute;top:12px;right:12px;background:rgba(11,19,43,.82);border:1px solid var(--gold);color:var(--gold2);border-radius:999px;padding:4px 12px;font-size:12px;font-weight:800}
+.scar .body{padding:18px 18px 20px}
+.scar .brand{color:var(--gold);font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+.scar h3{margin:4px 0 6px;font-size:22px;line-height:1.25}
+.scar .price{font-size:26px;font-weight:900;color:var(--gold2);margin:4px 0 12px}
+.scar ul{list-style:none;margin:0 0 16px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:6px 12px}
+.scar li{color:#e6e9f2;font-size:14.5px;padding-right:16px;position:relative}
+.scar li:before{content:"";position:absolute;right:0;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--gold)}
+.scar .btn{width:100%}
+.svc{display:grid;gap:12px}
+.svc .step .n{font-size:18px}
+.fab{position:fixed;left:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:20;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.45);border:2px solid rgba(255,255,255,.25)}
+.fab svg{width:32px;height:32px;fill:#fff}
+.nav .btn-wa{background:#25D366;border-color:#25D366;color:#062b14}
+@media (max-width:760px){.fab{bottom:calc(84px + env(safe-area-inset-bottom))}}
+@media (min-width:760px){.stock{grid-template-columns:repeat(2,1fr)}.svc{grid-template-columns:repeat(3,1fr)}}
 </style>
 <!-- AIO-SEO v1 -->
 <meta name="theme-color" content="#0B132B">
 <meta property="og:title" content="All in One Motors | הזמנת רכבי יוקרה בהתאמה אישית">
-<meta property="og:description" content="All in One Motors — הזמנת רכבי יוקרה בהתאמה אישית. יבוא אישי ומקביל מקצה לקצה.">
+<meta property="og:description" content="All in One Motors: ייבוא מקביל ואישי של רכבי יוקרה, ספורט ואספנות, הזמנת רכבים בהתאמה אישית, ותיווך ומציאת לקוח לרכב שלכם.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="he_IL">
 <meta property="og:site_name" content="All in One Motors">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="All in One Motors | הזמנת רכבי יוקרה בהתאמה אישית">
-<meta name="twitter:description" content="All in One Motors — הזמנת רכבי יוקרה בהתאמה אישית. יבוא אישי ומקביל מקצה לקצה.">
+<meta name="twitter:description" content="All in One Motors: ייבוא מקביל ואישי של רכבי יוקרה, ספורט ואספנות, הזמנת רכבים בהתאמה אישית, ותיווך ומציאת לקוח לרכב שלכם.">
 <!-- AIO-TRACKING v1 START: unified UTM/click-id attribution + Meta Pixel helper (no-op while META_PIXEL_ID is empty) -->
 <script>
 /* ALL IN ONE — unified tracking (AIO-TRACKING v1). Identical on all 4 core sites.
@@ -279,25 +300,88 @@ footer p{color:var(--muted);font-size:13px;margin:6px 0}
 <header>
   <div class="wrap nav">
     <a class="logo" href="#top"><span class="mark">AIO</span><span>ALL IN ONE<small>MOTORS</small></span></a>
-    <a class="btn btn-ghost" href="#config">התחלת הזמנה</a>
+    <a class="btn btn-wa" href="https://wa.me/972528885585?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%9E-All%20in%20One%20Motors" target="_blank" rel="noopener">וואטסאפ</a>
   </div>
 </header>
 
 <main id="top">
 <section class="hero">
   <div class="wrap">
-    <span class="eyebrow">ALL IN ONE MOTORS · יבוא אישי ומקביל מקצה לקצה</span>
-    <h1>הזמנת רכבי יוקרה<span>בהתאמה אישית</span></h1>
-    <p>בוחרים את הרכב, את הגימור ואת הצבעים שמתאימים לכם — ואנחנו מלווים אתכם מהאיתור בחו״ל ועד המסירה בארץ.</p>
+    <span class="eyebrow">ALL IN ONE MOTORS · ייבוא מקביל ואישי</span>
+    <h1>רכבי יוקרה, ספורט ואספנות<span>הכול במקום אחד</span></h1>
+    <p>ייבוא מקביל ואישי של רכבי יוקרה, ספורט ואספנות, הזמנת רכבים בהתאמה אישית, וגם תיווך ומציאת לקוח לרכב שלכם. ליווי אישי מהאיתור ועד המסירה.</p>
     <div class="cta">
-      <a class="btn btn-gold" href="#config">בנו את ההזמנה שלכם</a>
-      <a class="btn btn-ghost" href="#models">5 דגמי הדגל</a>
+      <a class="btn btn-gold" href="https://wa.me/972528885585?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%9E-All%20in%20One%20Motors" target="_blank" rel="noopener">דברו איתנו בוואטסאפ</a>
+      <a class="btn btn-ghost" href="#stock">הרכבים במלאי</a>
+      <a class="btn btn-ghost" href="#config">בנו את ההזמנה שלכם</a>
     </div>
     <div class="trust">
       <div><b>בהתאמה אישית</b><span>דגם, גימור וצבעים</span></div>
       <div><b>מקצה לקצה</b><span>איתור, יבוא ומסירה</span></div>
       <div><b>שקוף</b><span>חישוב מלא לפני התחייבות</span></div>
     </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <p class="kicker">מה אנחנו עושים</p>
+    <h2>שלושה שירותים, מקום אחד</h2>
+    <div class="svc">
+      <div class="step"><div class="n">◆</div><div><h3>ייבוא מקביל ואישי</h3><p>ייבוא מקביל ואישי של רכבי יוקרה, ספורט ואספנות, עם ליווי מלא מהאיתור ועד המסירה.</p></div></div>
+      <div class="step"><div class="n">◆</div><div><h3>הזמנה בהתאמה אישית</h3><p>בוחרים דגם, גימור וצבעים, ומקבלים חישוב עלויות מלא ושקוף לפני כל התחייבות.</p></div></div>
+      <div class="step"><div class="n">◆</div><div><h3>תיווך ומכירת הרכב שלכם</h3><p>מתמחים בתיווך ומציאת לקוח לרכב שלכם, בטיפול אישי, דיסקרטי ומקצועי עד סגירת העסקה.</p></div></div>
+    </div>
+    <div style="margin-top:16px"><a class="btn btn-ghost" href="https://wa.me/972528885585?text=%D7%94%D7%99%D7%99%2C%20%D7%99%D7%A9%20%D7%9C%D7%99%20%D7%A8%D7%9B%D7%91%20%D7%9C%D7%9E%D7%9B%D7%99%D7%A8%D7%94%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%A9%D7%AA%D7%9E%D7%A6%D7%90%D7%95%20%D7%9C%D7%95%20%D7%9C%D7%A7%D7%95%D7%97" target="_blank" rel="noopener">רוצים למכור את הרכב? דברו איתנו בוואטסאפ</a></div>
+  </div>
+</section>
+
+<section id="stock" style="background:rgba(255,255,255,.015)">
+  <div class="wrap">
+    <p class="kicker">זמינים עכשיו</p>
+    <h2>רכבי יוקרה מהמלאי שלנו</h2>
+    <p class="lead">רכבים שזמינים אצלנו כרגע. לפרטים, סרטונים ותיאום צפייה, לחצו על הרכב ודברו איתנו ישירות בוואטסאפ.</p>
+    <div class="stock">
+      <article class="scar">
+        <div class="ph"><img src="assets/range-rover-sport-p460e-2024.jpg" width="864" height="1152" alt="ריינג' רובר ספורט P460e Dynamic HSE 2024" loading="lazy" decoding="async"><span class="badge">במלאי</span></div>
+        <div class="body">
+          <div class="brand">Land Rover</div>
+          <h3>ריינג' רובר ספורט <bdi dir="ltr">P460e Dynamic HSE</bdi> 2024</h3>
+          <div class="price">629,000 ₪</div>
+          <ul>
+            <li>פלאג-אין היברידי</li>
+            <li>רמת גימור Dynamic HSE</li>
+            <li>יד 00 פרטית</li>
+            <li>70,000 ק"מ</li>
+            <li>נרכש בארץ</li>
+            <li>5 שנות אחריות יבואן רשמי</li>
+            <li>צבע שחור</li>
+            <li>שמור מאוד, ללא תיקוני צבע</li>
+          </ul>
+          <a class="btn wa" href="https://wa.me/972528885585?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%A8%D7%99%D7%99%D7%A0%D7%92%27%20%D7%A8%D7%95%D7%91%D7%A8%20%D7%A1%D7%A4%D7%95%D7%A8%D7%98%20P460e%20Dynamic%20HSE%202024%20%28629%2C000%20%E2%82%AA%29%20%D7%A9%D7%9E%D7%95%D7%A4%D7%99%D7%A2%20%D7%91%D7%90%D7%AA%D7%A8" target="_blank" rel="noopener">לפרטים על הריינג' רובר בוואטסאפ</a>
+        </div>
+      </article>
+      <article class="scar">
+        <div class="ph"><img src="assets/mercedes-glc-300e-coupe-2025.jpg" width="720" height="960" alt="מרצדס GLC 300e 4MATIC קופה 2025" loading="lazy" decoding="async"><span class="badge">במלאי</span></div>
+        <div class="body">
+          <div class="brand">Mercedes-Benz</div>
+          <h3>מרצדס <bdi dir="ltr">GLC 300e 4MATIC</bdi> קופה 2025</h3>
+          <div class="price">409,000 ₪</div>
+          <ul>
+            <li>4,900 ק"מ בלבד</li>
+            <li>יד 00 פרטית</li>
+            <li>עלייה לכביש 05/2025</li>
+            <li>רמת גימור PREMIUM</li>
+            <li>מערכת שמע Burmester 3D</li>
+            <li>מצלמות 360°</li>
+            <li>מסך MBUX 11.9"</li>
+            <li>אחריות לשנתיים וחצי</li>
+          </ul>
+          <a class="btn wa" href="https://wa.me/972528885585?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%9E%D7%A8%D7%A6%D7%93%D7%A1%20GLC%20300e%204MATIC%20%D7%A7%D7%95%D7%A4%D7%94%202025%20%28409%2C000%20%E2%82%AA%29%20%D7%A9%D7%9E%D7%95%D7%A4%D7%99%D7%A2%D7%94%20%D7%91%D7%90%D7%AA%D7%A8" target="_blank" rel="noopener">לפרטים על ה-GLC בוואטסאפ</a>
+        </div>
+      </article>
+    </div>
+    <p class="note">הזמינות והמחיר עשויים להשתנות. לאישור זמינות ולתיאום צפייה פנו אלינו בוואטסאפ.</p>
   </div>
 </section>
 
@@ -400,10 +484,14 @@ footer p{color:var(--muted);font-size:13px;margin:6px 0}
       <div class="err" id="e-email">כתובת האימייל לא תקינה</div>
       <label for="c-notes">עוד משהו שחשוב לדעת? (לא חובה)</label>
       <textarea id="c-notes" rows="2" placeholder="למשל: דגם מדויק, חבילת גימור, טרייד-אין"></textarea>
+      <label class="consent-check" for="c-consent" style="display:flex;align-items:flex-start;gap:10px;margin:12px 0 10px;font-size:.88rem;line-height:1.45;cursor:pointer;color:var(--muted)">
+        <input type="checkbox" id="c-consent" name="consent" style="width:18px;height:18px;min-width:18px;margin-top:2px;accent-color:var(--gold,#d4af37);cursor:pointer">
+        <span>אני מאשר/ת ל־All in One Motors לחזור אליי בטלפון, בוואטסאפ או במייל לגבי הזמנת הרכב ועדכונים רלוונטיים.</span>
+      </label>
       <input type="text" name="hp" id="c-hp" class="aio-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
       <div class="navbtns lead-actions">
         <button class="btn btn-gold" type="submit" id="leadSubmit">שליחת הבריף אלינו</button>
-        <a class="btn wa" id="waSend" href="#" target="_blank" rel="noopener">שליחת הבריף בוואטסאפ</a>
+        <a class="btn wa" id="waSend" href="https://wa.me/972528885585" target="_blank" rel="noopener">שליחת הבריף בוואטסאפ</a>
       </div>
       <p class="lead-status" id="leadStatus" role="status" aria-live="polite"></p>
       </form>
@@ -420,7 +508,7 @@ footer p{color:var(--muted);font-size:13px;margin:6px 0}
 
 <section>
   <div class="wrap">
-    <a class="cross" href="#" id="electricLink">
+    <a class="cross" href="https://allinonegroup.co.il/electric/" id="electricLink">
       <p class="kicker">ALL IN ONE ELECTRIC</p>
       <h3>מזמינים רכב חשמלי או פלאג-אין? התקנת עמדת טעינה ביתית דרך ALL IN ONE ELECTRIC</h3>
       <p>אפשר לתאם את עמדת הטעינה כבר בזמן ההזמנה, כדי שהיא תחכה לכם כשהרכב מגיע.</p>
@@ -435,15 +523,16 @@ footer p{color:var(--muted);font-size:13px;margin:6px 0}
     <div class="fam">
       <a href="https://allinonegroup.co.il/academy/">ALL IN ONE ACADEMY</a>
       <span>All in One Motors</span>
-      <span>ALL IN ONE ELECTRIC</span>
-      <span>ALL IN ONE נדל״ן</span>
+      <a href="https://allinonegroup.co.il/electric/">ALL IN ONE ELECTRIC</a>
+      <a href="https://allinonegroup.co.il/real-estate/">ALL IN ONE נדל״ן</a>
     </div>
     <p>וואטסאפ: <a href="https://wa.me/972528885585" dir="ltr">052-888-5585</a></p>
     <p>קבוצת ALL IN ONE · הזמנת רכבי יוקרה בהתאמה אישית</p>
   </div>
 </footer>
 
-<div class="sticky"><a class="btn btn-gold" href="#config">בנו את ההזמנה שלכם</a></div>
+<div class="sticky"><a class="btn wa" href="https://wa.me/972528885585?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%9E-All%20in%20One%20Motors" target="_blank" rel="noopener">דברו איתנו בוואטסאפ · 052-888-5585</a></div>
+<a class="fab" href="https://wa.me/972528885585" target="_blank" rel="noopener" aria-label="וואטסאפ All in One Motors"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.3.7 4.5 1.9 6.4L4 29l7.9-1.8c1.3.7 2.7 1 4.1 1 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.9c-1.3 0-2.6-.3-3.7-1l-.3-.2-4.7 1.1 1.1-4.5-.2-.3c-.8-1.2-1.2-2.6-1.2-4.1 0-4.9 4-8.9 9-8.9s9 4 9 8.9-4 9-9 9zm5-6.7c-.3-.1-1.6-.8-1.9-.9-.3-.1-.4-.1-.6.1-.2.3-.7.9-.8 1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.2-1.4-.8-.7-1.4-1.6-1.5-1.9-.2-.3 0-.4.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.1c-.2-.5-.5-.5-.6-.5h-.5c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 1.8.8 2.5.8 3.4.7.5-.1 1.6-.7 1.9-1.3.2-.6.2-1.2.2-1.3-.1-.1-.3-.2-.6-.3z"/></svg></a>
 
 <script>
 (function(){
@@ -573,7 +662,7 @@ footer p{color:var(--muted);font-size:13px;margin:6px 0}
       utm_campaign: p.get('utm_campaign') || '', utm_content: p.get('utm_content') || '', utm_term: p.get('utm_term') || '',
       budget_tier: state.budget, model: state.model, exterior: state.exterior, interior: state.interior,
       timeline: state.timeline, notes: parts.join(' | '),
-      form_id: 'motorsLeadForm', consent: false, hp: document.getElementById('c-hp').value,
+      form_id: 'motorsLeadForm', consent: !!(document.getElementById('c-consent') && document.getElementById('c-consent').checked), hp: document.getElementById('c-hp').value,
       timestamp: new Date().toISOString(), client_ts: new Date().toISOString()
     };
   }
