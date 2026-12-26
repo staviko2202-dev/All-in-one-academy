@@ -1,5 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#0B132B"/>
-  <rect x="3" y="3" width="58" height="58" rx="12" fill="none" stroke="#D4AF37" stroke-width="3"/>
-  <text x="32" y="44" text-anchor="middle" font-family="Georgia, serif" font-size="34" font-weight="700" fill="#D4AF37">A</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="ALL IN ONE GROUP">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#12203d"/><stop offset="1" stop-color="#070d1a"/></linearGradient>
+    <linearGradient id="au" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1d98a"/><stop offset="0.5" stop-color="#d4a24a"/><stop offset="1" stop-color="#b8862f"/></linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
+  <rect x="2.5" y="2.5" width="59" height="59" rx="12" fill="none" stroke="url(#au)" stroke-width="2.5"/>
+  <path d="M14.474999999999998 52.0V50.35Q15.864999999999998 50.35 16.674999999999997 50.16Q17.485 49.97 17.99 49.385Q18.494999999999997 48.8 18.964999999999996 47.6L30.165 19.0H35.135L45.635 47.85Q46.075 48.97 46.435 49.5Q46.795 50.03 47.495000000000005 50.19Q48.195 50.35 49.525 50.35V52.0H34.025V50.35H36.435Q37.445 50.35 37.69 49.8Q37.935 49.25 37.565 48.25L29.645 26.5H29.494999999999997L21.584999999999997 48.4Q21.255 49.43 21.544999999999998 49.89Q21.834999999999997 50.35 22.865 50.35H24.875V52.0ZM23.585 40.45 23.735 38.56H35.325L35.445 40.45Z" fill="url(#au)"/>
+  
 </svg>
