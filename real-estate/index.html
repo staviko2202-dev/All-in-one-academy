@@ -174,6 +174,17 @@ footer .legal{border-top:1px solid #2a4070;margin-top:36px;padding-top:20px;font
 .lead-status.ok{color:var(--brass)}
 .lead-status.err{color:#a3261d}
 a.umb-chip{text-decoration:none}
+/* audit-fix 27.12: contact channel + WhatsApp lead fallback */
+.wa-cta{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:#1fa855;color:#fff!important;border:0;border-radius:999px;padding:12px 22px;font-weight:800;text-decoration:none;min-height:48px}
+.wa-cta:hover{background:#188a45}
+.hero-contact{margin-top:16px;color:var(--ink2);font-size:.98rem}
+.hero-contact a{color:inherit;font-weight:800;text-decoration:none;border-bottom:1px solid currentColor}
+.wa-float-re{position:fixed;right:16px;left:auto;bottom:16px;z-index:60;display:inline-flex;align-items:center;gap:8px;background:#1fa855;color:#fff!important;border-radius:999px;padding:12px 18px;font-weight:800;text-decoration:none;box-shadow:0 10px 28px rgba(0,0,0,.28);min-height:48px}
+.lead-wa{margin-top:12px}
+@media(max-width:760px){.wa-float-re{padding:12px;width:52px;height:52px}.wa-float-re span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}}
+body{padding-bottom:84px}
+.lead-wa[hidden]{display:none!important}
+.footer-contact a{color:var(--brass2);font-weight:800;text-decoration:none}
 </style>
 <!-- AIO-SEO v1 -->
 <meta name="theme-color" content="#0e1e3a">
@@ -481,7 +492,9 @@ a.umb-chip{text-decoration:none}
     <div class="hero-actions">
       <button class="cta-btn brass" type="button" data-intent="אני רוצה למכור נכס">אני רוצה למכור</button>
       <button class="cta-btn ghost" type="button" data-intent="אני מחפש לקנות נכס">אני מחפש לקנות</button>
+      <a class="wa-cta" href="https://wa.me/972528885585?text=%D7%A9%D7%9C%D7%95%D7%9D%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%90%D7%AA%D7%A8%20ALL%20IN%20ONE%20%D7%A0%D7%93%D7%9C%22%D7%9F%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.1s.9 2.4 1 2.6a9.3 9.3 0 0 0 3.6 3.2c1.3.6 1.9.6 2.5.5.4-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2z"/></svg>דברו איתנו בוואטסאפ</a>
     </div>
+    <p class="hero-contact">או בטלפון / וואטסאפ: <a href="tel:+972528885585" dir="ltr">052-888-5585</a></p>
     <div class="hero-points">
       <span><i></i>תיווך מורשה</span>
       <span><i></i>קנייה</span>
@@ -544,8 +557,8 @@ a.umb-chip{text-decoration:none}
       </div>
       <div class="svc-row">
         <div class="num">06</div>
-        <h3>בריכות שחייה ושירותים משלימים לוילות</h3>
-        <p>תכנון והקמת בריכת שחייה, וכל מה שמשלים וילה: חצר וגינה, מטבח חוץ, פרגולות ודקים, תאורת חוץ וגידור — מתואם עם השיפוץ והעיצוב, בלי לרדוף אחרי כמה קבלנים בנפרד.</p>
+        <h3>בריכות שחייה ומעטפת 360° לוילות</h3>
+        <p>תכנון והקמת בריכת שחייה, וכל מה שמשלים וילה: חצר וגינה, מטבח חוץ, פרגולות ודקים, תאורת חוץ וגידור — מתואם עם השיפוץ והעיצוב, בלי לרדוף אחרי כמה קבלנים בנפרד. במסגרת מעטפת ה־360° אפשר להשלים את הבית והחצר גם במסכי LED עמידים למים ובסאונד לגינה, דרך סיריוס אלקטרוניקה וגלובל סאונד.</p>
         <button class="go" type="button" data-intent="אני רוצה בריכת שחייה / שירותים משלימים לוילה">לבריכה איתנו ←</button>
       </div>
     </div>
@@ -655,6 +668,9 @@ a.umb-chip{text-decoration:none}
         <button class="btn primary lead-submit" type="submit" id="sendLead">שליחת הבריף אלינו</button>
         <p class="lead-status" id="leadStatus" role="status" aria-live="polite"></p>
         <p class="lead-status err" id="leadErr" role="alert"></p>
+        <div class="lead-wa" id="leadWaWrap" hidden>
+          <a class="wa-cta" id="leadWaBtn" href="https://wa.me/972528885585" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.1s.9 2.4 1 2.6a9.3 9.3 0 0 0 3.6 3.2c1.3.6 1.9.6 2.5.5.4-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2z"/></svg>שליחת הבריף בוואטסאפ · 052-888-5585</a>
+        </div>
         </form>
       </div>
 
@@ -748,6 +764,7 @@ a.umb-chip{text-decoration:none}
     </div>
     <div class="legal">
       <span>© ALL IN ONE נדל"ן · סתיו נחמיאס, מתווך מורשה</span>
+      <span class="footer-contact">טלפון / וואטסאפ: <a href="https://wa.me/972528885585" target="_blank" rel="noopener" dir="ltr">052-888-5585</a></span>
       <span>המידע באתר אינו ייעוץ משפטי או פיננסי.</span>
     </div>
   </div>
@@ -911,8 +928,18 @@ window.REALESTATE_LEAD_WEBHOOK_URL = window.REALESTATE_LEAD_WEBHOOK_URL || 'REAL
     };
     saveLeadLocally(lead);
     var sent = sendUnifiedLead(lead);
-    showStatus("leadStatus", sent ? "תודה! הבריף נשלח ונחזור אליכם בהקדם."
-                                  : "הבריף מוכן ונשמר. אפשר גם להעתיק אותו ולשלוח לנו ישירות.");
+    /* No dedicated Make webhook for Real Estate yet: hand the lead to WhatsApp (prefilled) so it never stays only in localStorage. */
+    var waWrap = document.getElementById("leadWaWrap");
+    var waBtn = document.getElementById("leadWaBtn");
+    if(waBtn){
+      var waLines = [out.textContent, "", "שם: " + name, "טלפון: " + normPhone(phoneRaw)];
+      if(email) waLines.push("אימייל: " + email);
+      waBtn.href = "https://wa.me/972528885585?text=" + encodeURIComponent(waLines.join("\n"));
+    }
+    if(waWrap) waWrap.hidden = false;
+    showStatus("leadStatus", sent ? "תודה! הבריף נשלח. אפשר גם לשלוח אותו אלינו בוואטסאפ בלחיצה על הכפתור הירוק."
+                                  : "הבריף מוכן. כדי שיגיע אלינו, לחצו על הכפתור הירוק ושלחו אותו בוואטסאפ ל־052-888-5585 (ההודעה כבר מוכנה, ונשלחת רק אחרי לחיצה על ״שלח״).");
+    if(waWrap) waWrap.scrollIntoView({behavior:"smooth", block:"nearest"});
   });
 
   /* mortgage calculator */
@@ -935,5 +962,6 @@ window.REALESTATE_LEAD_WEBHOOK_URL = window.REALESTATE_LEAD_WEBHOOK_URL || 'REAL
   calc();
 })();
 </script>
+<a class="wa-float-re" href="https://wa.me/972528885585?text=%D7%A9%D7%9C%D7%95%D7%9D%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%90%D7%AA%D7%A8%20ALL%20IN%20ONE%20%D7%A0%D7%93%D7%9C%22%D7%9F" target="_blank" rel="noopener" aria-label="וואטסאפ ל־ALL IN ONE נדל״ן, 052-888-5585"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.1s.9 2.4 1 2.6a9.3 9.3 0 0 0 3.6 3.2c1.3.6 1.9.6 2.5.5.4-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2z"/></svg><span>וואטסאפ · 052-888-5585</span></a>
 </body>
 </html>

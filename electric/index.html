@@ -187,6 +187,10 @@ footer .brands-line b{color:var(--volt)}
 .lead-status.ok{color:var(--gold-2,#F2D06B)}
 footer .brands-line a{color:inherit;text-decoration:none}
 footer .brands-line a:hover,footer .brands-line a:focus-visible{color:var(--volt);text-decoration:underline}
+/* audit-fix 27.12: LED + sound */
+.led-grid{grid-template-columns:1fr}
+@media(min-width:760px){.led-grid{grid-template-columns:1fr 1fr}}
+.led-card{border-color:var(--volt);background:linear-gradient(160deg,rgba(56,214,245,.10),var(--panel) 60%)}
 </style>
 <!-- AIO-SEO v1 -->
 <meta name="theme-color" content="#070d1a">
@@ -476,7 +480,7 @@ footer .brands-line a:hover,footer .brands-line a:focus-visible{color:var(--volt
       <div>
         <span class="badge"><span class="dot"></span>החנות בבנייה — בקרוב נפתחת</span>
         <h1>כל מוצרי החשמל לבית. <span class="gold">במקום אחד.</span></h1>
-        <p class="lead">מקררים, מכונות כביסה, מזגנים, טלוויזיות, תנורים ומוצרים קטנים — <b>ALL IN ONE ELECTRIC</b> מביאה את הבית כולו לחנות אחת, עם ייעוץ אישי ומחירים נגישים, בלי לרוץ בין חנויות.</p>
+        <p>מקררים, מכונות כביסה, מזגנים, טלוויזיות, תנורים ומוצרים קטנים — וגם <b>מסכי LED עמידים למים וסאונד לבית ולגינה</b>. <b>ALL IN ONE ELECTRIC</b> מביאה את הבית כולו למקום אחד, עם ייעוץ אישי ומחירים נגישים, בלי לרוץ בין חנויות.</p>
         <div class="hero-ctas">
           <a class="btn" href="#waitlist">הצטרפו לרשימת ההמתנה</a>
           <a class="btn ghost" href="#categories">מה יעלה לחנות?</a>
@@ -500,7 +504,7 @@ footer .brands-line a:hover,footer .brands-line a:focus-visible{color:var(--volt
   <div class="strip" aria-hidden="true">
     <div class="wrap">
       <span><b>⚡</b>מקררים</span><span><b>⚡</b>כביסה וייבוש</span><span><b>⚡</b>מיזוג אוויר</span>
-      <span><b>⚡</b>טלוויזיות</span><span><b>⚡</b>בישול ואפייה</span><span><b>⚡</b>קפה ומוצרים קטנים</span>
+      <span><b>⚡</b>טלוויזיות</span><span><b>⚡</b>בישול ואפייה</span><span><b>⚡</b>קפה ומוצרים קטנים</span><span><b>⚡</b>מסכי LED עמידים למים</span><span><b>⚡</b>סאונד לבית ולגינה</span>
     </div>
   </div>
 
@@ -571,6 +575,39 @@ footer .brands-line a:hover,footer .brands-line a:focus-visible{color:var(--volt
     </div>
   </section>
 
+  <!-- LED + sound (audit-fix 27.12) -->
+  <section id="led-sound">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">זמין כבר עכשיו · ייעוץ והזמנה ישירה</p>
+        <h2>מסכי LED עמידים למים וסאונד לבית ולגינה</h2>
+        <p>מעבר למוצרי החשמל לבית, ב־ALL IN ONE ELECTRIC אפשר לקבל כבר עכשיו ייעוץ והזמנה ישירה של מסכי LED עמידים למים ושל מערכות סאונד לבית ולגינה, דרך סיריוס אלקטרוניקה וגלובל סאונד.</p>
+      </div>
+      <div class="cats led-grid">
+        <article class="cat led-card">
+          <div class="cat-body">
+            <h3>מסכי LED עמידים למים</h3>
+            <p>מסך גדול לגינה, למרפסת או לחלל אירוח — לצפייה בסרטים, בספורט ובאירועים משפחתיים גם בחוץ. דרך סיריוס אלקטרוניקה.</p>
+            <div class="tags"><span>עמידים למים</span><span>לבית ולגינה</span><span>סיריוס אלקטרוניקה</span></div>
+            <button class="btn ghost small" type="button" data-cat="מסכי LED עמידים למים">מעניין אותי</button>
+          </div>
+        </article>
+        <article class="cat led-card">
+          <div class="cat-body">
+            <h3>סאונד לבית ולגינה</h3>
+            <p>מערכות שמע לסלון, לחצר ולגינה, שמתאימות לחלל ולשימוש שלכם. דרך גלובל סאונד.</p>
+            <div class="tags"><span>סאונד לבית</span><span>סאונד לגינה</span><span>גלובל סאונד</span></div>
+            <button class="btn ghost small" type="button" data-cat="סאונד לבית ולגינה">מעניין אותי</button>
+          </div>
+        </article>
+      </div>
+      <div class="hero-ctas" style="margin-top:22px">
+        <a class="btn volt" href="https://wa.me/972528885585?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%99%D7%99%D7%A2%D7%95%D7%A5%20%D7%A2%D7%9C%20%D7%9E%D7%A1%D7%9A%20LED%20%D7%A2%D7%9E%D7%99%D7%93%20%D7%9C%D7%9E%D7%99%D7%9D%20%D7%90%D7%95%20%D7%A1%D7%90%D7%95%D7%A0%D7%93%20%D7%9C%D7%91%D7%99%D7%AA%20%D7%95%D7%9C%D7%92%D7%99%D7%A0%D7%94" target="_blank" rel="noopener">לייעוץ בוואטסאפ · 052-888-5585</a>
+        <a class="btn ghost" href="#waitlist">השאירו פרטים בטופס</a>
+      </div>
+    </div>
+  </section>
+
   <!-- how it will work -->
   <section class="steps-sec" id="how">
     <div class="wrap">
@@ -614,7 +651,7 @@ footer .brands-line a:hover,footer .brands-line a:focus-visible{color:var(--volt
         <div class="brand-tile"><div class="en">ALL IN ONE<small>ACADEMY</small></div><p>קורסים דיגיטליים למקצועות מעשיים ורווחיים.</p></div>
         <div class="brand-tile"><div class="en">ALL IN ONE<small>MOTORS</small></div><p>קנייה ומכירה של רכבים, בליווי אישי.</p></div>
         <div class="brand-tile now"><div class="en">ALL IN ONE<small>ELECTRIC</small></div><p>מוצרי חשמל לבית — החנות בבנייה, בקרוב כאן.</p></div>
-        <div class="brand-tile"><div class="en">ALL IN ONE<small>NADLAN</small></div><p>נדל״ן — בקרוב.</p></div>
+        <a class="brand-tile" href="/real-estate/" style="text-decoration:none;color:inherit;display:block"><div class="en">ALL IN ONE<small>NADLAN</small></div><p>נדל״ן — תיווך, קנייה, מכירה, שיפוץ ועיצוב פנים. לאתר ←</p></a>
       </div>
     </div>
   </section>
@@ -646,6 +683,8 @@ footer .brands-line a:hover,footer .brands-line a:focus-visible{color:var(--volt
             <button type="button" class="chip" aria-pressed="false">טלוויזיות וסאונד</button>
             <button type="button" class="chip" aria-pressed="false">בישול ואפייה</button>
             <button type="button" class="chip" aria-pressed="false">קפה ומוצרים קטנים</button>
+            <button type="button" class="chip" aria-pressed="false">מסכי LED עמידים למים</button>
+            <button type="button" class="chip" aria-pressed="false">סאונד לבית ולגינה</button>
           </div>
         </div>
         <div class="field">
@@ -663,7 +702,7 @@ footer .brands-line a:hover,footer .brands-line a:focus-visible{color:var(--volt
         <input type="text" name="hp" id="fHp" class="aio-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
         <button class="btn volt" type="submit" style="width:100%">שליחת הפרטים</button>
         <p class="err" id="formErr">מלאו שם וטלפון תקין כדי להכין את ההודעה.</p>
-        <p class="form-note">בלחיצה הפרטים נשלחים אלינו, ומוכנה גם הודעת וואטסאפ שאפשר לשלוח בלחיצה אחת.</p>
+        <p class="form-note">אחרי הלחיצה תופיע הודעת וואטסאפ מוכנה עם הפרטים שלכם. כדי שהפנייה תגיע אלינו, לחצו על ״שליחה בוואטסאפ״ ואז ״שלח״.</p>
         <p class="lead-status" id="leadStatus" role="status" aria-live="polite"></p>
         <div class="result" id="result" aria-live="polite">
           <pre id="resultText"></pre>
@@ -844,8 +883,9 @@ window.ELECTRIC_LEAD_WEBHOOK_URL = window.ELECTRIC_LEAD_WEBHOOK_URL || 'ELECTRIC
     if(!hp){
       saveLeadLocally(lead);
       var sent = sendUnifiedLead(lead);
+      /* No dedicated Make webhook for Electric yet: the lead reaches us through the prefilled WhatsApp button below. */
       status.textContent = sent ? 'תודה! הפרטים נשלחו. אפשר גם לשלוח לנו את ההודעה בוואטסאפ.'
-                                : 'הפרטים נשמרו. לשליחה מיידית אלינו, לחצו על "שליחה בוואטסאפ".';
+                                : 'הפרטים מוכנים לשליחה. כדי שהפנייה תגיע אלינו, לחצו על "שליחה בוואטסאפ" ושלחו את ההודעה (היא נשלחת רק אחרי לחיצה על "שלח").';
       status.className = 'lead-status show ok';
     }
     var lines = [
