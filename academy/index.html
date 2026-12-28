@@ -925,10 +925,22 @@ footer .brand{color:var(--ink)}
           <p class="ob-err" role="alert">נא לבחור את המטרה המרכזית שלך</p>
         </fieldset>
 
+        <div class="ob-field" data-ob-field="phone">
+          <label class="ob-label" for="ob-phone"><span class="ob-num" aria-hidden="true">5</span>טלפון נייד</label>
+          <input class="ob-input" id="ob-phone" name="phone" type="tel" dir="ltr" autocomplete="tel" inputmode="tel" required maxlength="20" placeholder="05X-XXXXXXX" aria-describedby="ob-e-phone">
+          <p class="ob-err" id="ob-e-phone" role="alert">נא למלא מספר טלפון ישראלי תקין, למשל 050-1234567</p>
+        </div>
+
+        <div class="ob-field" data-ob-field="email">
+          <label class="ob-label" for="ob-email"><span class="ob-num" aria-hidden="true">6</span>אימייל <span style="font-weight:500;opacity:.75">(לא חובה)</span></label>
+          <input class="ob-input" id="ob-email" name="email" type="email" dir="ltr" autocomplete="email" inputmode="email" maxlength="160" placeholder="name@example.com" aria-describedby="ob-e-email">
+          <p class="ob-err" id="ob-e-email" role="alert">נא למלא כתובת אימייל תקינה, למשל name@example.com</p>
+        </div>
+
         <div class="ob-hp" aria-hidden="true"><label>אל תמלאו שדה זה<input type="text" name="ob_hp" tabindex="-1" autocomplete="off"></label></div>
 
         <button class="btn ob-submit" type="submit">הכינו לי תוכנית אישית ומכתב מסתיו</button>
-        <p class="ob-note">התשובות נשמרות רק במכשיר שלכם, כדי שתוכלו לחזור לתוכנית ולמכתב בכל זמן. שיעור 12, ״שפה מכירתית״, פתוח לצפייה בחינם.</p>
+        <p class="ob-note">הפרטים והתשובות שלכם נשלחים לצוות האקדמיה, כדי שנוכל להכין לכם תוכנית עבודה אישית שמתאימה לרקע שלכם. התוכנית והמכתב נשמרים גם במכשיר שלכם, כדי שתוכלו לחזור אליהם בכל זמן. <a href="privacy.html" style="color:var(--gold-2);text-decoration:underline">מדיניות הפרטיות</a>. שיעור 12, ״שפה מכירתית״, פתוח לצפייה בחינם.</p>
       </form>
     </div>
 
@@ -1552,10 +1564,14 @@ footer .brand{color:var(--ink)}
 </script>
 <!-- AIO-ONBOARDING v1 SCRIPT START -->
 <script>
-/* Optional hook (ONLY after Stav's explicit go-live approval):
-     <script>window.ONBOARDING_WEBHOOK_URL = 'https://hook.eu1.make.com/...';<\/script>
-   Blank = safe no-op: nothing is sent anywhere, answers stay in this browser's localStorage. */
-window.ONBOARDING_WEBHOOK_URL = window.ONBOARDING_WEBHOOK_URL || '';
+/* AIO-ONBOARDING v2 (DRY-RUN DRAFT 2026-12-28): adds required phone + optional email, sends the
+   questionnaire to a NEW, dedicated Make webhook (onboarding scenario), never the Lesson 12 webhook.
+   >>> PLACEHOLDER — NEW ONBOARDING MAKE WEBHOOK URL GOES HERE, ONLY AFTER STAV'S EXPLICIT GO-LIVE APPROVAL <<<
+   Replace the empty string below with the URL of the NEW onboarding webhook, e.g.
+     window.ONBOARDING_WEBHOOK_URL = window.ONBOARDING_WEBHOOK_URL || 'https://hook.eu1.make.com/<NEW_ONBOARDING_WEBHOOK_ID>';
+   While it is blank (or still contains the placeholder text), NOTHING is sent anywhere.
+   The Lesson 12 webhook (scenario 9390997) is explicitly refused even if pasted here by mistake. */
+window.ONBOARDING_WEBHOOK_URL = window.ONBOARDING_WEBHOOK_URL || 'https://hook.eu1.make.com/6rroavnebbux37ftfpv19lv9gevgm58r'; /* NEW onboarding webhook 4371308, scenario 9460988 — approved by Stav 2026-12-28 */
 (function(){
   'use strict';
   var root = document.getElementById('onboardingSection');
@@ -1806,6 +1822,8 @@ window.ONBOARDING_WEBHOOK_URL = window.ONBOARDING_WEBHOOK_URL || '';
       source: 'academy-precourse-onboarding',
       name: a.name,
       full_name: a.name,
+      phone: a.phone || '',
+      email: a.email || '',
       experience: a.experience,
       experience_label: EXP[a.experience].label,
       sales_track: a.track,
@@ -1822,9 +1840,15 @@ window.ONBOARDING_WEBHOOK_URL = window.ONBOARDING_WEBHOOK_URL || '';
     else if(typeof window.aioGetAttribution === 'function'){ try{ var at = window.aioGetAttribution(); for(var k in at){ if(lead[k] === undefined) lead[k] = at[k]; } }catch(e){} }
     return lead;
   }
+  var LESSON12_HOOK = 'e3enm731p5civfsv9emeevt9aycfabl6'; /* never send onboarding answers to the Lesson 12 webhook */
+  function hookReady(url){
+    return typeof url === 'string' && /^https:\/\/hook\.eu1\.make\.com\/[a-z0-9]+$/i.test(url.trim()) &&
+      url.indexOf(LESSON12_HOOK) === -1 && !/NEW_ONBOARDING_WEBHOOK|\.\.\.|</.test(url);
+  }
   function sendHook(lead){
     var url = window.ONBOARDING_WEBHOOK_URL;
-    if(!url || typeof url !== 'string' || !/^https:\/\//.test(url) || lead.hp) return false;
+    if(!hookReady(url) || lead.hp) return false;
+    url = url.trim();
     var body = JSON.stringify(lead);
     try{
       if(navigator.sendBeacon && navigator.sendBeacon(url, new Blob([body], {type:'text/plain;charset=UTF-8'}))) return true;
@@ -1843,17 +1867,21 @@ window.ONBOARDING_WEBHOOK_URL = window.ONBOARDING_WEBHOOK_URL || '';
   form.addEventListener('submit', function(ev){
     ev.preventDefault();
     var name = $('ob-name').value.trim();
-    var a = {name: name, experience: checked('ob_experience'), track: checked('ob_track'), goal: checked('ob_goal'),
+    var phoneRaw = $('ob-phone') ? $('ob-phone').value.trim() : '';
+    var email = $('ob-email') ? $('ob-email').value.trim() : '';
+    var a = {name: name, phone: normalizeIsraeliPhone(phoneRaw), email: email,
+             experience: checked('ob_experience'), track: checked('ob_track'), goal: checked('ob_goal'),
              hp: (form.querySelector('[name="ob_hp"]') || {}).value || '', savedAt: new Date().toISOString()};
     var ok = true, firstBad = null;
-    [['name', name.length < 2 || !/[A-Za-z\u0590-\u05FF]/.test(name)], ['experience', !a.experience], ['track', !a.track], ['goal', !a.goal]].forEach(function(pair){
+    [['name', name.length < 2 || !/[A-Za-z\u0590-\u05FF]/.test(name)], ['experience', !a.experience], ['track', !a.track], ['goal', !a.goal],
+     ['phone', !isValidIsraeliPhone(phoneRaw)], ['email', email !== '' && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)]].forEach(function(pair){
       var good = setInvalid(pair[0], pair[1]);
       if(!good && !firstBad) firstBad = pair[0];
       ok = good && ok;
     });
     if(!ok){
       var box = form.querySelector('[data-ob-field="' + firstBad + '"]');
-      if(box){ box.scrollIntoView({behavior:'smooth', block:'center'}); var f = box.querySelector('input'); if(f && firstBad === 'name') f.focus({preventScroll:true}); }
+      if(box){ box.scrollIntoView({behavior:'smooth', block:'center'}); var f = box.querySelector('input'); if(f && (firstBad === 'name' || firstBad === 'phone' || firstBad === 'email')) f.focus({preventScroll:true}); }
       return;
     }
     save(a);
@@ -1867,9 +1895,44 @@ window.ONBOARDING_WEBHOOK_URL = window.ONBOARDING_WEBHOOK_URL || '';
     if(box) box.classList.remove('ob-invalid');
   });
   $('ob-name').addEventListener('input', function(){ setInvalid('name', false); });
+  ['phone', 'email'].forEach(function(k){
+    var el = $('ob-' + k);
+    if(el) el.addEventListener('input', function(){ setInvalid(k, false); });
+  });
+
+  /* Same Israeli phone rules as the Lesson 12 form (#leadForm) */
+  function normalizeIsraeliPhone(raw){
+    var d = String(raw || '').replace(/\D/g, '');
+    if(d.indexOf('00972') === 0) d = d.slice(5);
+    else if(d.indexOf('972') === 0) d = d.slice(3);
+    if(d && d.charAt(0) !== '0') d = '0' + d;
+    return d;
+  }
+  function isValidIsraeliPhone(raw){
+    var d = normalizeIsraeliPhone(raw);
+    return /^05\d{8}$/.test(d) || /^0[2-489]\d{7}$/.test(d) || /^07\d{8}$/.test(d);
+  }
+
+  /* Prefill name / phone / email from the last Lesson 12 lead saved in this browser
+     (localStorage key academy_lesson12_leads), only into fields that are still empty. */
+  (function prefillFromLesson12(){
+    try{
+      var list = JSON.parse(localStorage.getItem('academy_lesson12_leads') || '[]');
+      if(!Array.isArray(list) || !list.length) return;
+      var last = null;
+      for(var i = list.length - 1; i >= 0; i--){ if(list[i] && typeof list[i] === 'object'){ last = list[i]; break; } }
+      if(!last) return;
+      var n = $('ob-name'), p = $('ob-phone'), e = $('ob-email');
+      if(n && !n.value && (last.name || last.full_name)) n.value = String(last.name || last.full_name);
+      if(p && !p.value && last.phone && isValidIsraeliPhone(last.phone)) p.value = normalizeIsraeliPhone(last.phone);
+      if(e && !e.value && last.email && /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(String(last.email))) e.value = String(last.email);
+    }catch(err){}
+  })();
 
   function fill(a){
     $('ob-name').value = a.name || '';
+    if($('ob-phone') && a.phone) $('ob-phone').value = a.phone;
+    if($('ob-email') && a.email) $('ob-email').value = a.email;
     [['ob_experience', a.experience], ['ob_track', a.track], ['ob_goal', a.goal]].forEach(function(pair){
       var el = pair[1] && form.querySelector('input[name="' + pair[0] + '"][value="' + pair[1] + '"]');
       if(el) el.checked = true;
