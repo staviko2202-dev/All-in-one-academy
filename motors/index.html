@@ -119,6 +119,36 @@ footer p{color:var(--muted);font-size:13px;margin:6px 0}
 .nav .btn-wa{background:#25D366;border-color:#25D366;color:#062b14}
 @media (max-width:760px){.fab{bottom:calc(84px + env(safe-area-inset-bottom))}}
 @media (min-width:760px){.stock{grid-template-columns:repeat(2,1fr)}.svc{grid-template-columns:repeat(3,1fr)}}
+
+/* ---- luxury inventory (added cars) ---- */
+.inv-head{margin-top:34px;padding-top:26px;border-top:1px solid var(--line)}
+.inv-head h3{font-size:22px;margin:0 0 6px;font-weight:900}
+.inv-head p{color:var(--muted);margin:0 0 16px;font-size:15px}
+.inv-car .ph{aspect-ratio:4/3}
+.inv-thumbs{display:flex;gap:8px;overflow-x:auto;padding:10px 12px 0;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.inv-thumbs::-webkit-scrollbar{display:none}
+.inv-thumb{flex:0 0 64px;height:48px;padding:0;border:1.5px solid transparent;border-radius:8px;overflow:hidden;background:#070c1c;cursor:pointer;opacity:.7}
+.inv-thumb.on{border-color:var(--gold);opacity:1}
+.inv-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.inv-specs{display:flex!important;flex-wrap:wrap;gap:6px!important;grid-template-columns:none!important;margin:0 0 12px!important}
+.inv-specs li{border:1px solid var(--line);border-radius:999px;padding:3px 12px!important;font-size:13.5px!important;color:var(--gold2)!important}
+.inv-specs li:before{display:none}
+.inv-short{color:#e6e9f2;font-size:15px;margin:0 0 10px}
+.inv-more{margin:0 0 16px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.02)}
+.inv-more summary{cursor:pointer;padding:9px 14px;color:var(--gold);font-weight:700;font-size:14px;list-style:none}
+.inv-more summary::-webkit-details-marker{display:none}
+.inv-more summary:after{content:" +";font-weight:900}
+.inv-more[open] summary:after{content:" −"}
+.inv-more div{padding:0 14px 10px;color:var(--muted);font-size:14.5px}
+.inv-more p{margin:0 0 4px}
+.inv-car .btn{margin-top:auto}
+.inv-car .body{display:flex;flex-direction:column;flex:1}
+.inv-ph-empty{display:grid;place-items:center;background:radial-gradient(90% 80% at 50% 0%,rgba(212,175,55,.16),transparent 65%),linear-gradient(160deg,#0e1836,#070c1c)}
+.inv-empty-in{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;padding:18px}
+.inv-mono{width:54px;height:54px;border:1.5px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-weight:900;font-size:15px;letter-spacing:.06em}
+.inv-empty-name{font-weight:800;font-size:17px;color:#fff}
+.inv-empty-note{font-size:13px;color:var(--muted)}
+@media (min-width:760px){.stock.inv-grid{grid-template-columns:repeat(3,1fr)}}
 </style>
 <!-- AIO-SEO v1 -->
 <meta name="theme-color" content="#0B132B">
@@ -464,6 +494,243 @@ footer p{color:var(--muted);font-size:13px;margin:6px 0}
             <li>אחריות לשנתיים וחצי</li>
           </ul>
           <a class="btn wa" href="https://wa.me/972528885585?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%9E%D7%A8%D7%A6%D7%93%D7%A1%20GLC%20300e%204MATIC%20%D7%A7%D7%95%D7%A4%D7%94%202025%20%28409%2C900%20%E2%82%AA%29%20%D7%A9%D7%9E%D7%95%D7%A4%D7%99%D7%A2%D7%94%20%D7%91%D7%90%D7%AA%D7%A8" target="_blank" rel="noopener">לפרטים על ה-GLC בוואטסאפ</a>
+        </div>
+      </article>
+    </div>
+    <div class="inv-head">
+      <h3>עוד רכבי יוקרה מהמלאי שלנו</h3>
+      <p>עוד 21 רכבים שזמינים אצלנו. לפרטים, תמונות נוספות ותיאום צפייה דברו איתנו בוואטסאפ.</p>
+    </div>
+    <div class="stock inv-grid">
+      <article class="scar inv-car" id="car-range-rover-vogue-400se" data-car="range-rover-vogue-400se">
+        <div class="ph"><img src="img/range-rover-vogue-400se-01.webp" width="442" height="786" alt="ריינג&#x27; רובר ווג 400SE" loading="lazy" decoding="async"><span class="badge">במלאי</span></div><div class="inv-thumbs"><button type="button" class="inv-thumb on" data-src="img/range-rover-vogue-400se-01.webp" aria-label="תמונה 1 של ריינג&#x27; רובר ווג 400SE"><img src="img/range-rover-vogue-400se-01.webp" width="442" height="786" alt="" loading="lazy" decoding="async"></button><button type="button" class="inv-thumb" data-src="img/range-rover-vogue-400se-02.webp" aria-label="תמונה 2 של ריינג&#x27; רובר ווג 400SE"><img src="img/range-rover-vogue-400se-02.webp" width="442" height="787" alt="" loading="lazy" decoding="async"></button><button type="button" class="inv-thumb" data-src="img/range-rover-vogue-400se-03.webp" aria-label="תמונה 3 של ריינג&#x27; רובר ווג 400SE"><img src="img/range-rover-vogue-400se-03.webp" width="442" height="786" alt="" loading="lazy" decoding="async"></button><button type="button" class="inv-thumb" data-src="img/range-rover-vogue-400se-04.webp" aria-label="תמונה 4 של ריינג&#x27; רובר ווג 400SE"><img src="img/range-rover-vogue-400se-04.webp" width="442" height="786" alt="" loading="lazy" decoding="async"></button></div>
+        <div class="body">
+          <div class="brand">Land Rover</div>
+          <h3>ריינג&#x27; רובר ווג 400SE</h3>
+          <div class="price">920,000 ₪</div>
+          
+          <p class="inv-short">אם אתם מחפשים את פסגת היוקרה, הנוחות והנוכחות על הכביש – זה הרכב בשבילכם.</p><details class="inv-more"><summary>לתיאור המלא</summary><div><p>👑 Range Rover Vogue 400 SE Dynamic 2026 👑</p><p>אם אתם מחפשים את פסגת היוקרה, הנוחות והנוכחות על הכביש – זה הרכב בשבילכם.</p><p>Range Rover Vogue 400 SE Dynamic 2026 מציע שילוב מושלם של עיצוב בריטי יוקרתי, טכנולוגיה מתקדמת וביצועים עוצמתיים, עם חוויית נהיגה שאין לה מתחרים.</p><p>✨ בין היתר:</p><p>✅ מנוע עוצמתי עם ביצועים מרשימים</p><p>✅ מערכת הנעה כפולה חכמה (AWD)</p><p>✅ מתלי אוויר אדפטיביים לנוחות מקסימלית</p><p>✅ תא נוסעים מפואר בגימור יוקרתי עם חומרים איכותיים</p><p>✅ מושבי עור חשמליים עם חימום, אוורור וזיכרונות</p><p>✅ מערכת מולטימדיה מתקדמת עם מסכים גדולים וקישוריות מלאה</p><p>✅ מערכת שמע Premium איכותית</p><p>✅ גג פנורמי חשמלי</p><p>✅ מצלמות היקפיות 360° וחיישני חניה</p><p>✅ מערכות בטיחות מתקדמות וסיוע מלא לנהג</p><p>✅ תאורת LED Matrix מתקדמת</p><p>✅ כניסה והנעה ללא מפתח</p><p>✅ חבילת Dynamic המעניקה מראה ספורטיבי ויוקרתי במיוחד</p><p>🚘 רכב שמציע את כל מה שאפשר לבקש – יוקרה, עוצמה, טכנולוגיה ונוחות ברמה הגבוהה ביותר.</p><p>💰 אפשרות למימון בתנאים מעולים.</p><p>🔄 אפשרות לטרייד-אין.</p><p>📞 לפרטים נוספים והזמנה:</p></div></details>
+          <a class="btn wa" href="https://wa.me/972528885585?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%A8%D7%99%D7%99%D7%A0%D7%92%27%20%D7%A8%D7%95%D7%91%D7%A8%20%D7%95%D7%95%D7%92%20400SE%20%28920%2C000%20%E2%82%AA%29%20%D7%A9%D7%9E%D7%95%D7%A4%D7%99%D7%A2%20%D7%91%D7%90%D7%AA%D7%A8" target="_blank" rel="noopener">לפרטים על הרכב בוואטסאפ</a>
+        </div>
+      </article>
+      <article class="scar inv-car" id="car-bmw-x6m-competition-2026" data-car="bmw-x6m-competition-2026">
+        <div class="ph"><img src="img/bmw-x6m-competition-2026-01.webp" width="442" height="787" alt="ב.מ.וו X6 M Competition 2026" loading="lazy" decoding="async"><span class="badge">במלאי</span></div><div class="inv-thumbs"><button type="button" class="inv-thumb on" data-src="img/bmw-x6m-competition-2026-01.webp" aria-label="תמונה 1 של ב.מ.וו X6 M Competition 2026"><img src="img/bmw-x6m-competition-2026-01.webp" width="442" height="787" alt="" loading="lazy" decoding="async"></button><button type="button" class="inv-thumb" data-src="img/bmw-x6m-competition-2026-02.webp" aria-label="תמונה 2 של ב.מ.וו X6 M Competition 2026"><img src="img/bmw-x6m-competition-2026-02.webp" width="442" height="786" alt="" loading="lazy" decoding="async"></button><button type="button" class="inv-thumb" data-src="img/bmw-x6m-competition-2026-03.webp" aria-label="תמונה 3 של ב.מ.וו X6 M Competition 2026"><img src="img/bmw-x6m-competition-2026-03.webp" width="442" height="786" alt="" loading="lazy" decoding="async"></button><button type="button" class="inv-thumb" data-src="img/bmw-x6m-competition-2026-04.webp" aria-label="תמונה 4 של ב.מ.וו X6 M Competition 2026"><img src="img/bmw-x6m-competition-2026-04.webp" width="442" height="786" alt="" loading="lazy" decoding="async"></button></div>
+        <div class="body">
+          <div class="brand">BMW</div>
+          <h3>ב.מ.וו X6 M Competition 2026</h3>
+          <div class="price">880,000 ₪</div>
+          <ul class="inv-specs"><li>שנת 2026</li></ul>
+          <p class="inv-short">הכי זול בישראל – מחיר לבוא ולהעמיס!</p><details class="inv-more"><summary>לתיאור המלא</summary><div><p>🚨 למכירה – BMW X6M Competition 2026 🚨</p><p>💥 הכי זול בישראל – מחיר לבוא ולהעמיס!</p><p>צבע אפור בטון בשילוב ריפוד עור אדום מרהיב – שילוב שלא משאיר אף אחד אדיש.</p><p>מתחת למכסה המנוע מחכה מנוע V8 4.4 ליטר TwinPower Turbo עם 617 כוחות סוס, הנעה כפולה M xDrive וביצועים שמזניקים אתכם ל־100 קמ”ש בכ־3.7 שניות. (Edmunds)</p><p>✅ מערכת ההפעלה והמסכים החדשים של BMW</p><p>✅ כל מערכות הבטיחות המתקדמות</p><p>✅ חבילת Competition מלאה</p><p>✅ כל התוספות והאבזור הקיימים</p><p>✅ רכב ברמת גימור שלא מתפשרת על שום פרט</p><p>אם חיפשתם את ה־X6M Competition החדשה במחיר שלא קיים בשוק – זו ההזדמנות שלכם.</p></div></details>
+          <a class="btn wa" href="https://wa.me/972528885585?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%91.%D7%9E.%D7%95%D7%95%20X6%20M%20Competition%202026%20%28880%2C000%20%E2%82%AA%29%20%D7%A9%D7%9E%D7%95%D7%A4%D7%99%D7%A2%20%D7%91%D7%90%D7%AA%D7%A8" target="_blank" rel="noopener">לפרטים על הרכב בוואטסאפ</a>
+        </div>
+      </article>
+      <article class="scar inv-car" id="car-mercedes-gle-53-2026" data-car="mercedes-gle-53-2026">
+        <div class="ph inv-ph-empty" role="img" aria-label="תמונות מרצדס AMG GLE 53 קופה 2026 יישלחו בוואטסאפ"><span class="badge">במלאי</span><div class="inv-empty-in"><span class="inv-mono">AIO</span><span class="inv-empty-name">מרצדס AMG GLE 53 קופה 2026</span><span class="inv-empty-note">תמונות ופרטים נוספים נשלח לכם בוואטסאפ</span></div></div>
+        <div class="body">
+          <div class="brand">Mercedes-AMG</div>
+          <h3>מרצדס AMG GLE 53 קופה 2026</h3>
+          <div class="price">659,000 ₪</div>
+          <ul class="inv-specs"><li>שנת 2026</li><li>יד 00</li></ul>
+          <p class="inv-short">יוקרה של מרצדס. ביצועים של AMG. נוכחות שאי אפשר להתעלם ממנה.</p><details class="inv-more"><summary>לתיאור המלא</summary><div><p>🔥 MERCEDES-AMG GLE 53 COUPÉ 2026 🔥</p><p>⭐️ יוקרה של מרצדס. ביצועים של AMG. נוכחות שאי אפשר להתעלם ממנה.</p><p>🏎️ AMG GLE 53 4MATIC+ COUPÉ</p><p>🔥 מנוע 3.0 ליטר טורבו, 6 צילינדרים</p><p>⚡ מערכת Mild-Hybrid עם EQ Boost</p><p>💪 449 כ״ס</p><p>🚀 0–100 קמ״ש בכ־5 שניות</p><p>⚙️ גיר AMG SPEEDSHIFT TCT 9G</p><p>🛞 הנעת AMG Performance 4MATIC+ כפולה</p><p>📄 יד 00 – רישום ראשון על שם הלקוח!</p><p>💰 תשלום רק במסירת הרכב!</p><p>✨ אבזור AMG עשיר ומפנק:</p><p>• חבילת עיצוב AMG מלאה</p><p>• חישוקי AMG ספורטיביים גדולים</p><p>• מושבי ספורט AMG חשמליים</p><p>• זיכרונות למושבים</p><p>• חימום ואוורור במושבים</p><p>• ריפודי עור יוקרתיים</p><p>• הגה AMG Performance</p><p>• תאורת אווירה Ambient צבעונית</p><p>• צמד מסכים דיגיטליים רחבים</p><p>• מערכת מולטימדיה MBUX מתקדמת</p><p>• Apple CarPlay &amp; Android Auto</p><p>• מצלמות היקפיות 360°</p><p>• מערכת שמע פרימיום</p><p>• גג פנורמי חשמלי</p><p>• כניסה והנעה ללא מפתח</p><p>• דלת תא מטען חשמלית</p><p>• תאורת MULTIBEAM LED</p><p>• מתלי אוויר אדפטיביים</p><p>• בורר מצבי נהיגה AMG DYNAMIC SELECT</p><p>• בקרת שיוט אדפטיבית</p><p>• ניטור שטחים מתים</p><p>• שמירה ומרכוז נתיב</p><p>• בלימה אוטונומית ומערכות בטיחות מתקדמות</p><p>• אגזוז AMG ספורטיבי</p><p>• ועוד מגוון פינוקים ותוספות!</p><p>✅ אפשרויות מימון משתלמות</p><p>🔄 אפשרות טרייד-אין / החלפה</p><p>💳 התשלום במסירה</p><p>📝 00 על שם הלקוח</p></div></details>
+          <a class="btn wa" href="https://wa.me/972528885585?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%9E%D7%A8%D7%A6%D7%93%D7%A1%20AMG%20GLE%2053%20%D7%A7%D7%95%D7%A4%D7%94%202026%20%28659%2C000%20%E2%82%AA%29%20%D7%A9%D7%9E%D7%95%D7%A4%D7%99%D7%A2%20%D7%91%D7%90%D7%AA%D7%A8" target="_blank" rel="noopener">לפרטים על הרכב בוואטסאפ</a>
+        </div>
+      </article>
+      <article class="scar inv-car" id="car-mercedes-cle-53-2026" data-car="mercedes-cle-53-2026">
+        <div class="ph"><img src="img/mercedes-cle-53-2026-01.webp" width="960" height="720" alt="מרצדס AMG CLE 53 2026" loading="lazy" decoding="async"><span class="badge">במלאי</span></div><div class="inv-thumbs"><button type="button" class="inv-thumb on" data-src="img/mercedes-cle-53-2026-01.webp" aria-label="תמונה 1 של מרצדס AMG CLE 53 2026"><img src="img/mercedes-cle-53-2026-01.webp" width="960" height="720" alt="" loading="lazy" decoding="async"></button><button type="button" class="inv-thumb" data-src="img/mercedes-cle-53-2026-02.webp" aria-label="תמונה 2 של מרצדס AMG CLE 53 2026"><img src="img/mercedes-cle-53-2026-02.webp" width="960" height="720" alt="" loading="lazy" decoding="async"></button><button type="button" class="inv-thumb" data-src="img/mercedes-cle-53-2026-03.webp" aria-label="תמונה 3 של מרצדס AMG CLE 53 2026"><img src="img/mercedes-cle-53-2026-03.webp" width="960" height="720" alt="" loading="lazy" decoding="async"></button></div>
+        <div class="body">
+          <div class="brand">Mercedes-AMG</div>
+          <h3>מרצדס AMG CLE 53 2026</h3>
+          <div class="price">649,000 ₪</div>
+          <ul class="inv-specs"><li>שנת 2026</li><li>יד 00</li></ul>
+          <p class="inv-short">יבואן מקביל - מורשה משרד התחבורה / מספקים את מגוון דגמי מרצדס לשנת 2026 / אחריות יבואן רשמי / רישום 00 ברשיון ע&quot;ש הלקוח / מימון / טרייד / צבעים לבחירה</p><details class="inv-more"><summary>לתיאור המלא</summary><div><p>CLE 53 AMG דגמי 2026 החדשים גרסת הקצה במחיר הנמוך בישראל</p><p>קופה - קבריולט לבחירה</p><p>יבואן מקביל - מורשה משרד התחבורה / מספקים את מגוון דגמי מרצדס לשנת 2026 / אחריות יבואן רשמי / רישום 00 ברשיון ע&quot;ש הלקוח / מימון / טרייד / צבעים לבחירה</p></div></details>
+          <a class="btn wa" href="https://wa.me/972528885585?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%9E%D7%A8%D7%A6%D7%93%D7%A1%20AMG%20CLE%2053%202026%20%28649%2C000%20%E2%82%AA%29%20%D7%A9%D7%9E%D7%95%D7%A4%D7%99%D7%A2%20%D7%91%D7%90%D7%AA%D7%A8" target="_blank" rel="noopener">לפרטים על הרכב בוואטסאפ</a>
+        </div>
+      </article>
+      <article class="scar inv-car" id="car-bmw-x6-2026" data-car="bmw-x6-2026">
+        <div class="ph inv-ph-empty" role="img" aria-label="תמונות ב.מ.וו X6 2026 יישלחו בוואטסאפ"><span class="badge">במלאי</span><div class="inv-empty-in"><span class="inv-mono">AIO</span><span class="inv-empty-name">ב.מ.וו X6 2026</span><span class="inv-empty-note">תמונות ופרטים נוספים נשלח לכם בוואטסאפ</span></div></div>
+        <div class="body">
+          <div class="brand">BMW</div>
+          <h3>ב.מ.וו X6 2026</h3>
+          <div class="price">החל מ־549,000 ₪</div>
+          <ul class="inv-specs"><li>שנת 2026</li></ul>
+          <p class="inv-short">אם תמיד חלמתם על ה־SUV קופה היוקרתי של BMW – עכשיו זו ההזדמנות שלכם.</p><details class="inv-more"><summary>לתיאור המלא</summary><div><p>שוברים את השוק! 🚨</p><p>BMW X6 40i 2026 החדשה</p><p>אם תמיד חלמתם על ה־SUV קופה היוקרתי של BMW – עכשיו זו ההזדמנות שלכם.</p><p>✅ מנוע 3.0 ליטר טורבו B58</p><p>✅ 375 כוחות סוס</p><p>✅ תאוצה עוצמתית וביצועים מרשימים</p><p>✅ הנעה כפולה xDrive</p><p>✅ גיר אוטומטי 8 הילוכים</p><p>✅ זמינה בכל הצבעים</p><p>✅ זמינה עם כל רמות האבזור והתוספות</p><p>✅ אפשרות להתאמה אישית מלאה</p><p>✔️ אפשרויות מימון אטרקטיביות</p><p>✔️ אפשרות לטרייד-אין</p><p>✔️ אספקה מהירה</p><p>✔️ אחריות מלאה</p></div></details>
+          <a class="btn wa" href="https://wa.me/972528885585?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%91.%D7%9E.%D7%95%D7%95%20X6%202026%20%28549%2C000%20%E2%82%AA%29%20%D7%A9%D7%9E%D7%95%D7%A4%D7%99%D7%A2%20%D7%91%D7%90%D7%AA%D7%A8" target="_blank" rel="noopener">לפרטים על הרכב בוואטסאפ</a>
+        </div>
+      </article>
+      <article class="scar inv-car" id="car-chevrolet-corvette-1lt-2026" data-car="chevrolet-corvette-1lt-2026">
+        <div class="ph inv-ph-empty" role="img" aria-label="תמונות שברולט קורבט 1LT 2026 יישלחו בוואטסאפ"><span class="badge">במלאי</span><div class="inv-empty-in"><span class="inv-mono">AIO</span><span class="inv-empty-name">שברולט קורבט 1LT 2026</span><span class="inv-empty-note">תמונות ופרטים נוספים נשלח לכם בוואטסאפ</span></div></div>
+        <div class="body">
+          <div class="brand">Chevrolet</div>
+          <h3>שברולט קורבט 1LT 2026</h3>
+          <div class="price">529,000 ₪</div>
+          <ul class="inv-specs"><li>שנת 2026</li><li>יד 00</li></ul>
+          <p class="inv-short">אייקון אמריקאי אמיתי – מנוע מרכזי, עיצוב של סופרקאר וביצועים מטורפים!</p><details class="inv-more"><summary>לתיאור המלא</summary><div><p>🔥 CHEVROLET CORVETTE C8 1LT 2026 🔥</p><p>🇺🇸 אייקון אמריקאי אמיתי – מנוע מרכזי, עיצוב של סופרקאר וביצועים מטורפים!</p><p>🏎️ מנוע 6.2L V8 אטמוספרי</p><p>💪 קרוב ל־500 כ״ס</p><p>⚙️ גיר כפול מצמדים 8 הילוכים</p><p>🔥 הנעה אחורית</p><p>🚀 0–100 קמ״ש באזור ה־3 שניות</p><p>📄 יד 00 – רישום ראשון על שם הלקוח!</p><p>💰 תשלום רק במסירת הרכב!</p><p>✨ אבזור ופינוקים:</p><p>• מושבי ספורט חשמליים</p><p>• ריפודי עור איכותיים</p><p>• הגה ספורטיבי קטום</p><p>• לוח מחוונים דיגיטלי מלא</p><p>• מסך מולטימדיה מתקדם</p><p>• Apple CarPlay &amp; Android Auto</p><p>• מערכת שמע איכותית</p><p>• מצלמת רוורס</p><p>• כניסה והנעה ללא מפתח</p><p>• בקרת אקלים מפוצלת</p><p>• פנסי LED מלאים</p><p>• חישוקי ספורט מקוריים</p><p>• בורר מצבי נהיגה</p><p>• מערכת בקרת אחיזה וביצועים</p><p>• גג קשיח נשלף – חוויית נהיגה פתוחה בלחיצת יד</p><p>• תא מטען קדמי ואחורי</p><p>• מערכות בטיחות וסיוע מתקדמות</p><p>• ועוד מגוון תוספות!</p><p>✅ אפשרויות מימון משתלמות</p><p>🔄 אפשרות טרייד-אין / החלפה</p><p>💳 התשלום במסירה</p><p>📝 00 על שם הלקוח</p></div></details>
+          <a class="btn wa" href="https://wa.me/972528885585?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%A9%D7%91%D7%A8%D7%95%D7%9C%D7%98%20%D7%A7%D7%95%D7%A8%D7%91%D7%98%201LT%202026%20%28529%2C000%20%E2%82%AA%29%20%D7%A9%D7%9E%D7%95%D7%A4%D7%99%D7%A2%20%D7%91%D7%90%D7%AA%D7%A8" target="_blank" rel="noopener">לפרטים על הרכב בוואטסאפ</a>
+        </div>
+      </article>
+      <article class="scar inv-car" id="car-toyota-land-cruiser-2026" data-car="toyota-land-cruiser-2026">
+        <div class="ph inv-ph-empty" role="img" aria-label="תמונות טויוטה לנד קרוזר 2026 יישלחו בוואטסאפ"><span class="badge">במלאי</span><div class="inv-empty-in"><span class="inv-mono">AIO</span><span class="inv-empty-name">טויוטה לנד קרוזר 2026</span><span class="inv-empty-note">תמונות ופרטים נוספים נשלח לכם בוואטסאפ</span></div></div>
+        <div class="body">
+          <div class="brand">Toyota</div>
+          <h3>טויוטה לנד קרוזר 2026</h3>
+          <div class="price">485,000 ₪</div>
+          <ul class="inv-specs"><li>שנת 2026</li><li>יד 00</li></ul>
+          <p class="inv-short">הדגם המפואר והמאובזר ביותר! רכב חדש לחלוטין 🚘✨</p><details class="inv-more"><summary>לתיאור המלא</summary><div><p>🔥 TOYOTA LAND CRUISER 2026 – SAHARA 🔥</p><p>הדגם המפואר והמאובזר ביותר! רכב חדש לחלוטין 🚘✨</p><p>⚡ מנוע 2.4 טורבו בנזין Plug-In / היברידי</p><p>💪 הספק משולב – 326 כ״ס</p><p>🛞 הנעה כפולה 4X4</p><p>📄 יד 00 – רישום ראשון על שם הלקוח!</p><p>💰 תשלום רק במסירת הרכב!</p><p>✨ אבזור עשיר במיוחד:</p><p>• ריפודי עור יוקרתיים</p><p>• מושבים קדמיים חשמליים</p><p>• חימום ואוורור במושבים</p><p>• זיכרונות למושב הנהג</p><p>• גג שמש חשמלי</p><p>• מסך מולטימדיה ענק</p><p>• לוח מחוונים דיגיטלי</p><p>• Apple CarPlay &amp; Android Auto</p><p>• מצלמות היקפיות 360°</p><p>• מערכת שמע משודרגת</p><p>• בקרת אקלים מפוצלת</p><p>• כניסה והנעה ללא מפתח</p><p>• דלת תא מטען חשמלית</p><p>• תאורת LED מלאה</p><p>• חישוקי סגסוגת יוקרתיים</p><p>• בקרת שיוט אדפטיבית</p><p>• שמירה ומרכוז נתיב</p><p>• ניטור שטחים מתים</p><p>• התראה על תנועה חוצה מאחור</p><p>• מערכות בטיחות מתקדמות Toyota Safety Sense</p><p>• מגוון מצבי נהיגה ושטח</p><p>• ועוד מגוון פינוקים ותוספות!</p><p>✅ אפשרויות מימון משתלמות</p><p>🔄 אפשרות טרייד-אין / החלפה</p><p>💳 התשלום במסירה</p><p>📝 00 על שם הלקוח</p></div></details>
+          <a class="btn wa" href="https://wa.me/972528885585?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94%20%D7%9C%D7%A0%D7%93%20%D7%A7%D7%A8%D7%95%D7%96%D7%A8%202026%20%28485%2C000%20%E2%82%AA%29%20%D7%A9%D7%9E%D7%95%D7%A4%D7%99%D7%A2%20%D7%91%D7%90%D7%AA%D7%A8" target="_blank" rel="noopener">לפרטים על הרכב בוואטסאפ</a>
+        </div>
+      </article>
+      <article class="scar inv-car" id="car-toyota-land-cruiser-hybrid-2025" data-car="toyota-land-cruiser-hybrid-2025">
+        <div class="ph"><img src="img/toyota-land-cruiser-hybrid-2025-01.webp" width="720" height="960" alt="טויוטה לנד קרוזר היברידי 2025" loading="lazy" decoding="async"><span class="badge">במלאי</span></div><div class="inv-thumbs"><button type="button" class="inv-thumb on" data-src="img/toyota-land-cruiser-hybrid-2025-01.webp" aria-label="תמונה 1 של טויוטה לנד קרוזר היברידי 2025"><img src="img/toyota-land-cruiser-hybrid-2025-01.webp" width="720" height="960" alt="" loading="lazy" decoding="async"></button><button type="button" class="inv-thumb" data-src="img/toyota-land-cruiser-hybrid-2025-02.webp" aria-label="תמונה 2 של טויוטה לנד קרוזר היברידי 2025"><img src="img/toyota-land-cruiser-hybrid-2025-02.webp" width="720" height="960" alt="" loading="lazy" decoding="async"></button><button type="button" class="inv-thumb" data-src="img/toyota-land-cruiser-hybrid-2025-03.webp" aria-label="תמונה 3 של טויוטה לנד קרוזר היברידי 2025"><img src="img/toyota-land-cruiser-hybrid-2025-03.webp" width="720" height="960" alt="" loading="lazy" decoding="async"></button><button type="button" class="inv-thumb" data-src="img/toyota-land-cruiser-hybrid-2025-04.webp" aria-label="תמונה 4 של טויוטה לנד קרוזר היברידי 2025"><img src="img/toyota-land-cruiser-hybrid-2025-04.webp" width="720" height="960" alt="" loading="lazy" decoding="async"></button></div>
+        <div class="body">
+          <div class="brand">Toyota</div>
+          <h3>טויוטה לנד קרוזר היברידי 2025</h3>
+          <div class="price">459,000 ₪</div>
+          <ul class="inv-specs"><li>שנת 2025</li><li>50,000 ק&quot;מ</li><li>יד 00</li></ul>
+          <p class="inv-short">יכולת שטח של לנד קרוזר, עם כל הפינוקים של גרסת הפרימיום.</p><details class="inv-more"><summary>לתיאור המלא</summary><div><p>🔥 טויוטה לנד קרוזר היברידי פרימיום 2025 | יד 00 🔥</p><p>יכולת שטח של לנד קרוזר, עם כל הפינוקים של גרסת הפרימיום.</p><p>▪️ עלייה לכביש 07/2025</p><p>▪️ 50,000 ק״מ</p><p>▪️ יד 00</p><p>▪️ אחרי טיפול גדול כולל ברקסים</p><p>✨ אבזור ותוספות</p><p>✅ ג׳אנטים 20 אינץ׳ בשחור גרפיט ומדרגות צד</p><p>✅ מושבים חשמליים עם חימום, קירור וזיכרונות</p><p>✅ מקרר מובנה, מערכת שמע JBL וסאנרוף</p><p>✅ תאורת אווירה בתוספת תשלום</p><p>✅ כניסה והנעה ללא מפתח</p><p>✅ תצוגה עילית על השמשה ולוח שעונים דיגיטלי</p><p>✅ מסך מולטימדיה מרכזי גדול</p><p>✅ תא מטען חשמלי</p><p>✅ וו גרירה ובורר מצבי שטח</p><p>🔄 אפשרות למימון ולהחלפה</p></div></details>
+          <a class="btn wa" href="https://wa.me/972528885585?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%98%D7%95%D7%99%D7%95%D7%98%D7%94%20%D7%9C%D7%A0%D7%93%20%D7%A7%D7%A8%D7%95%D7%96%D7%A8%20%D7%94%D7%99%D7%91%D7%A8%D7%99%D7%93%D7%99%202025%20%28459%2C000%20%E2%82%AA%29%20%D7%A9%D7%9E%D7%95%D7%A4%D7%99%D7%A2%20%D7%91%D7%90%D7%AA%D7%A8" target="_blank" rel="noopener">לפרטים על הרכב בוואטסאפ</a>
+        </div>
+      </article>
+      <article class="scar inv-car" id="car-jeep-wrangler-rubicon-x-2026" data-car="jeep-wrangler-rubicon-x-2026">
+        <div class="ph inv-ph-empty" role="img" aria-label="תמונות ג&#x27;יפ רנגלר רוביקון X 2026 יישלחו בוואטסאפ"><span class="badge">במלאי</span><div class="inv-empty-in"><span class="inv-mono">AIO</span><span class="inv-empty-name">ג&#x27;יפ רנגלר רוביקון X 2026</span><span class="inv-empty-note">תמונות ופרטים נוספים נשלח לכם בוואטסאפ</span></div></div>
+        <div class="body">
+          <div class="brand">Jeep</div>
+          <h3>ג&#x27;יפ רנגלר רוביקון X 2026</h3>
+          <div class="price">459,000 ₪</div>
+          <ul class="inv-specs"><li>שנת 2026</li><li>יד 00</li></ul>
+          <p class="inv-short">הרוביקון בקצה העליון – מפואר, קשוח ומוכן לכל שטח!</p><details class="inv-more"><summary>לתיאור המלא</summary><div><p>🔥 JEEP WRANGLER RUBICON X 2026 🔥</p><p>🇺🇸 הרוביקון בקצה העליון – מפואר, קשוח ומוכן לכל שטח!</p><p>🚙 WRANGLER RUBICON X</p><p>⚡ מנוע 2.0 ליטר טורבו</p><p>💪 כ־270 כ״ס</p><p>⚙️ גיר אוטומטי 8 הילוכים</p><p>🛞 מערכת 4X4 מתקדמת</p><p>📄 יד 00 – רישום ראשון על שם הלקוח!</p><p>💰 תשלום רק במסירת הרכב!</p><p>🏔️ יכולות שטח אמיתיות של RUBICON:</p><p>• נעילות דיפרנציאל קדמית ואחורית</p><p>• ניתוק מוט מייצב קדמי אלקטרוני</p><p>• סרנים מחוזקים</p><p>• יחס העברה LOW לשטח טכני</p><p>• צמיגי שטח אגרסיביים</p><p>• מרווח גחון גבוה</p><p>• מיגוני גחון</p><p>• ווי גרירה אדומים</p><p>• מערכת Off-Road+</p><p>✨ Rubicon X – רמת אבזור מפנקת במיוחד:</p><p>• מושבים חשמליים</p><p>• מושבים מחוממים</p><p>• הגה מחומם</p><p>• ריפודים יוקרתיים</p><p>• מערכת מולטימדיה גדולה Uconnect</p><p>• Apple CarPlay &amp; Android Auto</p><p>• מערכת שמע Alpine Premium</p><p>• מצלמת שטח קדמית</p><p>• מצלמת רוורס</p><p>• כניסה והנעה ללא מפתח</p><p>• בקרת אקלים מפוצלת</p><p>• בקרת שיוט אדפטיבית</p><p>• ניטור שטחים מתים</p><p>• מערכות בטיחות וסיוע מתקדמות</p><p>• תאורת LED מלאה</p><p>• גג קשיח נפתח/מתפרק</p><p>• ועוד מגוון תוספות ופינוקים!</p><p>✅ אפשרויות מימון משתלמות</p><p>🔄 אפשרות טרייד-אין / החלפה</p><p>💳 התשלום במסירה</p><p>📝 00 על שם הלקוח</p></div></details>
+          <a class="btn wa" href="https://wa.me/972528885585?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%92%27%D7%99%D7%A4%20%D7%A8%D7%A0%D7%92%D7%9C%D7%A8%20%D7%A8%D7%95%D7%91%D7%99%D7%A7%D7%95%D7%9F%20X%202026%20%28459%2C000%20%E2%82%AA%29%20%D7%A9%D7%9E%D7%95%D7%A4%D7%99%D7%A2%20%D7%91%D7%90%D7%AA%D7%A8" target="_blank" rel="noopener">לפרטים על הרכב בוואטסאפ</a>
+        </div>
+      </article>
+      <article class="scar inv-car" id="car-mercedes-glc-300-coupe-2026" data-car="mercedes-glc-300-coupe-2026">
+        <div class="ph inv-ph-empty" role="img" aria-label="תמונות מרצדס GLC 300 קופה 2026 יישלחו בוואטסאפ"><span class="badge">במלאי</span><div class="inv-empty-in"><span class="inv-mono">AIO</span><span class="inv-empty-name">מרצדס GLC 300 קופה 2026</span><span class="inv-empty-note">תמונות ופרטים נוספים נשלח לכם בוואטסאפ</span></div></div>
+        <div class="body">
+          <div class="brand">Mercedes-Benz</div>
+          <h3>מרצדס GLC 300 קופה 2026</h3>
+          <div class="price">459,000 ₪</div>
+          <ul class="inv-specs"><li>שנת 2026</li><li>יד 00</li></ul>
+          <p class="inv-short">יוקרה, ספורט וסטייל של מרצדס בחבילה אחת מושלמת! ⭐️</p><details class="inv-more"><summary>לתיאור המלא</summary><div><p>🔥 MERCEDES-BENZ GLC 300 COUPÉ AMG 2026 🔥</p><p>יוקרה, ספורט וסטייל של מרצדס בחבילה אחת מושלמת! ⭐️</p><p>🚘 GLC 300 Coupé – חבילת AMG</p><p>⚡ מנוע 2.0 ליטר טורבו בנזין + Mild Hybrid</p><p>💪 כ־258 כ״ס + EQ Boost</p><p>🛞 הנעת 4MATIC כפולה</p><p>⚙️ תיבת 9G-TRONIC</p><p>📄 יד 00 – רישום ראשון על שם הלקוח!</p><p>💰 תשלום רק במסירת הרכב!</p><p>✨ אבזור עשיר ומפנק:</p><p>• חבילת עיצוב AMG Line</p><p>• חישוקי AMG ספורטיביים</p><p>• מושבים חשמליים</p><p>• זיכרונות למושבים</p><p>• חימום במושבים הקדמיים</p><p>• ריפודים משולבים יוקרתיים</p><p>• תאורת אווירה Ambient עם מגוון צבעים</p><p>• הגה ספורט AMG</p><p>• לוח מחוונים דיגיטלי מלא</p><p>• מערכת מולטימדיה MBUX עם מסך מרכזי גדול</p><p>• Apple CarPlay &amp; Android Auto</p><p>• מצלמות היקפיות 360°</p><p>• חיישני חניה קדמיים ואחוריים</p><p>• כניסה והנעה ללא מפתח</p><p>• דלת תא מטען חשמלית</p><p>• בקרת אקלים מתקדמת</p><p>• תאורת LED מתקדמת</p><p>• בקרת שיוט ומערכות סיוע לנהג</p><p>• ניטור שטחים מתים</p><p>• שמירה על נתיב</p><p>• בלימה אוטונומית</p><p>• בורר מצבי נהיגה DYNAMIC SELECT</p><p>• ועוד מגוון פינוקים ותוספות!</p><p>💸 – עסקה שלא רואים כל יום</p><p>✅ אפשרויות מימון משתלמות</p><p>🔄 אפשרות טרייד-אין / החלפה</p><p>💳 התשלום במסירה</p><p>📝 00 על שם הלקוח</p></div></details>
+          <a class="btn wa" href="https://wa.me/972528885585?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%9E%D7%A8%D7%A6%D7%93%D7%A1%20GLC%20300%20%D7%A7%D7%95%D7%A4%D7%94%202026%20%28459%2C000%20%E2%82%AA%29%20%D7%A9%D7%9E%D7%95%D7%A4%D7%99%D7%A2%20%D7%91%D7%90%D7%AA%D7%A8" target="_blank" rel="noopener">לפרטים על הרכב בוואטסאפ</a>
+        </div>
+      </article>
+      <article class="scar inv-car" id="car-porsche-taycan-4s" data-car="porsche-taycan-4s">
+        <div class="ph"><img src="img/porsche-taycan-4s-01.webp" width="720" height="960" alt="פורשה טייקן 4S" loading="lazy" decoding="async"><span class="badge">במלאי</span></div><div class="inv-thumbs"><button type="button" class="inv-thumb on" data-src="img/porsche-taycan-4s-01.webp" aria-label="תמונה 1 של פורשה טייקן 4S"><img src="img/porsche-taycan-4s-01.webp" width="720" height="960" alt="" loading="lazy" decoding="async"></button><button type="button" class="inv-thumb" data-src="img/porsche-taycan-4s-02.webp" aria-label="תמונה 2 של פורשה טייקן 4S"><img src="img/porsche-taycan-4s-02.webp" width="720" height="960" alt="" loading="lazy" decoding="async"></button><button type="button" class="inv-thumb" data-src="img/porsche-taycan-4s-03.webp" aria-label="תמונה 3 של פורשה טייקן 4S"><img src="img/porsche-taycan-4s-03.webp" width="720" height="960" alt="" loading="lazy" decoding="async"></button><button type="button" class="inv-thumb" data-src="img/porsche-taycan-4s-04.webp" aria-label="תמונה 4 של פורשה טייקן 4S"><img src="img/porsche-taycan-4s-04.webp" width="720" height="960" alt="" loading="lazy" decoding="async"></button></div>
+        <div class="body">
+          <div class="brand">Porsche</div>
+          <h3>פורשה טייקן 4S</h3>
+          <div class="price">439,000 ₪</div>
+          <ul class="inv-specs"><li>שנת 2022</li><li>40,000 ק&quot;מ</li><li>יד 01</li></ul>
+          <p class="inv-short">רכב יוקרה חשמלי עם ביצועים מסחררים ומפרט נדיר במיוחד.</p><details class="inv-more"><summary>לתיאור המלא</summary><div><p>⚡ למכירה | Porsche Taycan 4S 2022 ⚡</p><p>רכב יוקרה חשמלי עם ביצועים מסחררים ומפרט נדיר במיוחד.</p><p>✅ שנת 2022</p><p>✅ יד 01</p><p>✅ 40,000 ק”מ בלבד</p><p>✅ 580 כוחות סוס</p><p>✅ טווח נסיעה חשמלי של עד 530 ק”מ</p><p>מפרט עשיר במיוחד:</p><p>🔹 Performance Battery Plus</p><p>🔹 מסך שלישי לנוסע</p><p>🔹 חבילת מושבים 4+1</p><p>🔹 ליפטר קדמי (Front Axle Lift)</p><p>🔹 ספוילר אחורי חשמלי</p><p>🔹 פנסי LED Matrix</p><p>🔹 מושבים עם חימום</p><p>🔹 ריפוד עור בצבע Espresso</p><p>🔹 ג’אנטי Turbo יוקרתיים</p><p>🔹 מדבקת PPF להגנה מלאה על צבע הרכב</p><p>רכב שמור בקפדנות, עם שילוב מושלם של ביצועים, טכנולוגיה ויוקרה. מפרט שקשה למצוא בישראל – מוכן לעלות על הכביש.</p><p>💰 אפשרות למימון וטרייד-אין.</p></div></details>
+          <a class="btn wa" href="https://wa.me/972528885585?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%A4%D7%95%D7%A8%D7%A9%D7%94%20%D7%98%D7%99%D7%99%D7%A7%D7%9F%204S%20%28439%2C000%20%E2%82%AA%29%20%D7%A9%D7%9E%D7%95%D7%A4%D7%99%D7%A2%20%D7%91%D7%90%D7%AA%D7%A8" target="_blank" rel="noopener">לפרטים על הרכב בוואטסאפ</a>
+        </div>
+      </article>
+      <article class="scar inv-car" id="car-mercedes-cle-300-cabriolet-2025" data-car="mercedes-cle-300-cabriolet-2025">
+        <div class="ph"><img src="img/mercedes-cle-300-cabriolet-2025-01.webp" width="720" height="960" alt="מרצדס CLE 300 קבריולט 2025" loading="lazy" decoding="async"><span class="badge">במלאי</span></div><div class="inv-thumbs"><button type="button" class="inv-thumb on" data-src="img/mercedes-cle-300-cabriolet-2025-01.webp" aria-label="תמונה 1 של מרצדס CLE 300 קבריולט 2025"><img src="img/mercedes-cle-300-cabriolet-2025-01.webp" width="720" height="960" alt="" loading="lazy" decoding="async"></button><button type="button" class="inv-thumb" data-src="img/mercedes-cle-300-cabriolet-2025-02.webp" aria-label="תמונה 2 של מרצדס CLE 300 קבריולט 2025"><img src="img/mercedes-cle-300-cabriolet-2025-02.webp" width="720" height="960" alt="" loading="lazy" decoding="async"></button><button type="button" class="inv-thumb" data-src="img/mercedes-cle-300-cabriolet-2025-03.webp" aria-label="תמונה 3 של מרצדס CLE 300 קבריולט 2025"><img src="img/mercedes-cle-300-cabriolet-2025-03.webp" width="692" height="960" alt="" loading="lazy" decoding="async"></button><button type="button" class="inv-thumb" data-src="img/mercedes-cle-300-cabriolet-2025-04.webp" aria-label="תמונה 4 של מרצדס CLE 300 קבריולט 2025"><img src="img/mercedes-cle-300-cabriolet-2025-04.webp" width="720" height="960" alt="" loading="lazy" decoding="async"></button></div>
+        <div class="body">
+          <div class="brand">Mercedes-Benz</div>
+          <h3>מרצדס CLE 300 קבריולט 2025</h3>
+          <div class="price">429,000 ₪</div>
+          <ul class="inv-specs"><li>שנת 2025</li><li>12,000 ק&quot;מ</li><li>יד 00</li></ul>
+          <p class="inv-short">גג בד חשמלי שנפתח בלחיצת כפתור, עיצוב AMG ספורטיבי ותא נוסעים מפנק עם תאורת אווירה, מושבים קדמיים חשמליים עם חימום וזיכרונות, ומולטימדיה עם Apple CarPlay ו־Android Auto אלחוטיים.</p><details class="inv-more"><summary>לתיאור המלא</summary><div><p>️ מרצדס CLE 300 קבריולט AMG Line | שנת 2025</p><p>גג בד חשמלי שנפתח בלחיצת כפתור, עיצוב AMG ספורטיבי ותא נוסעים מפנק עם תאורת אווירה, מושבים קדמיים חשמליים עם חימום וזיכרונות, ומולטימדיה עם Apple CarPlay ו־Android Auto אלחוטיים.</p><p>▪️ יד 00 | נרכשה בארץ אחריות מורחבת</p><p>▪️ 12,000 ק״מ בלבד</p><p>🔄 אפשרות למימון ולהחלפה</p><p>📩 לפרטים ותיאום הגעה, שלחו הודעה ל־All in One Motors</p></div></details>
+          <a class="btn wa" href="https://wa.me/972528885585?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%9E%D7%A8%D7%A6%D7%93%D7%A1%20CLE%20300%20%D7%A7%D7%91%D7%A8%D7%99%D7%95%D7%9C%D7%98%202025%20%28429%2C000%20%E2%82%AA%29%20%D7%A9%D7%9E%D7%95%D7%A4%D7%99%D7%A2%20%D7%91%D7%90%D7%AA%D7%A8" target="_blank" rel="noopener">לפרטים על הרכב בוואטסאפ</a>
+        </div>
+      </article>
+      <article class="scar inv-car" id="car-jeep-grand-cherokee-2026" data-car="jeep-grand-cherokee-2026">
+        <div class="ph"><img src="img/jeep-grand-cherokee-2026-01.webp" width="720" height="960" alt="ג&#x27;יפ גרנד צ&#x27;רוקי 2026" loading="lazy" decoding="async"><span class="badge">במלאי</span></div><div class="inv-thumbs"><button type="button" class="inv-thumb on" data-src="img/jeep-grand-cherokee-2026-01.webp" aria-label="תמונה 1 של ג&#x27;יפ גרנד צ&#x27;רוקי 2026"><img src="img/jeep-grand-cherokee-2026-01.webp" width="720" height="960" alt="" loading="lazy" decoding="async"></button><button type="button" class="inv-thumb" data-src="img/jeep-grand-cherokee-2026-02.webp" aria-label="תמונה 2 של ג&#x27;יפ גרנד צ&#x27;רוקי 2026"><img src="img/jeep-grand-cherokee-2026-02.webp" width="720" height="960" alt="" loading="lazy" decoding="async"></button><button type="button" class="inv-thumb" data-src="img/jeep-grand-cherokee-2026-03.webp" aria-label="תמונה 3 של ג&#x27;יפ גרנד צ&#x27;רוקי 2026"><img src="img/jeep-grand-cherokee-2026-03.webp" width="720" height="960" alt="" loading="lazy" decoding="async"></button><button type="button" class="inv-thumb" data-src="img/jeep-grand-cherokee-2026-04.webp" aria-label="תמונה 4 של ג&#x27;יפ גרנד צ&#x27;רוקי 2026"><img src="img/jeep-grand-cherokee-2026-04.webp" width="720" height="960" alt="" loading="lazy" decoding="async"></button></div>
+        <div class="body">
+          <div class="brand">Jeep</div>
+          <h3>ג&#x27;יפ גרנד צ&#x27;רוקי 2026</h3>
+          <div class="price">429,000 ₪</div>
+          <ul class="inv-specs"><li>שנת 2026</li><li>יד 00</li></ul>
+          <p class="inv-short">מודל 2026 | חדש עם 0 ק״מ | יירשם יד 00 על שם הקונה!</p><details class="inv-more"><summary>לתיאור המלא</summary><div><p>🔥 ג׳יפ גרנד צ׳ירוקי LIMITED BLACK EDITION 🔥</p><p>מודל 2026 | חדש עם 0 ק״מ | יירשם יד 00 על שם הקונה!</p><p>יוקרה אמריקאית, עיצוב מושחר ונוכחות שאי אפשר לפספס 😎</p><p>✅ חבילת לאקשרי – LUXURY</p><p>✅ חבילת גרירה</p><p>✨ אבזור עשיר ומפנק:</p><p>▪️ ג׳נטים 20 אינץ׳ בגימור שחור</p><p>▪️ חבילת עיצוב חיצונית מושחרת</p><p>▪️ גג שמש פנורמי</p><p>▪️ חימום ואוורור למושבים הקדמיים</p><p>▪️ כיוון חשמלי למושבים הקדמיים</p><p>▪️ מצלמות 360° ומצלמת שטח קדמית</p><p>▪️ מראה מרכזית דיגיטלית עם תצוגת מצלמה</p><p>▪️ טעינה אלחוטית לנייד</p><p>▪️ כניסה והנעה ללא מפתח</p><p>▪️ תא מטען חשמלי</p><p>▪️ פנסי LED</p><p>▪️ חיישני חניה קדמיים ואחוריים</p><p>💳 אפשרות מימון והחלפה</p></div></details>
+          <a class="btn wa" href="https://wa.me/972528885585?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%92%27%D7%99%D7%A4%20%D7%92%D7%A8%D7%A0%D7%93%20%D7%A6%27%D7%A8%D7%95%D7%A7%D7%99%202026%20%28429%2C000%20%E2%82%AA%29%20%D7%A9%D7%9E%D7%95%D7%A4%D7%99%D7%A2%20%D7%91%D7%90%D7%AA%D7%A8" target="_blank" rel="noopener">לפרטים על הרכב בוואטסאפ</a>
+        </div>
+      </article>
+      <article class="scar inv-car" id="car-dodge-viper-rt10-1996" data-car="dodge-viper-rt10-1996">
+        <div class="ph"><img src="img/dodge-viper-rt10-1996-01.webp" width="1000" height="762" alt="דודג&#x27; וייפר RT/10 קבריולט 1996" loading="lazy" decoding="async"><span class="badge">במלאי</span></div>
+        <div class="body">
+          <div class="brand">Dodge</div>
+          <h3>דודג&#x27; וייפר RT/10 קבריולט 1996</h3>
+          <div class="price">399,000 ₪</div>
+          <ul class="inv-specs"><li>שנת 1996</li><li>30,000 ק&quot;מ</li><li>יד ראשונה בארץ</li></ul>
+          <p class="inv-short">אייקון אספנות בצבע אדום מקורי. מנוע V10 בנפח 8.0 ליטר, גיר ידני, 30,000 ק&quot;מ.</p><details class="inv-more"><summary>לתיאור המלא</summary><div><p>דודג&#x27; וייפר RT/10 קבריולט 1996 בצבע אדום מקורי, במצב תצוגה נדיר.</p><p>• 30,000 ק&quot;מ בלבד</p><p>• מנוע V10 בנפח 8.0 ליטר | גיר ידני 6 הילוכים</p><p>• יד ראשונה בארץ | שמורה ברמת אספנים</p></div></details>
+          <a class="btn wa" href="https://wa.me/972528885585?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%93%D7%95%D7%93%D7%92%27%20%D7%95%D7%99%D7%99%D7%A4%D7%A8%20RT/10%20%D7%A7%D7%91%D7%A8%D7%99%D7%95%D7%9C%D7%98%201996%20%28399%2C000%20%E2%82%AA%29%20%D7%A9%D7%9E%D7%95%D7%A4%D7%99%D7%A2%20%D7%91%D7%90%D7%AA%D7%A8" target="_blank" rel="noopener">לפרטים על הרכב בוואטסאפ</a>
+        </div>
+      </article>
+      <article class="scar inv-car" id="car-vw-grand-california-2022" data-car="vw-grand-california-2022">
+        <div class="ph"><img src="img/vw-grand-california-2022-01.webp" width="960" height="640" alt="פולקסווגן גרנד קליפורניה 2022" loading="lazy" decoding="async"><span class="badge">במלאי</span></div><div class="inv-thumbs"><button type="button" class="inv-thumb on" data-src="img/vw-grand-california-2022-01.webp" aria-label="תמונה 1 של פולקסווגן גרנד קליפורניה 2022"><img src="img/vw-grand-california-2022-01.webp" width="960" height="640" alt="" loading="lazy" decoding="async"></button><button type="button" class="inv-thumb" data-src="img/vw-grand-california-2022-02.webp" aria-label="תמונה 2 של פולקסווגן גרנד קליפורניה 2022"><img src="img/vw-grand-california-2022-02.webp" width="720" height="960" alt="" loading="lazy" decoding="async"></button><button type="button" class="inv-thumb" data-src="img/vw-grand-california-2022-03.webp" aria-label="תמונה 3 של פולקסווגן גרנד קליפורניה 2022"><img src="img/vw-grand-california-2022-03.webp" width="442" height="793" alt="" loading="lazy" decoding="async"></button><button type="button" class="inv-thumb" data-src="img/vw-grand-california-2022-04.webp" aria-label="תמונה 4 של פולקסווגן גרנד קליפורניה 2022"><img src="img/vw-grand-california-2022-04.webp" width="442" height="793" alt="" loading="lazy" decoding="async"></button><button type="button" class="inv-thumb" data-src="img/vw-grand-california-2022-05.webp" aria-label="תמונה 5 של פולקסווגן גרנד קליפורניה 2022"><img src="img/vw-grand-california-2022-05.webp" width="442" height="792" alt="" loading="lazy" decoding="async"></button><button type="button" class="inv-thumb" data-src="img/vw-grand-california-2022-06.webp" aria-label="תמונה 6 של פולקסווגן גרנד קליפורניה 2022"><img src="img/vw-grand-california-2022-06.webp" width="720" height="960" alt="" loading="lazy" decoding="async"></button></div>
+        <div class="body">
+          <div class="brand">Volkswagen</div>
+          <h3>פולקסווגן גרנד קליפורניה 2022</h3>
+          <div class="price">395,000 ₪</div>
+          <ul class="inv-specs"><li>שנת 2022</li><li>40,000 ק&quot;מ</li><li>יד 03</li></ul>
+          <p class="inv-short">בית נייד מקורי מהמפעל של פולקסווגן, ייבוא אישי. 40,000 ק&quot;מ, מנוע 2.0 טורבו דיזל.</p><details class="inv-more"><summary>לתיאור המלא</summary><div><p>פולקסווגן גרנד קליפורניה 2022, בית נייד מקורי מהמפעל של פולקסווגן, לא הסבה מקומית. ייבוא אישי.</p><p>• שנת 2022 | 40,000 ק&quot;מ</p><p>• מנוע 2.0 טורבו דיזל | רישיון ב&#x27; רגיל | וו גרירה</p><p>• יד 03 | טסט עד 05/2027</p><p>• מיטה זוגית, שירותים ומקלחת מובנים, מטבחון מלא, מים חמים וקרים, מזגן ופרגולה חשמלית מובנית</p><p>• אפשרות מימון והחלפה</p><p>• זמינה מיידית בארץ</p></div></details>
+          <a class="btn wa" href="https://wa.me/972528885585?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%A4%D7%95%D7%9C%D7%A7%D7%A1%D7%95%D7%95%D7%92%D7%9F%20%D7%92%D7%A8%D7%A0%D7%93%20%D7%A7%D7%9C%D7%99%D7%A4%D7%95%D7%A8%D7%A0%D7%99%D7%94%202022%20%28395%2C000%20%E2%82%AA%29%20%D7%A9%D7%9E%D7%95%D7%A4%D7%99%D7%A2%20%D7%91%D7%90%D7%AA%D7%A8" target="_blank" rel="noopener">לפרטים על הרכב בוואטסאפ</a>
+        </div>
+      </article>
+      <article class="scar inv-car" id="car-mercedes-eqe-450-plus" data-car="mercedes-eqe-450-plus">
+        <div class="ph"><img src="img/mercedes-eqe-450-plus-01.webp" width="720" height="960" alt="מרצדס EQE 450+" loading="lazy" decoding="async"><span class="badge">במלאי</span></div><div class="inv-thumbs"><button type="button" class="inv-thumb on" data-src="img/mercedes-eqe-450-plus-01.webp" aria-label="תמונה 1 של מרצדס EQE 450+"><img src="img/mercedes-eqe-450-plus-01.webp" width="720" height="960" alt="" loading="lazy" decoding="async"></button><button type="button" class="inv-thumb" data-src="img/mercedes-eqe-450-plus-02.webp" aria-label="תמונה 2 של מרצדס EQE 450+"><img src="img/mercedes-eqe-450-plus-02.webp" width="720" height="960" alt="" loading="lazy" decoding="async"></button><button type="button" class="inv-thumb" data-src="img/mercedes-eqe-450-plus-03.webp" aria-label="תמונה 3 של מרצדס EQE 450+"><img src="img/mercedes-eqe-450-plus-03.webp" width="720" height="960" alt="" loading="lazy" decoding="async"></button><button type="button" class="inv-thumb" data-src="img/mercedes-eqe-450-plus-04.webp" aria-label="תמונה 4 של מרצדס EQE 450+"><img src="img/mercedes-eqe-450-plus-04.webp" width="720" height="960" alt="" loading="lazy" decoding="async"></button></div>
+        <div class="body">
+          <div class="brand">Mercedes-Benz</div>
+          <h3>מרצדס EQE 450+</h3>
+          <div class="price">369,000 ₪</div>
+          
+          
+          <a class="btn wa" href="https://wa.me/972528885585?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%9E%D7%A8%D7%A6%D7%93%D7%A1%20EQE%20450%2B%20%28369%2C000%20%E2%82%AA%29%20%D7%A9%D7%9E%D7%95%D7%A4%D7%99%D7%A2%20%D7%91%D7%90%D7%AA%D7%A8" target="_blank" rel="noopener">לפרטים על הרכב בוואטסאפ</a>
+        </div>
+      </article>
+      <article class="scar inv-car" id="car-mercedes-amg-a45s" data-car="mercedes-amg-a45s">
+        <div class="ph"><img src="img/mercedes-amg-a45s-01.webp" width="895" height="960" alt="מרצדס AMG A45 S Edition" loading="lazy" decoding="async"><span class="badge">במלאי</span></div><div class="inv-thumbs"><button type="button" class="inv-thumb on" data-src="img/mercedes-amg-a45s-01.webp" aria-label="תמונה 1 של מרצדס AMG A45 S Edition"><img src="img/mercedes-amg-a45s-01.webp" width="895" height="960" alt="" loading="lazy" decoding="async"></button><button type="button" class="inv-thumb" data-src="img/mercedes-amg-a45s-02.webp" aria-label="תמונה 2 של מרצדס AMG A45 S Edition"><img src="img/mercedes-amg-a45s-02.webp" width="960" height="797" alt="" loading="lazy" decoding="async"></button><button type="button" class="inv-thumb" data-src="img/mercedes-amg-a45s-03.webp" aria-label="תמונה 3 של מרצדס AMG A45 S Edition"><img src="img/mercedes-amg-a45s-03.webp" width="540" height="960" alt="" loading="lazy" decoding="async"></button><button type="button" class="inv-thumb" data-src="img/mercedes-amg-a45s-04.webp" aria-label="תמונה 4 של מרצדס AMG A45 S Edition"><img src="img/mercedes-amg-a45s-04.webp" width="920" height="960" alt="" loading="lazy" decoding="async"></button></div>
+        <div class="body">
+          <div class="brand">Mercedes-AMG</div>
+          <h3>מרצדס AMG A45 S Edition</h3>
+          <div class="price">289,900 ₪</div>
+          <ul class="inv-specs"><li>שנת 2022</li><li>93,000 ק&quot;מ</li></ul>
+          <p class="inv-short">מכונת ביצועים מבית מרצדס-AMG עם מפרט צהוב שמשלים את המראה הספורטיבי. מושבי באקט AMG Performance עם תפרים צהובים, חגורות בטיחות צהובות, שטיחים עם מסגרת צהובה וקליפרים צהובים.</p><details class="inv-more"><summary>לתיאור המלא</summary><div><p>🔥 Mercedes-AMG A 45 S Edition | שנת 2022 🔥</p><p>421 כ״ס | 93,000 ק״מ בלבד</p><p>מכונת ביצועים מבית מרצדס-AMG עם מפרט צהוב שמשלים את המראה הספורטיבי. מושבי באקט AMG Performance עם תפרים צהובים, חגורות בטיחות צהובות, שטיחים עם מסגרת צהובה וקליפרים צהובים.</p><p>▪️ גג פנורמי ומסך כפול</p><p>▪️ תא נוסעים שמור, ללא קילופים או קרעים בעור</p><p>▪️ טיפול 100,000 ק״מ גדול כבר בוצע במוסך מרצדס, עם חשבונית להצגה</p><p>▪️ עבר ביטוחי נקי</p><p>▪️ אחריות מורחבת לשנתיים נוספות על הטורבו ומגוון חלקים נוספים, בהתאם לתנאי האחריות</p><p>🤝 אפשרות מימון והחלפה (טרייד־אין)</p></div></details>
+          <a class="btn wa" href="https://wa.me/972528885585?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%9E%D7%A8%D7%A6%D7%93%D7%A1%20AMG%20A45%20S%20Edition%20%28289%2C900%20%E2%82%AA%29%20%D7%A9%D7%9E%D7%95%D7%A4%D7%99%D7%A2%20%D7%91%D7%90%D7%AA%D7%A8" target="_blank" rel="noopener">לפרטים על הרכב בוואטסאפ</a>
+        </div>
+      </article>
+      <article class="scar inv-car" id="car-mercedes-gla-200-2026" data-car="mercedes-gla-200-2026">
+        <div class="ph"><img src="img/mercedes-gla-200-2026-01.webp" width="1000" height="762" alt="מרצדס GLA 200 Premium FL 2026" loading="lazy" decoding="async"><span class="badge">במלאי</span></div>
+        <div class="body">
+          <div class="brand">Mercedes-Benz</div>
+          <h3>מרצדס GLA 200 Premium FL 2026</h3>
+          <div class="price">272,900 ₪</div>
+          <ul class="inv-specs"><li>שנת 2026</li><li>2,000 ק&quot;מ</li><li>יד 01</li></ul>
+          <p class="inv-short">מרצדס GLA לבנה אחרי מתיחת הפנים, ברמת גימור Premium. 2,000 ק&quot;מ, יד 01.</p><details class="inv-more"><summary>לתיאור המלא</summary><div><p>מרצדס GLA 200 Premium FL שנת 2026, לבנה, אחרי מתיחת הפנים. יד 01, עם 2,000 ק&quot;מ. מנוע בנזין טורבו 1.3 ליטר, 163 כ&quot;ס, גיר אוטומטי.</p><p>האבזור לפי מפרט הגרסה:</p><p>• גג זכוכית פנורמי בפתיחה חשמלית</p><p>• לוח שעונים דיגיטלי ומסך מולטימדיה MBUX</p><p>• פנסי MULTIBEAM LED</p><p>• חישוקי סגסוגת 18 אינץ&#x27;</p><p>• חלונות אחוריים כהים ומראות צד מתקפלות חשמלית</p></div></details>
+          <a class="btn wa" href="https://wa.me/972528885585?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%9E%D7%A8%D7%A6%D7%93%D7%A1%20GLA%20200%20Premium%20FL%202026%20%28272%2C900%20%E2%82%AA%29%20%D7%A9%D7%9E%D7%95%D7%A4%D7%99%D7%A2%20%D7%91%D7%90%D7%AA%D7%A8" target="_blank" rel="noopener">לפרטים על הרכב בוואטסאפ</a>
+        </div>
+      </article>
+      <article class="scar inv-car" id="car-mercedes-eqa-250-plus-2026" data-car="mercedes-eqa-250-plus-2026">
+        <div class="ph"><img src="img/mercedes-eqa-250-plus-2026-01.webp" width="1000" height="762" alt="מרצדס EQA 250+ Signature 2026" loading="lazy" decoding="async"><span class="badge">במלאי</span></div><div class="inv-thumbs"><button type="button" class="inv-thumb on" data-src="img/mercedes-eqa-250-plus-2026-01.webp" aria-label="תמונה 1 של מרצדס EQA 250+ Signature 2026"><img src="img/mercedes-eqa-250-plus-2026-01.webp" width="1000" height="762" alt="" loading="lazy" decoding="async"></button><button type="button" class="inv-thumb" data-src="img/mercedes-eqa-250-plus-2026-02.webp" aria-label="תמונה 2 של מרצדס EQA 250+ Signature 2026"><img src="img/mercedes-eqa-250-plus-2026-02.webp" width="1000" height="762" alt="" loading="lazy" decoding="async"></button><button type="button" class="inv-thumb" data-src="img/mercedes-eqa-250-plus-2026-03.webp" aria-label="תמונה 3 של מרצדס EQA 250+ Signature 2026"><img src="img/mercedes-eqa-250-plus-2026-03.webp" width="1000" height="762" alt="" loading="lazy" decoding="async"></button><button type="button" class="inv-thumb" data-src="img/mercedes-eqa-250-plus-2026-04.webp" aria-label="תמונה 4 של מרצדס EQA 250+ Signature 2026"><img src="img/mercedes-eqa-250-plus-2026-04.webp" width="1000" height="762" alt="" loading="lazy" decoding="async"></button></div>
+        <div class="body">
+          <div class="brand">Mercedes-Benz</div>
+          <h3>מרצדס EQA 250+ Signature 2026</h3>
+          <div class="price">272,900 ₪</div>
+          <ul class="inv-specs"><li>שנת 2026</li><li>2,500 ק&quot;מ</li><li>יד 01</li></ul>
+          <p class="inv-short">מרצדס חשמלית מלאה בצבע שחור, ברמת גימור Signature. 2,500 ק&quot;מ, יד 01.</p><details class="inv-more"><summary>לתיאור המלא</summary><div><p>מרצדס EQA 250+ Signature שנת 2026, חשמלית מלאה בצבע שחור, ברמת הגימור Signature. יד 01, עם 2,500 ק&quot;מ. 190 כ&quot;ס וסוללה בקיבולת 70.5 קוט&quot;ש.</p><p>האבזור לפי מפרט הגרסה:</p><p>• גג שמש פנורמי</p><p>• מושבים קדמיים בכוונון חשמלי עם זיכרון</p><p>• תאורת אווירה בתא הנוסעים</p><p>• טעינה אלחוטית לטלפון</p><p>• מולטימדיה עם Apple CarPlay ו-Android Auto</p></div></details>
+          <a class="btn wa" href="https://wa.me/972528885585?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%9E%D7%A8%D7%A6%D7%93%D7%A1%20EQA%20250%2B%20Signature%202026%20%28272%2C900%20%E2%82%AA%29%20%D7%A9%D7%9E%D7%95%D7%A4%D7%99%D7%A2%20%D7%91%D7%90%D7%AA%D7%A8" target="_blank" rel="noopener">לפרטים על הרכב בוואטסאפ</a>
+        </div>
+      </article>
+      <article class="scar inv-car" id="car-bmw-i4-2025" data-car="bmw-i4-2025">
+        <div class="ph"><img src="img/bmw-i4-2025-01.webp" width="720" height="960" alt="ב.מ.וו i4 2025" loading="lazy" decoding="async"><span class="badge">במלאי</span></div><div class="inv-thumbs"><button type="button" class="inv-thumb on" data-src="img/bmw-i4-2025-01.webp" aria-label="תמונה 1 של ב.מ.וו i4 2025"><img src="img/bmw-i4-2025-01.webp" width="720" height="960" alt="" loading="lazy" decoding="async"></button><button type="button" class="inv-thumb" data-src="img/bmw-i4-2025-02.webp" aria-label="תמונה 2 של ב.מ.וו i4 2025"><img src="img/bmw-i4-2025-02.webp" width="720" height="960" alt="" loading="lazy" decoding="async"></button><button type="button" class="inv-thumb" data-src="img/bmw-i4-2025-03.webp" aria-label="תמונה 3 של ב.מ.וו i4 2025"><img src="img/bmw-i4-2025-03.webp" width="720" height="960" alt="" loading="lazy" decoding="async"></button><button type="button" class="inv-thumb" data-src="img/bmw-i4-2025-04.webp" aria-label="תמונה 4 של ב.מ.וו i4 2025"><img src="img/bmw-i4-2025-04.webp" width="720" height="960" alt="" loading="lazy" decoding="async"></button></div>
+        <div class="body">
+          <div class="brand">BMW</div>
+          <h3>ב.מ.וו i4 2025</h3>
+          <div class="price">235,000 ₪</div>
+          <ul class="inv-specs"><li>שנת 2025</li><li>20,000 ק&quot;מ</li><li>יד 00</li></ul>
+          <p class="inv-short">ב.מ.וו גראן קופה חשמלית בצבע לבן, עם 340 כ״ס, הנעה אחורית ו־20,000 ק״מ בלבד. יד 00.</p><details class="inv-more"><summary>לתיאור המלא</summary><div><p>⚡ BMW i4 eDrive40 שנת 2025 למכירה |</p><p>ב.מ.וו גראן קופה חשמלית בצבע לבן, עם 340 כ״ס, הנעה אחורית ו־20,000 ק״מ בלבד. יד 00.</p><p>* 0–100 קמ״ש בכ־5.6–5.7 שניות.</p><p>* טווח חשמלי מוצהר של כ־556–576 ק״מ, בהתאם לגרסה ולרמת הגימור.</p><p>* סוללה בקיבולת כ־81 קוט״ש נטו וטעינה מהירה DC עד 205 קילוואט.</p><p>* מרכב Gran Coupé עם 5 דלתות, 5 מקומות ותא מטען בנפח 470 ליטר.</p></div></details>
+          <a class="btn wa" href="https://wa.me/972528885585?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%91.%D7%9E.%D7%95%D7%95%20i4%202025%20%28235%2C000%20%E2%82%AA%29%20%D7%A9%D7%9E%D7%95%D7%A4%D7%99%D7%A2%20%D7%91%D7%90%D7%AA%D7%A8" target="_blank" rel="noopener">לפרטים על הרכב בוואטסאפ</a>
+        </div>
+      </article>
+      <article class="scar inv-car" id="car-ford-explorer-st-2022" data-car="ford-explorer-st-2022">
+        <div class="ph"><img src="img/ford-explorer-st-2022-01.webp" width="442" height="589" alt="פורד אקספלורר ST S-Pack 2022" loading="lazy" decoding="async"><span class="badge">במלאי</span></div><div class="inv-thumbs"><button type="button" class="inv-thumb on" data-src="img/ford-explorer-st-2022-01.webp" aria-label="תמונה 1 של פורד אקספלורר ST S-Pack 2022"><img src="img/ford-explorer-st-2022-01.webp" width="442" height="589" alt="" loading="lazy" decoding="async"></button><button type="button" class="inv-thumb" data-src="img/ford-explorer-st-2022-02.webp" aria-label="תמונה 2 של פורד אקספלורר ST S-Pack 2022"><img src="img/ford-explorer-st-2022-02.webp" width="442" height="589" alt="" loading="lazy" decoding="async"></button><button type="button" class="inv-thumb" data-src="img/ford-explorer-st-2022-03.webp" aria-label="תמונה 3 של פורד אקספלורר ST S-Pack 2022"><img src="img/ford-explorer-st-2022-03.webp" width="442" height="589" alt="" loading="lazy" decoding="async"></button></div>
+        <div class="body">
+          <div class="brand">Ford</div>
+          <h3>פורד אקספלורר ST S-Pack 2022</h3>
+          <div class="price">209,900 ₪</div>
+          <ul class="inv-specs"><li>שנת 2022</li><li>75,000 ק&quot;מ</li></ul>
+          <p class="inv-short">ג׳יפ אמריקאי גדול, מפנק וחזק, בגרסת ST הספורטיבית. מתאים למי שמחפש מרחב ונוחות לנסיעות משפחתיות, עם ביצועים של גרסת ספורט.</p><details class="inv-more"><summary>לתיאור המלא</summary><div><p>🚗 פורד אקספלורר ST S-Pack | שנת 2022 | 400 כ״ס</p><p>ג׳יפ אמריקאי גדול, מפנק וחזק, בגרסת ST הספורטיבית. מתאים למי שמחפש מרחב ונוחות לנסיעות משפחתיות, עם ביצועים של גרסת ספורט.</p><p>✅ 75,000 ק״מ</p><p>✅ מנוע EcoBoost V6 בנזין, 3.0 ליטר עם שני מגדשי טורבו</p><p>✅ 400 כוחות סוס והנעה כפולה</p><p>✅ רמת גימור ST S-Pack</p><p>✅ יד לבירור בשיחה</p></div></details>
+          <a class="btn wa" href="https://wa.me/972528885585?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%A4%D7%95%D7%A8%D7%93%20%D7%90%D7%A7%D7%A1%D7%A4%D7%9C%D7%95%D7%A8%D7%A8%20ST%20S-Pack%202022%20%28209%2C900%20%E2%82%AA%29%20%D7%A9%D7%9E%D7%95%D7%A4%D7%99%D7%A2%20%D7%91%D7%90%D7%AA%D7%A8" target="_blank" rel="noopener">לפרטים על הרכב בוואטסאפ</a>
         </div>
       </article>
     </div>
@@ -828,5 +1095,18 @@ footer p{color:var(--muted);font-size:13px;margin:6px 0}
   render();
 })();
 </script>
+
+<script>
+(function(){
+  document.querySelectorAll('.inv-thumbs').forEach(function(strip){
+    strip.addEventListener('click', function(e){
+      var b = e.target.closest('.inv-thumb'); if(!b) return;
+      var img = strip.parentNode.querySelector('.ph img'); if(!img) return;
+      img.src = b.getAttribute('data-src');
+      strip.querySelectorAll('.inv-thumb').forEach(function(x){ x.classList.toggle('on', x === b); });
+    });
+  });
+})();
+<\/script>
 </body>
 </html>
