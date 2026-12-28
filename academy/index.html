@@ -295,6 +295,13 @@ section{padding:64px 0}
 .soon-chips li{border:1px solid var(--line-soft);background:var(--panel);border-radius:999px;
   padding:6px 16px;font-weight:600;font-size:.96rem}
 .soon-chips li b{color:var(--gold);font-weight:800;font-size:.82rem;margin-inline-end:6px}
+/* upcoming courses: compact two-column grid on mobile */
+@media(max-width:759px){
+  .soon-chips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:16px}
+  .soon-chips li{border-radius:12px;padding:8px 10px;font-size:.9rem;line-height:1.35;
+    display:flex;flex-direction:column;justify-content:center;gap:1px;overflow-wrap:anywhere}
+  .soon-chips li b{margin-inline-end:0;font-size:.74rem;line-height:1.2}
+}
 .cert-figure{margin:0;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
   box-shadow:0 24px 60px rgba(0,0,0,.45)}
 .cert-figure img{width:100%;height:auto}
@@ -707,7 +714,7 @@ footer .brand{color:var(--ink)}
           "name": "איך לומדים?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "קורס דיגיטלי מוקלט: 25 שיעורים, קורס של מעל שעה, ושיעור 12 פתוח לצפייה בחינם לאחר הזנת פרטים ולחיצה על הכפתור. צופים מהמחשב או מהטלפון, בקצב שלכם, עם דוגמאות שאפשר ליישם בעסק מיד."
+            "text": "קורס דיגיטלי מוקלט: 25 שיעורים פרקטיים שיתנו לכם כלים לעולם העסקים והמכירות. שיעור 12 פתוח לצפייה בחינם לאחר הזנת פרטים ולחיצה על הכפתור. צופים מהמחשב או מהטלפון, בקצב שלכם, עם דוגמאות שאפשר ליישם בעסק מיד."
           }
         },
         {
@@ -1037,7 +1044,7 @@ footer .brand{color:var(--ink)}
         <h3>הדרך של ALL IN ONE ACADEMY</h3>
         <div class="vs-price">מחיר השקה מיוחד</div>
         <ul>
-          <li><b>25 שיעורים</b> של מקצוע בסיסי ופרקטי, מעל שעה, מהטלפון</li>
+          <li><b>25 שיעורים</b> של מקצוע בסיסי ופרקטי, מהטלפון, עם כלים לעולם העסקים והמכירות</li>
           <li>חומר מעשי במחיר נגיש, <b>בלי התחייבות למסלול ארוך</b></li>
           <li>שיטות מהשטח לאנשי מכירות ולאנשי עסקים</li>
           <li>ובהמשך: <b>קורסים פרונטליים אצל בעלי המקצוע</b> למי שרוצה להעמיק</li>
@@ -1083,7 +1090,7 @@ footer .brand{color:var(--ink)}
     <details class="syllabus">
       <summary>
         <span class="t">תוכנית הקורס המלאה</span>
-        <span class="meta"><b>25 שיעורים</b> · שיעור 12 בחינם לאחר הזנת פרטים · קורס של <b>מעל שעה</b></span>
+        <span class="meta"><b>25 שיעורים</b> · שיעור 12 בחינם לאחר הזנת פרטים · <b>קורס פרקטי</b> עם כלים לעולם העסקים והמכירות</span>
         <span class="open">לפתוח את הרשימה</span>
       </summary>
       <a class="syl-free" href="#free-lesson" style="text-decoration:none">
@@ -1162,6 +1169,15 @@ footer .brand{color:var(--ink)}
         <li><b>בקרוב</b>ציפורניים</li>
         <li><b>בקרוב</b>התקנת מערכות לרכב</li>
         <li><b>בקרוב</b>קסמים</li>
+        <li><b>בקרוב</b>רכיבה וטיפול בסוסים</li>
+        <li><b>בקרוב</b>אילוף כלבים</li>
+        <li><b>בקרוב</b>ריתוך</li>
+        <li><b>בקרוב</b>דיטיילינג לרכב</li>
+        <li><b>בקרוב</b>טיפול בבריכות</li>
+        <li><b>בקרוב</b>מתח נמוך</li>
+        <li><b>בקרוב</b>בניית אתרים</li>
+        <li><b>בקרוב</b>שיווק דיגיטלי</li>
+        <li><b>בקרוב</b>ספרות (תספורת וברברינג)</li>
       </ul>
     </div>
     <figure class="cert-figure">
@@ -1205,7 +1221,7 @@ footer .brand{color:var(--ink)}
         </div>
         <p>כלים מעשיים למכירות ולעסקים במחיר נגיש. מחיר ההשקה המיוחד ייחשף ב־1.1.2027 בשעה 09:00. נרשמים עכשיו לרשימת ההשקה ומקבלים את שיעור 12 בחינם.</p>
         <ul>
-          <li>25 שיעורים מוקלטים עם גישה ללא הגבלה, קורס של מעל שעה, מהמחשב או מהטלפון</li>
+          <li>קורס פרקטי שייתן לכם כלים לעולם העסקים והמכירות: 25 שיעורים מוקלטים עם גישה ללא הגבלה, מהמחשב או מהטלפון</li>
           <li>שיעור 12 פתוח לצפייה בחינם כבר עכשיו, לאחר הזנת פרטים ולחיצה על הכפתור</li>
           <li>שיעורים ממוקדים עם דוגמאות מהשטח, בקצב שלכם, גם בלי ניסיון קודם</li>
           <li>תעודת סיום אישית למי שמשלים את כל 25 השיעורים (לא הסמכה חיצונית)</li>
@@ -1246,7 +1262,7 @@ footer .brand{color:var(--ink)}
       </details>
       <details>
         <summary>איך לומדים?</summary>
-        <p>קורס דיגיטלי מוקלט עם גישה ללא הגבלה: 25 שיעורים, קורס של מעל שעה, ושיעור 12 פתוח לצפייה בחינם לאחר הזנת פרטים ולחיצה על הכפתור. צופים מהמחשב או מהטלפון, בקצב שלכם, עם דוגמאות שאפשר ליישם בעסק מיד.</p>
+        <p>קורס דיגיטלי מוקלט עם גישה ללא הגבלה: 25 שיעורים פרקטיים שיתנו לכם כלים לעולם העסקים והמכירות. שיעור 12 פתוח לצפייה בחינם לאחר הזנת פרטים ולחיצה על הכפתור. צופים מהמחשב או מהטלפון, בקצב שלכם, עם דוגמאות שאפשר ליישם בעסק מיד.</p>
       </details>
       <details>
         <summary>למי הקורס מתאים?</summary>
