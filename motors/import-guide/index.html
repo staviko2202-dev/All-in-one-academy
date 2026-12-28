@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="https://allinonegroup.co.il/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="https://allinonegroup.co.il/assets/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="https://allinonegroup.co.il/assets/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="apple-touch-icon" href="https://allinonegroup.co.il/assets/apple-touch-icon.png" sizes="180x180">
+<meta name="color-scheme" content="dark">
+<meta name="robots" content="index, follow">
+<meta name="description" content="ייבוא אישי רכב או ייבוא מקביל של רכב יוקרה? ההבדלים, מה זה יד 00 על שם הלקוח, התהליך שלב אחרי שלב ומה לבדוק לפני שמזמינים. All in One Motors, ראשון לציון.">
+<title>ייבוא אישי ומקביל של רכב יוקרה: המדריך המלא | All in One Motors</title>
+<style>
+:root{--navy:#0B132B;--navy2:#111b3a;--navy3:#18244a;--gold:#D4AF37;--gold2:#f1d98a;--white:#fff;--muted:#b9c0d4;--line:rgba(212,175,55,.28)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--navy);color:var(--white);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Rubik,"Heebo",Arial,sans-serif;line-height:1.65;font-size:16px;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1100px;margin:0 auto;padding:0 18px}
+header{position:sticky;top:0;z-index:10;background:rgba(11,19,43,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:62px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.08em}
+.logo .mark{width:36px;height:36px;border:1.5px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:12px;font-weight:900}
+.logo small{display:block;color:var(--gold);font-size:11px;letter-spacing:.22em;font-weight:700}
+.nav .btn{padding:9px 14px;font-size:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;padding:14px 22px;font-weight:800;font-size:16px;border:1.5px solid var(--gold);cursor:pointer;transition:.2s}
+.btn-gold{background:linear-gradient(135deg,var(--gold2),var(--gold));color:var(--navy);box-shadow:0 8px 30px rgba(212,175,55,.25)}
+.btn-ghost{background:transparent;color:var(--gold)}
+.hero{position:relative;padding:54px 0 44px;overflow:hidden;background:radial-gradient(120% 80% at 80% 0%,rgba(212,175,55,.18),transparent 60%),linear-gradient(180deg,#0d1633 0%,var(--navy) 100%)}
+.hero:after{content:"";position:absolute;inset:auto -20% -120px -20%;height:240px;background:radial-gradient(closest-side,rgba(212,175,55,.12),transparent);pointer-events:none}
+.eyebrow{display:inline-block;border:1px solid var(--line);color:var(--gold);border-radius:999px;padding:5px 14px;font-size:13px;font-weight:700;letter-spacing:.04em;margin-bottom:18px}
+.hero h1{font-size:38px;line-height:1.15;margin:0 0 14px;font-weight:900}
+.hero h1 span{display:block;background:linear-gradient(90deg,var(--gold2),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--muted);font-size:17px;margin:0 0 24px;max-width:560px}
+.hero .cta{display:flex;flex-direction:column;gap:12px}
+.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:30px}
+.trust div{border:1px solid var(--line);border-radius:14px;padding:12px 8px;text-align:center;background:rgba(255,255,255,.02)}
+.trust b{display:block;color:var(--gold);font-size:15px}
+.trust span{font-size:12px;color:var(--muted)}
+section{padding:46px 0}
+.kicker{color:var(--gold);font-weight:800;font-size:13px;letter-spacing:.14em;margin:0 0 6px}
+h2{font-size:28px;line-height:1.25;margin:0 0 10px;font-weight:900}
+.lead{color:var(--muted);margin:0 0 22px}
+.steps{display:grid;gap:12px}
+.step{display:flex;gap:14px;align-items:flex-start;background:var(--navy2);border:1px solid rgba(255,255,255,.06);border-radius:16px;padding:16px}
+.step .n{flex:0 0 38px;height:38px;border-radius:50%;background:rgba(212,175,55,.12);border:1px solid var(--gold);color:var(--gold);display:grid;place-items:center;font-weight:900}
+.step h3{margin:0 0 2px;font-size:17px}.step p{margin:0;color:var(--muted);font-size:14.5px}
+.models{display:grid;gap:14px}
+.card{position:relative;background:linear-gradient(160deg,var(--navy3),var(--navy2));border:1px solid var(--line);border-radius:20px;padding:20px;overflow:hidden}
+.card:before{content:"";position:absolute;top:0;right:0;left:0;height:3px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.card .num{position:absolute;left:16px;top:10px;font-size:44px;font-weight:900;color:rgba(212,175,55,.14);line-height:1}
+.card .brand{color:var(--gold);font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+.card h3{margin:4px 0 8px;font-size:21px;line-height:1.25}
+.card p{margin:0 0 12px;color:var(--muted);font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.tag{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:3px 10px;color:#e6e9f2}
+.card button{width:100%}
+.note{font-size:13px;color:var(--muted);margin-top:14px}
+.config{background:linear-gradient(180deg,var(--navy2),#0d1530);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.progress{display:flex;gap:6px;margin:6px 0 20px}
+.progress i{flex:1;height:4px;border-radius:4px;background:rgba(255,255,255,.1)}
+.progress i.on{background:var(--gold)}
+.q{display:none}.q.active{display:block}
+.q h3{margin:0 0 12px;font-size:19px}
+.opts{display:grid;gap:10px}
+.opt{display:flex;align-items:center;gap:12px;width:100%;text-align:right;background:var(--navy);border:1.5px solid rgba(255,255,255,.1);color:#fff;border-radius:14px;padding:14px 16px;font-size:16px;font-family:inherit;cursor:pointer}
+.opt .dot{width:20px;height:20px;border-radius:50%;border:2px solid var(--muted);flex:0 0 20px}
+.opt.sel{border-color:var(--gold);background:rgba(212,175,55,.08)}
+.opt.sel .dot{border-color:var(--gold);background:var(--gold);box-shadow:inset 0 0 0 3px var(--navy)}
+.swatch{width:22px;height:22px;border-radius:50%;border:1px solid rgba(255,255,255,.3);flex:0 0 22px}
+label{display:block;font-weight:700;margin:12px 0 6px;font-size:15px}
+input,textarea{width:100%;background:var(--navy);border:1.5px solid rgba(255,255,255,.12);color:#fff;border-radius:12px;padding:14px;font-size:16px;font-family:inherit}
+input:focus,textarea:focus{outline:none;border-color:var(--gold)}
+.err{color:#ffb4b4;font-size:13px;display:none;margin-top:4px}
+.navbtns{display:flex;gap:10px;margin-top:18px}
+.navbtns .btn{flex:1}
+.summary{background:var(--navy);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:14px;font-size:15px}
+.summary div{display:flex;justify-content:space-between;gap:10px;padding:5px 0;border-bottom:1px dashed rgba(255,255,255,.08)}
+.summary div:last-child{border-bottom:0}
+.summary span{color:var(--muted)}
+.wa{background:#25D366;border-color:#25D366;color:#062b14;width:100%}
+.consent{font-size:12.5px;color:var(--muted);margin-top:10px}
+.aio-hp{position:absolute!important;right:-9999px!important;width:1px!important;height:1px!important;opacity:0!important;pointer-events:none!important}
+.lead-actions{flex-direction:column}
+.lead-status{display:none;margin-top:10px;font-weight:700;color:var(--gold2);font-size:15px}
+.lead-status.show{display:block}
+.cross{display:block;border:1px solid var(--line);border-radius:20px;padding:22px 20px;background:radial-gradient(100% 120% at 0% 0%,rgba(212,175,55,.16),transparent 60%),var(--navy2)}
+.cross .kicker{margin-bottom:4px}
+.cross h3{margin:0 0 6px;font-size:20px;line-height:1.35}
+.cross p{margin:0;color:var(--muted);font-size:15px}
+footer{padding:36px 0 40px;border-top:1px solid var(--line);text-align:center}
+footer .fam{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:14px 0}
+footer .fam a,footer .fam span{border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:14px;color:#e6e9f2}
+footer p{color:var(--muted);font-size:13px;margin:6px 0}
+.sticky{position:fixed;bottom:0;right:0;left:0;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(11,19,43,.94);backdrop-filter:blur(10px);border-top:1px solid var(--line);z-index:9;display:none}
+.sticky .btn{width:100%}
+@media (max-width:760px){.sticky{display:block}body{padding-bottom:78px}}
+@media (min-width:760px){.hero h1{font-size:58px}.hero .cta{flex-direction:row}.models{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}.opts.two{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:360px){.hero h1{font-size:32px}}
+
+.stock{display:grid;gap:18px}
+.scar{background:linear-gradient(160deg,var(--navy3),var(--navy2));border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.scar .ph{position:relative;background:#070c1c;aspect-ratio:4/3;overflow:hidden}
+.scar .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.scar .badge{position:absolute;top:12px;right:12px;background:rgba(11,19,43,.82);border:1px solid var(--gold);color:var(--gold2);border-radius:999px;padding:4px 12px;font-size:12px;font-weight:800}
+.scar .body{padding:18px 18px 20px}
+.scar .brand{color:var(--gold);font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+.scar h3{margin:4px 0 6px;font-size:22px;line-height:1.25}
+.scar .price{font-size:26px;font-weight:900;color:var(--gold2);margin:4px 0 12px}
+.scar ul{list-style:none;margin:0 0 16px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:6px 12px}
+.scar li{color:#e6e9f2;font-size:14.5px;padding-right:16px;position:relative}
+.scar li:before{content:"";position:absolute;right:0;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--gold)}
+.scar .btn{width:100%}
+.svc{display:grid;gap:12px}
+.svc .step .n{font-size:18px}
+.fab{position:fixed;left:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:20;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.45);border:2px solid rgba(255,255,255,.25)}
+.fab svg{width:32px;height:32px;fill:#fff}
+.nav .btn-wa{background:#25D366;border-color:#25D366;color:#062b14}
+@media (max-width:760px){.fab{bottom:calc(84px + env(safe-area-inset-bottom))}}
+@media (min-width:760px){.stock{grid-template-columns:repeat(2,1fr)}.svc{grid-template-columns:repeat(3,1fr)}}
+
+/* ---- luxury inventory (added cars) ---- */
+.inv-head{margin-top:34px;padding-top:26px;border-top:1px solid var(--line)}
+.inv-head h3{font-size:22px;margin:0 0 6px;font-weight:900}
+.inv-head p{color:var(--muted);margin:0 0 16px;font-size:15px}
+.inv-car .ph{aspect-ratio:4/3}
+.inv-thumbs{display:flex;gap:8px;overflow-x:auto;padding:10px 12px 0;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.inv-thumbs::-webkit-scrollbar{display:none}
+.inv-thumb{flex:0 0 64px;height:48px;padding:0;border:1.5px solid transparent;border-radius:8px;overflow:hidden;background:#070c1c;cursor:pointer;opacity:.7}
+.inv-thumb.on{border-color:var(--gold);opacity:1}
+.inv-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.inv-specs{display:flex!important;flex-wrap:wrap;gap:6px!important;grid-template-columns:none!important;margin:0 0 12px!important}
+.inv-specs li{border:1px solid var(--line);border-radius:999px;padding:3px 12px!important;font-size:13.5px!important;color:var(--gold2)!important}
+.inv-specs li:before{display:none}
+.inv-short{color:#e6e9f2;font-size:15px;margin:0 0 10px}
+.inv-more{margin:0 0 16px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.02)}
+.inv-more summary{cursor:pointer;padding:9px 14px;color:var(--gold);font-weight:700;font-size:14px;list-style:none}
+.inv-more summary::-webkit-details-marker{display:none}
+.inv-more summary:after{content:" +";font-weight:900}
+.inv-more[open] summary:after{content:" −"}
+.inv-more div{padding:0 14px 10px;color:var(--muted);font-size:14.5px}
+.inv-more p{margin:0 0 4px}
+.inv-car .btn{margin-top:auto}
+.inv-car .body{display:flex;flex-direction:column;flex:1}
+.inv-ph-empty{display:grid;place-items:center;background:radial-gradient(90% 80% at 50% 0%,rgba(212,175,55,.16),transparent 65%),linear-gradient(160deg,#0e1836,#070c1c)}
+.inv-empty-in{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;padding:18px}
+.inv-mono{width:54px;height:54px;border:1.5px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-weight:900;font-size:15px;letter-spacing:.06em}
+.inv-empty-name{font-weight:800;font-size:17px;color:#fff}
+.inv-empty-note{font-size:13px;color:var(--muted)}
+@media (min-width:760px){.stock.inv-grid{grid-template-columns:repeat(3,1fr)}}
+.motors-faq{max-width:860px;margin:0 auto;padding:48px 20px}
+.motors-faq h2{font-size:clamp(24px,4vw,34px);margin:0 0 20px;color:var(--gold2)}
+.motors-faq details{background:var(--navy2);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:12px}
+.motors-faq summary{cursor:pointer;font-weight:700;font-size:17px}
+.motors-faq details[open] summary{color:var(--gold2)}
+.motors-faq details p{margin:10px 0 2px;color:var(--muted);line-height:1.7}
+.motors-faq details a{color:var(--gold2)}
+
+/* ---- local contact block ---- */
+.local-contact{padding:40px 0 10px}
+.local-card{max-width:860px;margin:0 auto;border:1px solid var(--line);border-radius:20px;padding:22px 20px;background:radial-gradient(100% 120% at 100% 0%,rgba(212,175,55,.14),transparent 60%),var(--navy2);text-align:center}
+.local-card h2{font-size:22px;margin:0 0 8px}
+.local-line{font-size:17px;font-weight:800;margin:0 0 12px}
+.local-line a{color:var(--gold2)}
+.local-hours{list-style:none;margin:0 0 14px;padding:0;color:var(--muted);font-size:15px}
+.local-hours li{margin:2px 0}
+.local-links{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.local-links a{border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:14px;color:var(--gold2)}
+
+/* ---- import guide ---- */
+.crumbs{font-size:13px;color:var(--muted);padding:14px 0 0}
+.crumbs a{color:var(--gold2)}
+.guide{max-width:820px}
+.guide h2{margin-top:6px}
+.guide h3{font-size:19px;margin:18px 0 6px}
+.guide p{color:#e6e9f2;margin:0 0 12px}
+.guide .lead{color:var(--muted);font-size:17px}
+.guide ul,.guide ol{margin:0 0 14px;padding:0 22px 0 0;color:#e6e9f2}
+.guide li{margin:0 0 8px}
+.guide .toc{border:1px solid var(--line);border-radius:16px;padding:14px 18px;background:rgba(255,255,255,.02);margin:18px 0 0}
+.guide .toc b{color:var(--gold2)}
+.guide .toc ol{margin:8px 0 0}
+.guide .toc a{color:#e6e9f2}
+.cmp{display:grid;gap:12px;margin:6px 0 14px}
+.cmp .card p{margin:0}
+.callout{border:1px solid var(--gold);border-radius:16px;padding:16px 18px;background:rgba(212,175,55,.07);margin:6px 0 14px}
+.callout b{color:var(--gold2)}
+.guide-cta{display:flex;flex-direction:column;gap:10px;margin-top:16px}
+.guide .motors-faq{max-width:none;padding:0}
+@media (min-width:760px){.cmp{grid-template-columns:repeat(2,1fr)}.guide-cta{flex-direction:row}}
+</style>
+<!-- AIO-SEO v1 -->
+<meta name="theme-color" content="#0B132B">
+<meta property="og:title" content="ייבוא אישי ומקביל של רכב יוקרה: המדריך המלא | All in One Motors">
+<meta property="og:description" content="ייבוא אישי רכב או ייבוא מקביל של רכב יוקרה? ההבדלים, מה זה יד 00 על שם הלקוח, התהליך שלב אחרי שלב ומה לבדוק לפני שמזמינים. All in One Motors, ראשון לציון.">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="he_IL">
+<meta property="og:site_name" content="All in One Motors">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://allinonegroup.co.il/assets/og/og-motors.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ALL IN ONE MOTORS — הזמנת רכבי יוקרה בהתאמה אישית">
+<meta name="twitter:image" content="https://allinonegroup.co.il/assets/og/og-motors.png">
+<meta name="twitter:title" content="ייבוא אישי ומקביל של רכב יוקרה: המדריך המלא | All in One Motors">
+<meta name="twitter:description" content="ייבוא אישי רכב או ייבוא מקביל של רכב יוקרה? ההבדלים, מה זה יד 00 על שם הלקוח, התהליך שלב אחרי שלב ומה לבדוק לפני שמזמינים. All in One Motors, ראשון לציון.">
+<!-- AIO-TRACKING v1 START: unified UTM/click-id attribution + Meta Pixel helper (no-op while META_PIXEL_ID is empty) -->
+<script>
+/* ALL IN ONE — unified tracking (AIO-TRACKING v1). Identical on all 4 core sites.
+   Go-live config (ONLY after Stav's explicit approval), placed BEFORE this block:
+     <script>
+       window.AIO_CONFIG = { META_PIXEL_ID: '1234567890', LEAD_WEBHOOK_URL: 'https://hook.eu1.make.com/...' };
+     <\/script>
+   - META_PIXEL_ID empty  -> nothing loads, no network calls, no console output.
+   - LEAD_WEBHOOK_URL set -> overrides the site's own *_LEAD_WEBHOOK_URL constant (https:// only). */
+(function(){
+  'use strict';
+  if(window.AIO_TRACKING_V1) return;
+  var VENTURE = 'motors';
+  var cfg = window.AIO_CONFIG = window.AIO_CONFIG || {};
+  if(typeof cfg.META_PIXEL_ID !== 'string') cfg.META_PIXEL_ID = (typeof window.META_PIXEL_ID === 'string' ? window.META_PIXEL_ID : '');
+  if(typeof window.META_PIXEL_ID !== 'string') window.META_PIXEL_ID = cfg.META_PIXEL_ID;
+  cfg.VENTURE = cfg.VENTURE || VENTURE;
+
+  /* ---------- 1. Attribution: capture on load, persist in sessionStorage (aio_utm_v1) ---------- */
+  var STORE_KEY = 'aio_utm_v1';
+  var PARAMS = ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid','gclid'];
+  function readStore(){ try{ var v = JSON.parse(sessionStorage.getItem(STORE_KEY) || 'null'); return (v && typeof v === 'object') ? v : null; }catch(e){ return null; } }
+  function writeStore(v){ try{ sessionStorage.setItem(STORE_KEY, JSON.stringify(v)); }catch(e){} }
+  function capture(){
+    var stored = readStore() || {};
+    var p; try{ p = new URLSearchParams(window.location.search); }catch(e){ p = {get:function(){return null;}}; }
+    var fresh = false, i, k, val;
+    for(i=0;i<PARAMS.length;i++){ if(p.get(PARAMS[i])) fresh = true; }
+    var out = {};
+    for(i=0;i<PARAMS.length;i++){
+      k = PARAMS[i]; val = p.get(k) || '';
+      /* new campaign click (any param present) replaces the old set; otherwise keep first touch of this session */
+      out[k] = fresh ? String(val).slice(0,500) : (stored[k] || '');
+    }
+    out.referrer = stored.referrer || document.referrer || '';
+    out.landing_url = stored.landing_url || String(location.href).split('#')[0];
+    writeStore(out);
+    return out;
+  }
+  var attribution = capture();
+  window.aioGetAttribution = function(){
+    var s = readStore() || attribution, o = {}, keys = PARAMS.concat(['referrer','landing_url']);
+    for(var i=0;i<keys.length;i++) o[keys[i]] = s[keys[i]] || '';
+    return o;
+  };
+
+  /* ---------- 2. Merge attribution into every lead payload (JSON.stringify of a lead object) ---------- */
+  function looksLikeLead(v){
+    if(!v || typeof v !== 'object' || Array.isArray(v)) return false;
+    if(Object.prototype.toString.call(v) !== '[object Object]') return false;
+    var hasContact = ('phone' in v) || ('full_name' in v) || ('email' in v);
+    var hasLeadMeta = ('venture' in v) || ('form_id' in v) || ('source' in v);
+    return hasContact && hasLeadMeta;
+  }
+  function israelTime(d){
+    try{ return d.toLocaleString('he-IL', {timeZone:'Asia/Jerusalem'}); }catch(e){ return d.toString(); }
+  }
+  function enrichLead(lead){
+    try{
+      var a = window.aioGetAttribution(), i, k;
+      for(i=0;i<PARAMS.length;i++){ k = PARAMS[i]; if(lead[k] === undefined || lead[k] === null || lead[k] === '') lead[k] = a[k]; }
+      if(!lead.referrer) lead.referrer = a.referrer;
+      if(!lead.landing_url) lead.landing_url = a.landing_url;
+      if(!lead.venture) lead.venture = VENTURE;
+      if(!lead.full_name && lead.name) lead.full_name = lead.name;
+      if(!lead.name && lead.full_name) lead.name = lead.full_name;
+      if(!lead.page) lead.page = String(location.href).split('#')[0];
+      if(!lead.timestamp_il) lead.timestamp_il = lead.timestampLocal || israelTime(new Date());
+      if(!lead.timestampLocal) lead.timestampLocal = lead.timestamp_il;
+    }catch(e){}
+    return lead;
+  }
+  window.aioEnrichLead = enrichLead;
+  var nativeStringify = JSON.stringify;
+  try{
+    JSON.stringify = function(value, replacer, space){
+      try{
+        if(looksLikeLead(value)) value = enrichLead(value);
+        else if(Array.isArray(value)){ for(var i=0;i<value.length;i++){ if(looksLikeLead(value[i])) enrichLead(value[i]); } }
+      }catch(e){}
+      return nativeStringify.call(JSON, value, replacer, space);
+    };
+  }catch(e){}
+
+  /* Optional single go-live constant: AIO_CONFIG.LEAD_WEBHOOK_URL overrides the per-site constant */
+  try{
+    var hook = cfg.LEAD_WEBHOOK_URL;
+    if(typeof hook === 'string' && /^https:\/\//.test(hook)){
+      var siteVar = {academy:'ACADEMY_LEAD_WEBHOOK_URL', motors:'MOTORS_LEAD_WEBHOOK_URL', electric:'ELECTRIC_LEAD_WEBHOOK_URL', realestate:'REALESTATE_LEAD_WEBHOOK_URL'}[VENTURE];
+      if(siteVar) window[siteVar] = hook;
+    }
+  }catch(e){}
+
+  /* ---------- 3. Meta Pixel helper (safe no-op when META_PIXEL_ID is empty) ---------- */
+  var pixelLoaded = false;
+  function pixelId(){
+    var id = (window.AIO_CONFIG && window.AIO_CONFIG.META_PIXEL_ID) || window.META_PIXEL_ID || '';
+    id = String(id).trim();
+    return /^\d{5,20}$/.test(id) ? id : '';
+  }
+  function loadPixel(id){
+    if(pixelLoaded) return;
+    pixelLoaded = true;
+    if(!window.fbq){
+      var n = window.fbq = function(){ n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); };
+      if(!window._fbq) window._fbq = n;
+      n.push = n; n.loaded = true; n.version = '2.0'; n.queue = [];
+      var t = document.createElement('script'); t.async = true; t.src = 'https://connect.facebook.net/en_US/fbevents.js';
+      var s = document.getElementsByTagName('script')[0];
+      if(s && s.parentNode) s.parentNode.insertBefore(t, s); else (document.head || document.documentElement).appendChild(t);
+    }
+    window.fbq('init', id);
+    window.fbq('track', 'PageView');
+  }
+  window.aioTrack = function(eventName, params){
+    try{
+      var id = pixelId();
+      if(!id || !eventName) return false;
+      loadPixel(id);
+      if(typeof window.fbq === 'function') window.fbq('track', String(eventName), params || {});
+      return true;
+    }catch(e){ return false; }
+  };
+  try{ var pid0 = pixelId(); if(pid0) loadPixel(pid0); }catch(e){} /* loads pixel + one PageView, only when configured */
+
+  /* Lead: fired once per successful submit (a lead saved to the site's local backup right after validation) */
+  var LEAD_KEYS = {academy_lesson12_leads:1, aio_motors_leads:1, aio_electric_leads:1, aio_realestate_leads:1};
+  var lastLeadSig = '', lastLeadAt = 0;
+  function onLeadSaved(raw){
+    try{
+      var list = nativeStringify ? JSON.parse(raw || '[]') : [];
+      var lead = Array.isArray(list) && list.length ? list[list.length - 1] : null;
+      if(!lead || typeof lead !== 'object') lead = {};
+      if(lead.hp) return;
+      var sig = String(lead.phone || '') + '|' + String(lead.timestamp || '');
+      var now = Date.now();
+      if(sig === lastLeadSig && now - lastLeadAt < 10000) return;
+      lastLeadSig = sig; lastLeadAt = now;
+      window.aioTrack('Lead', {content_name: VENTURE, content_category: String(lead.form_id || ''), venture: VENTURE});
+    }catch(e){}
+  }
+  try{
+    var nativeSetItem = Storage.prototype.setItem;
+    Storage.prototype.setItem = function(key, value){
+      var r = nativeSetItem.apply(this, arguments);
+      try{ if(this === window.localStorage && LEAD_KEYS[key]) onLeadSaved(value); }catch(e){}
+      return r;
+    };
+  }catch(e){}
+
+  /* Contact: any WhatsApp link click */
+  document.addEventListener('click', function(ev){
+    try{
+      var t = ev.target, a = t && t.closest ? t.closest('a[href]') : null;
+      if(!a) return;
+      var href = a.getAttribute('href') || '';
+      if(/^(https?:)?\/\/(wa\.me|api\.whatsapp\.com|chat\.whatsapp\.com|wa\.link)\//i.test(href) || /^whatsapp:/i.test(href)){
+        window.aioTrack('Contact', {content_name: VENTURE, content_category: 'whatsapp', venture: VENTURE});
+      }
+    }catch(e){}
+  }, true);
+
+  window.AIO_TRACKING_V1 = true;
+})();
+</script>
+<!-- AIO-TRACKING v1 END -->
+  <link rel="canonical" href="https://allinonegroup.co.il/motors/import-guide/" />
+  <meta property="og:url" content="https://allinonegroup.co.il/motors/import-guide/" />
+<!-- SEO/AEO JSON-LD (import guide, 28.12.2026) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://allinonegroup.co.il/motors/import-guide/#article",
+      "headline": "ייבוא אישי ומקביל של רכב יוקרה: המדריך המלא",
+      "description": "מה ההבדל בין ייבוא אישי לייבוא מקביל, מה זה יד 00 על שם הלקוח, איך נראה התהליך שלב אחרי שלב ומה לבדוק לפני שמזמינים רכב יוקרה.",
+      "inLanguage": "he-IL",
+      "mainEntityOfPage": "https://allinonegroup.co.il/motors/import-guide/",
+      "image": "https://allinonegroup.co.il/assets/og/og-motors.png",
+      "author": {
+        "@type": "Organization",
+        "@id": "https://allinonegroup.co.il/motors/#dealer",
+        "name": "All in One Motors",
+        "url": "https://allinonegroup.co.il/motors/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://allinonegroup.co.il/motors/#dealer",
+        "name": "All in One Motors",
+        "url": "https://allinonegroup.co.il/motors/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://allinonegroup.co.il/assets/apple-touch-icon.png"
+        }
+      },
+      "about": [
+        "ייבוא אישי רכב",
+        "ייבוא מקביל רכב יוקרה",
+        "יד 00 על שם הלקוח",
+        "ייבוא רכב יוקרה ישראל"
+      ],
+      "datePublished": "2026-12-28",
+      "dateModified": "2026-12-28"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://allinonegroup.co.il/motors/import-guide/#faq",
+      "url": "https://allinonegroup.co.il/motors/import-guide/",
+      "inLanguage": "he-IL",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "מה ההבדל בין ייבוא אישי לייבוא מקביל של רכב?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "בייבוא אישי אדם פרטי מייבא רכב לשימוש שלו, והתהליך והרישום מתנהלים על שמו. בייבוא מקביל מייבאים רכב שלא דרך היבואן הרשמי של המותג, ומוכרים אותו ללקוח. ב־All in One Motors מלווים את שני המסלולים, מהאיתור ועד המסירה."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "איך נרשמים רכבים בהזמנה אישית ובייבוא מקביל?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "רכבים בהזמנה אישית ובייבוא מקביל נרשמים יד 00 על שם הלקוח."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "מה זה יד 00 על שם הלקוח?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "זה אומר שהרכב נרשם לראשונה בישראל ישירות על שם הלקוח, כך שהלקוח הוא הבעלים הראשון שרשום ברישיון הרכב. בהזמנה אישית ובייבוא מקביל ב־All in One Motors, ככה נרשם הרכב."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "אפשר לייבא כל דגם?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "אפשר לבקש כל דגם, גם כזה שלא מופיע באתר. לפני שמתחייבים בודקים מול הרכב הספציפי אם הוא עומד בדרישות היבוא והתקינה בישראל."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "מה כולל חישוב העלויות לפני שמזמינים?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "חישוב מלא לרכב הספציפי, כולל מסים, הובלה ותקינה. מקבלים אותו לפני כל התחייבות."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "מאיפה All in One Motors עובדים, ואיך מתחילים?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "המוקד הוא ראשון לציון, ואפשר לפנות מכל הארץ. מתחילים בבריף קצר בוואטסאפ 052-888-5585: איזה רכב רוצים, באיזה תקציב ובאיזה לוח זמנים."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://allinonegroup.co.il/motors/import-guide/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "ALL IN ONE GROUP",
+          "item": "https://allinonegroup.co.il/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "All in One Motors",
+          "item": "https://allinonegroup.co.il/motors/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "מדריך ייבוא אישי ומקביל",
+          "item": "https://allinonegroup.co.il/motors/import-guide/"
+        }
+      ]
+    },
+    {
+      "@type": "AutoDealer",
+      "@id": "https://allinonegroup.co.il/motors/#dealer",
+      "name": "All in One Motors",
+      "alternateName": [
+        "ALL IN ONE MOTORS",
+        "All in one motors-ישראל"
+      ],
+      "url": "https://allinonegroup.co.il/motors/",
+      "description": "ייבוא מקביל ואישי של רכבי יוקרה, ספורט ואספנות, הזמנת רכבים בהתאמה אישית, ותיווך ומציאת לקוח לרכב.",
+      "telephone": "+972-52-888-5585",
+      "image": "https://allinonegroup.co.il/assets/og/og-motors.png",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "ראשון לציון",
+        "addressCountry": "IL"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "ראשון לציון"
+        },
+        {
+          "@type": "Country",
+          "name": "ישראל"
+        }
+      ],
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Sunday",
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday"
+          ],
+          "opens": "10:00",
+          "closes": "21:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Friday",
+          "opens": "09:00",
+          "closes": "15:00"
+        }
+      ],
+      "hasMap": "https://share.google/oeM5qVyG57DabsAGa",
+      "sameAs": [
+        "https://share.google/oeM5qVyG57DabsAGa",
+        "https://www.instagram.com/all.in.one_motor/",
+        "https://www.tiktok.com/@all.in.one_motors_",
+        "https://www.facebook.com/profile.php?id=61586165612067"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+972-52-888-5585",
+        "contactType": "sales",
+        "availableLanguage": "he"
+      },
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "ALL IN ONE GROUP",
+        "url": "https://allinonegroup.co.il/"
+      },
+      "founder": {
+        "@type": "Person",
+        "name": "סתיו נחמיאס",
+        "alternateName": "Stav Nahmias"
+      },
+      "knowsAbout": [
+        "ייבוא מקביל",
+        "ייבוא אישי",
+        "רכבי יוקרה",
+        "רכבי ספורט",
+        "רכבי אספנות",
+        "הזמנת רכב בהתאמה אישית"
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="https://allinonegroup.co.il/motors/"><span class="mark">AIO</span><span>ALL IN ONE<small>MOTORS</small></span></a>
+    <a class="btn btn-wa" href="https://wa.me/972528885585?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%9E-All%20in%20One%20Motors" target="_blank" rel="noopener">וואטסאפ</a>
+  </div>
+</header>
+
+<main id="top">
+<div class="wrap crumbs"><nav aria-label="פירורי לחם"><a href="https://allinonegroup.co.il/">ALL IN ONE GROUP</a> ‹ <a href="https://allinonegroup.co.il/motors/">All in One Motors</a> ‹ <span>מדריך ייבוא אישי ומקביל</span></nav></div>
+
+<section class="hero">
+  <div class="wrap guide">
+    <span class="eyebrow">ALL IN ONE MOTORS · מדריך ייבוא</span>
+    <h1>ייבוא אישי ומקביל של רכב יוקרה: <span>המדריך המלא</span></h1>
+    <p class="lead">מי שבודק ייבוא רכב יוקרה לישראל נתקל מהר בשלושה מונחים: ייבוא אישי, ייבוא מקביל ויד 00. במדריך הזה נסביר מה ההבדל ביניהם, איך נרשם הרכב, איך נראה התהליך שלב אחרי שלב ומה כדאי לבדוק לפני שמתחייבים.</p>
+    <div class="cta">
+      <a class="btn btn-gold" href="https://wa.me/972528885585?text=%D7%94%D7%99%D7%99%2C%20%D7%A7%D7%A8%D7%90%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%9E%D7%93%D7%A8%D7%99%D7%9A%20%D7%94%D7%99%D7%99%D7%91%D7%95%D7%90%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%99%D7%99%D7%A2%D7%95%D7%A5" target="_blank" rel="noopener">לייעוץ בוואטסאפ · 052-888-5585</a>
+      <a class="btn btn-ghost" href="https://allinonegroup.co.il/motors/#stock">הרכבים במלאי שלנו</a>
+    </div>
+    <div class="toc">
+      <b>מה יש במדריך</b>
+      <ol>
+        <li><a href="#difference">מה ההבדל בין ייבוא אישי לייבוא מקביל</a></li>
+        <li><a href="#yad00">מה זה "יד 00 על שם הלקוח" ולמה זה חשוב</a></li>
+        <li><a href="#process">איך נראה התהליך שלב אחרי שלב</a></li>
+        <li><a href="#checklist">מה לבדוק לפני שמזמינים</a></li>
+        <li><a href="#faq">שאלות נפוצות</a></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section id="difference">
+  <div class="wrap guide">
+    <p class="kicker">הבסיס</p>
+    <h2>מה ההבדל בין ייבוא אישי לייבוא מקביל</h2>
+    <div class="cmp">
+      <article class="card"><div class="brand">מסלול 1</div><h3>ייבוא אישי</h3><p>אדם פרטי מייבא רכב מחו״ל לשימוש שלו. התהליך מול הרשויות והרישום מתנהלים על שם הקונה. אפשר לעשות את זה לבד, ואפשר להיעזר בגורם שמלווה את התהליך.</p></article>
+      <article class="card"><div class="brand">מסלול 2</div><h3>ייבוא מקביל</h3><p>מייבאים רכב שלא דרך היבואן הרשמי של המותג, ומוכרים אותו ללקוח. ככה אפשר להביא דגמים, גרסאות וגימורים שלא תמיד מגיעים לארץ דרך היבואן הרשמי.</p></article>
+    </div>
+    <p>בפועל, ההבדל הוא מי מייבא ועל מי רשומות הפעולות מול הרשויות. בייבוא אישי זה הקונה עצמו. בייבוא מקביל זה היבואן.</p>
+    <p>ב־All in One Motors אנחנו עוסקים בייבוא מקביל ואישי של רכבי יוקרה, ספורט ואספנות, ובהזמנת רכבים בהתאמה אישית: בוחרים דגם, גימור וצבעים. בשני המקרים מלווים אתכם מהאיתור ועד המסירה.</p>
+  </div>
+</section>
+
+<section id="yad00" style="background:rgba(255,255,255,.015)">
+  <div class="wrap guide">
+    <p class="kicker">רישום הרכב</p>
+    <h2>מה זה "יד 00 על שם הלקוח" ולמה זה חשוב</h2>
+    <div class="callout"><b>רכבים בהזמנה אישית ובייבוא מקביל נרשמים יד 00 על שם הלקוח.</b></div>
+    <p>"יד" ברישיון הרכב מתארת כמה בעלים נרשמו על הרכב. יד 00 אומרת שהרכב נרשם לראשונה בישראל. כשהרישום הוא על שם הלקוח, הלקוח הוא הבעלים הראשון שמופיע ברישיון.</p>
+    <h3>למה זה חשוב</h3>
+    <ul>
+      <li>ברישיון הרכב לא מופיע בעלים קודם, כמו סוחר או חברה שרשמו את הרכב לפניכם.</li>
+      <li>כשתמכרו את הרכב בעתיד, היסטוריית הבעלות ברישיון מתחילה אצלכם. זה פרט שקונים בודקים.</li>
+      <li>זה כתוב שחור על גבי לבן ברישיון, אז קל לבדוק את זה אחרי המסירה.</li>
+    </ul>
+    <p>לכן כדאי לשאול מראש, לפני שסוגרים: על שם מי יירשם הרכב, ומה יהיה כתוב ברישיון.</p>
+  </div>
+</section>
+
+<section id="process">
+  <div class="wrap guide">
+    <p class="kicker">איך זה עובד</p>
+    <h2>איך נראה התהליך שלב אחרי שלב</h2>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><div><h3>בריף קצר</h3><p>מספרים לנו איזה רכב אתם רוצים, באיזה תקציב ובאיזה לוח זמנים.</p></div></div>
+      <div class="step"><div class="n">2</div><div><h3>איתור והתאמה</h3><p>מאתרים רכב מתאים בחו״ל לפי הדגם, הגימור והצבעים שביקשתם.</p></div></div>
+      <div class="step"><div class="n">3</div><div><h3>חישוב מלא ושקוף</h3><p>לפני כל התחייבות מקבלים חישוב עלויות מלא לרכב הספציפי, כולל מסים, הובלה ותקינה.</p></div></div>
+      <div class="step"><div class="n">4</div><div><h3>יבוא ומסירה</h3><p>מטפלים בתהליך היבוא וההתאמות עד שהרכב נמסר לכם, רשום יד 00 על שם הלקוח.</p></div></div>
+    </div>
+    <p class="note">המחיר נקבע לכל רכב בנפרד, לפי דגם, גימור, שנתון וחישוב מלא של עלויות היבוא. הצעת מחיר נמסרת רק אחרי בדיקה אישית.</p>
+  </div>
+</section>
+
+<section id="checklist" style="background:rgba(255,255,255,.015)">
+  <div class="wrap guide">
+    <p class="kicker">לפני שמתחייבים</p>
+    <h2>מה לבדוק לפני שמזמינים</h2>
+    <ul>
+      <li><b>איך יירשם הרכב.</b> בהזמנה אישית ובייבוא מקביל, ודאו שכתוב שהרכב יירשם יד 00 על שם הלקוח.</li>
+      <li><b>מה נכלל במחיר.</b> בקשו חישוב מלא לרכב הספציפי, כולל מסים, הובלה ותקינה, לפני שמתחייבים.</li>
+      <li><b>התאמה לדרישות בישראל.</b> בדקו שהרכב הספציפי עומד בדרישות היבוא והתקינה בארץ, כולל התאמות אם צריך.</li>
+      <li><b>פרטי הרכב.</b> דגם, גימור, שנתון, צבע חוץ ופנים, ומה מצב הרכב אם הוא לא חדש.</li>
+      <li><b>מי מלווה אתכם.</b> מי אחראי על כל שלב, מהאיתור ועד המסירה, ואיך מעדכנים אתכם בדרך.</li>
+      <li><b>לוח זמנים.</b> מה צפוי בכל שלב, ומה יכול להשפיע על מועד המסירה.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap guide">
+    <div class="motors-faq" aria-labelledby="guide-faq-title">
+      <h2 id="guide-faq-title">שאלות נפוצות על ייבוא רכב יוקרה</h2>
+  <details>
+    <summary>מה ההבדל בין ייבוא אישי לייבוא מקביל של רכב?</summary>
+    <p>בייבוא אישי אדם פרטי מייבא רכב לשימוש שלו, והתהליך והרישום מתנהלים על שמו. בייבוא מקביל מייבאים רכב שלא דרך היבואן הרשמי של המותג, ומוכרים אותו ללקוח. ב־All in One Motors מלווים את שני המסלולים, מהאיתור ועד המסירה.</p>
+  </details>
+  <details>
+    <summary>איך נרשמים רכבים בהזמנה אישית ובייבוא מקביל?</summary>
+    <p>רכבים בהזמנה אישית ובייבוא מקביל נרשמים יד 00 על שם הלקוח.</p>
+  </details>
+  <details>
+    <summary>מה זה יד 00 על שם הלקוח?</summary>
+    <p>זה אומר שהרכב נרשם לראשונה בישראל ישירות על שם הלקוח, כך שהלקוח הוא הבעלים הראשון שרשום ברישיון הרכב. בהזמנה אישית ובייבוא מקביל ב־All in One Motors, ככה נרשם הרכב.</p>
+  </details>
+  <details>
+    <summary>אפשר לייבא כל דגם?</summary>
+    <p>אפשר לבקש כל דגם, גם כזה שלא מופיע באתר. לפני שמתחייבים בודקים מול הרכב הספציפי אם הוא עומד בדרישות היבוא והתקינה בישראל.</p>
+  </details>
+  <details>
+    <summary>מה כולל חישוב העלויות לפני שמזמינים?</summary>
+    <p>חישוב מלא לרכב הספציפי, כולל מסים, הובלה ותקינה. מקבלים אותו לפני כל התחייבות.</p>
+  </details>
+  <details>
+    <summary>מאיפה All in One Motors עובדים, ואיך מתחילים?</summary>
+    <p>המוקד הוא ראשון לציון, ואפשר לפנות מכל הארץ. מתחילים בבריף קצר בוואטסאפ 052-888-5585: איזה רכב רוצים, באיזה תקציב ובאיזה לוח זמנים.</p>
+  </details>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap guide">
+    <div class="cross">
+      <p class="kicker">ייעוץ אישי</p>
+      <h3>לא בטוחים איזה מסלול מתאים לרכב שאתם רוצים?</h3>
+      <p>שלחו לנו בוואטסאפ את הדגם שמעניין אתכם, ונעבור איתכם על האפשרויות ועל חישוב העלויות לפני שמתחייבים.</p>
+      <div class="guide-cta">
+        <a class="btn btn-gold" href="https://wa.me/972528885585?text=%D7%94%D7%99%D7%99%2C%20%D7%A7%D7%A8%D7%90%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%9E%D7%93%D7%A8%D7%99%D7%9A%20%D7%94%D7%99%D7%99%D7%91%D7%95%D7%90%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%99%D7%99%D7%A2%D7%95%D7%A5" target="_blank" rel="noopener">לייעוץ בוואטסאפ · 052-888-5585</a>
+        <a class="btn btn-ghost" href="https://allinonegroup.co.il/motors/#config">בנו את ההזמנה שלכם</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<section class="local-contact" id="contact" aria-labelledby="local-contact-title">
+  <div class="wrap">
+    <div class="local-card">
+      <p class="kicker">יצירת קשר</p>
+      <h2 id="local-contact-title"><bdi dir="ltr">All in One Motors</bdi><br>בראשון לציון</h2>
+      <p class="local-line">טלפון ווואטסאפ: <a href="https://wa.me/972528885585" dir="ltr" style="white-space:nowrap;unicode-bidi:isolate">052-888-5585</a></p>
+      <ul class="local-hours">
+        <li>ימים א׳–ה׳: <bdi dir="ltr">10:00–21:00</bdi></li>
+        <li>יום ו׳: <bdi dir="ltr">09:00–15:00</bdi></li>
+        <li>שבת: סגור</li>
+      </ul>
+      <div class="local-links">
+        <a href="https://share.google/oeM5qVyG57DabsAGa" target="_blank" rel="noopener">הפרופיל שלנו בגוגל</a>
+        <a href="https://allinonegroup.co.il/motors/import-guide/">המדריך לייבוא אישי ומקביל</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="logo" style="justify-content:center"><span class="mark">AIO</span><span style="text-align:right">ALL IN ONE<small>MOTORS</small></span></div>
+    <div class="fam">
+      <a href="https://allinonegroup.co.il/">ALL IN ONE GROUP</a>
+      <a href="https://allinonegroup.co.il/academy/">ALL IN ONE ACADEMY</a>
+      <a href="https://allinonegroup.co.il/motors/">All in One Motors</a>
+      <a href="https://allinonegroup.co.il/electric/">ALL IN ONE ELECTRIC</a>
+      <a href="https://allinonegroup.co.il/real-estate/">ALL IN ONE נדל״ן</a>
+    </div>
+    <p>וואטסאפ: <a href="https://wa.me/972528885585" dir="ltr">052-888-5585</a></p>
+    <p>ראשון לציון · <a href="https://share.google/oeM5qVyG57DabsAGa" target="_blank" rel="noopener">הפרופיל שלנו בגוגל</a></p>
+    <p>קבוצת ALL IN ONE · הזמנת רכבי יוקרה בהתאמה אישית</p>
+  </div>
+</footer>
+
+<div class="sticky"><a class="btn wa" href="https://wa.me/972528885585?text=%D7%94%D7%99%D7%99%2C%20%D7%A7%D7%A8%D7%90%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%9E%D7%93%D7%A8%D7%99%D7%9A%20%D7%94%D7%99%D7%99%D7%91%D7%95%D7%90%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%99%D7%99%D7%A2%D7%95%D7%A5" target="_blank" rel="noopener">לייעוץ בוואטסאפ · 052-888-5585</a></div>
+<a class="fab" href="https://wa.me/972528885585" target="_blank" rel="noopener" aria-label="וואטסאפ All in One Motors"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.3.7 4.5 1.9 6.4L4 29l7.9-1.8c1.3.7 2.7 1 4.1 1 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.9c-1.3 0-2.6-.3-3.7-1l-.3-.2-4.7 1.1 1.1-4.5-.2-.3c-.8-1.2-1.2-2.6-1.2-4.1 0-4.9 4-8.9 9-8.9s9 4 9 8.9-4 9-9 9zm5-6.7c-.3-.1-1.6-.8-1.9-.9-.3-.1-.4-.1-.6.1-.2.3-.7.9-.8 1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.2-1.4-.8-.7-1.4-1.6-1.5-1.9-.2-.3 0-.4.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.1c-.2-.5-.5-.5-.6-.5h-.5c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 1.8.8 2.5.8 3.4.7.5-.1 1.6-.7 1.9-1.3.2-.6.2-1.2.2-1.3-.1-.1-.3-.2-.6-.3z"/></svg></a>
+
+</body>
+</html>

@@ -149,6 +149,17 @@ footer p{color:var(--muted);font-size:13px;margin:6px 0}
 .inv-empty-name{font-weight:800;font-size:17px;color:#fff}
 .inv-empty-note{font-size:13px;color:var(--muted)}
 @media (min-width:760px){.stock.inv-grid{grid-template-columns:repeat(3,1fr)}}
+
+/* ---- local contact block ---- */
+.local-contact{padding:40px 0 10px}
+.local-card{max-width:860px;margin:0 auto;border:1px solid var(--line);border-radius:20px;padding:22px 20px;background:radial-gradient(100% 120% at 100% 0%,rgba(212,175,55,.14),transparent 60%),var(--navy2);text-align:center}
+.local-card h2{font-size:22px;margin:0 0 8px}
+.local-line{font-size:17px;font-weight:800;margin:0 0 12px}
+.local-line a{color:var(--gold2)}
+.local-hours{list-style:none;margin:0 0 14px;padding:0;color:var(--muted);font-size:15px}
+.local-hours li{margin:2px 0}
+.local-links{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.local-links a{border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:14px;color:var(--gold2)}
 </style>
 <!-- AIO-SEO v1 -->
 <meta name="theme-color" content="#0B132B">
@@ -333,7 +344,7 @@ footer p{color:var(--muted);font-size:13px;margin:6px 0}
 <!-- AIO-TRACKING v1 END -->
   <link rel="canonical" href="https://allinonegroup.co.il/motors/" />
   <meta property="og:url" content="https://allinonegroup.co.il/motors/" />
-<!-- SEO/AEO JSON-LD (ready-to-apply package, 26.12.2026) -->
+<!-- SEO/AEO JSON-LD (local SEO, 28.12.2026) -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -342,13 +353,61 @@ footer p{color:var(--muted);font-size:13px;margin:6px 0}
       "@type": "AutoDealer",
       "@id": "https://allinonegroup.co.il/motors/#dealer",
       "name": "All in One Motors",
-      "alternateName": "ALL IN ONE MOTORS",
+      "alternateName": [
+        "ALL IN ONE MOTORS",
+        "All in one motors-ישראל"
+      ],
       "url": "https://allinonegroup.co.il/motors/",
       "description": "ייבוא מקביל ואישי של רכבי יוקרה, ספורט ואספנות, הזמנת רכבים בהתאמה אישית, ותיווך ומציאת לקוח לרכב.",
       "telephone": "+972-52-888-5585",
-      "areaServed": {
-        "@type": "Country",
-        "name": "ישראל"
+      "image": "https://allinonegroup.co.il/assets/og/og-motors.png",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "ראשון לציון",
+        "addressCountry": "IL"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "ראשון לציון"
+        },
+        {
+          "@type": "Country",
+          "name": "ישראל"
+        }
+      ],
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Sunday",
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday"
+          ],
+          "opens": "10:00",
+          "closes": "21:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Friday",
+          "opens": "09:00",
+          "closes": "15:00"
+        }
+      ],
+      "hasMap": "https://share.google/oeM5qVyG57DabsAGa",
+      "sameAs": [
+        "https://share.google/oeM5qVyG57DabsAGa",
+        "https://www.instagram.com/all.in.one_motor/",
+        "https://www.tiktok.com/@all.in.one_motors_",
+        "https://www.facebook.com/profile.php?id=61586165612067"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+972-52-888-5585",
+        "contactType": "sales",
+        "availableLanguage": "he"
       },
       "parentOrganization": {
         "@type": "Organization",
@@ -362,6 +421,7 @@ footer p{color:var(--muted);font-size:13px;margin:6px 0}
       },
       "knowsAbout": [
         "ייבוא מקביל",
+        "ייבוא אישי",
         "רכבי יוקרה",
         "רכבי ספורט",
         "רכבי אספנות",
@@ -904,6 +964,25 @@ footer p{color:var(--muted);font-size:13px;margin:6px 0}
   </details>
 </section>
 
+<section class="local-contact" id="contact" aria-labelledby="local-contact-title">
+  <div class="wrap">
+    <div class="local-card">
+      <p class="kicker">יצירת קשר</p>
+      <h2 id="local-contact-title"><bdi dir="ltr">All in One Motors</bdi><br>בראשון לציון</h2>
+      <p class="local-line">טלפון ווואטסאפ: <a href="https://wa.me/972528885585" dir="ltr" style="white-space:nowrap;unicode-bidi:isolate">052-888-5585</a></p>
+      <ul class="local-hours">
+        <li>ימים א׳–ה׳: <bdi dir="ltr">10:00–21:00</bdi></li>
+        <li>יום ו׳: <bdi dir="ltr">09:00–15:00</bdi></li>
+        <li>שבת: סגור</li>
+      </ul>
+      <div class="local-links">
+        <a href="https://share.google/oeM5qVyG57DabsAGa" target="_blank" rel="noopener">הפרופיל שלנו בגוגל</a>
+        <a href="https://allinonegroup.co.il/motors/import-guide/">המדריך לייבוא אישי ומקביל</a>
+      </div>
+    </div>
+  </div>
+</section>
+
 <footer>
   <div class="wrap">
     <div class="logo" style="justify-content:center"><span class="mark">AIO</span><span style="text-align:right">ALL IN ONE<small>MOTORS</small></span></div>
@@ -915,6 +994,7 @@ footer p{color:var(--muted);font-size:13px;margin:6px 0}
       <a href="https://allinonegroup.co.il/real-estate/">ALL IN ONE נדל״ן</a>
     </div>
     <p>וואטסאפ: <a href="https://wa.me/972528885585" dir="ltr">052-888-5585</a></p>
+    <p>ראשון לציון · <a href="https://share.google/oeM5qVyG57DabsAGa" target="_blank" rel="noopener">הפרופיל שלנו בגוגל</a></p>
     <p>קבוצת ALL IN ONE · הזמנת רכבי יוקרה בהתאמה אישית</p>
   </div>
 </footer>
