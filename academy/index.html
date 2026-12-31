@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
-<meta name="description" content="כלים אמיתיים למכירות ולעסקים: 25 שיעורים מעשיים עם סתיו נחמיאס ב־ALL IN ONE ACADEMY. מחיר ההשקה המיוחד ייחשף ב־1.1.2027 בשעה 09:00. נרשמים עכשיו לרשימת ההשקה ומקבלים את שיעור 12 בחינם.">
+<meta name="description" content="כלים אמיתיים למכירות ולעסקים: 25 שיעורים מעשיים עם סתיו נחמיאס ב־ALL IN ONE ACADEMY. ההשקה בקרוב. נרשמים עכשיו לרשימת ההמתנה ומקבלים את שיעור 12 בחינם.">
 <link rel="icon" href="https://allinonegroup.co.il/assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="https://allinonegroup.co.il/assets/favicon-32x32.png" type="image/png" sizes="32x32">
 <link rel="icon" href="https://allinonegroup.co.il/assets/favicon.ico" sizes="16x16 32x32 48x48">
@@ -100,7 +100,7 @@ section{padding:64px 0}
 .sale-note .dot{flex:none;width:10px;height:10px;border-radius:50%;background:var(--gold)}
 .sale-note b{color:var(--gold-2)}
 
-/* launch countdown band */
+/* launch soon band */
 .launch-band{background:linear-gradient(160deg,rgba(212,162,74,.18),var(--bg2) 60%);
   border-block:2px solid var(--gold);padding:44px 0;text-align:center}
 .launch-band .soon{color:var(--gold);font-weight:900;font-size:clamp(1.15rem,3.6vw,1.5rem);letter-spacing:.02em}
@@ -108,11 +108,12 @@ section{padding:64px 0}
 .launch-band h2 .gold{color:var(--gold-2)}
 .launch-band .sub{color:var(--muted);font-size:1.08rem;margin-top:10px}
 .launch-band .sub b{color:var(--ink)}
-.countdown.big{max-width:640px;margin:28px auto 0;gap:12px}
-.countdown.big div{background:rgba(7,13,26,.75);border:1px solid var(--line);border-radius:16px;padding:20px 6px 14px}
-.countdown.big b{font-size:clamp(2.4rem,9vw,3.6rem)}
-.countdown.big span{font-size:.98rem;color:var(--muted)}
+.launch-soon{max-width:640px;margin:28px auto 0;background:rgba(7,13,26,.75);border:1px solid var(--line);
+  border-radius:16px;padding:28px 22px 24px}
+.launch-soon .soon-title{font-size:clamp(2rem,7vw,3rem);font-weight:900;color:var(--gold-2);line-height:1.15}
+.launch-soon p{color:var(--muted);margin-top:10px;font-size:1.05rem}
 .launch-band .btn{margin-top:28px}
+@media(max-width:859px){.launch-band{padding-bottom:96px}}
 
 /* free lesson */
 .free-lesson{background:var(--bg2);border-block:1px solid var(--line-soft)}
@@ -150,11 +151,11 @@ section{padding:64px 0}
 .free-unlocked .btn.wa-send:hover{background:#3be07c}
 .free-unlocked .wa-hint{font-size:.92rem;color:var(--faint);text-align:center;margin-top:8px}
 
-/* countdown / how it works */
-.countdown{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:22px}
-.countdown div{background:var(--bg);border:1px solid var(--line-soft);border-radius:14px;padding:16px 6px;text-align:center}
-.countdown b{display:block;font-size:clamp(1.6rem,5vw,2.2rem);font-weight:900;color:var(--gold-2);line-height:1;font-variant-numeric:tabular-nums}
-.countdown span{color:var(--faint);font-size:.9rem;font-weight:600}
+/* how it works */
+.lead-card .soon-inline{margin-top:16px;background:var(--bg);border:1px solid var(--line-soft);border-radius:14px;
+  padding:22px 16px;text-align:center}
+.lead-card .soon-inline b{display:block;font-size:clamp(1.6rem,5vw,2.2rem);font-weight:900;color:var(--gold-2);line-height:1.15}
+.lead-card .soon-inline span{display:block;color:var(--muted);font-size:.98rem;font-weight:600;margin-top:8px}
 .steps{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:18px}
 .steps li{display:flex;gap:16px;align-items:start}
 .steps .n{flex:none;width:38px;height:38px;border-radius:50%;border:1px solid var(--gold);color:var(--gold-2);
@@ -472,7 +473,7 @@ footer .brand{color:var(--ink)}
 <!-- AIO-SEO v1 -->
 <meta name="theme-color" content="#070d1a">
 <meta property="og:title" content="קורס מכירות | ALL IN ONE ACADEMY">
-<meta property="og:description" content="כלים אמיתיים למכירות ולעסקים: 25 שיעורים מעשיים עם סתיו נחמיאס ב־ALL IN ONE ACADEMY. מחיר ההשקה המיוחד ייחשף ב־1.1.2027 בשעה 09:00. נרשמים עכשיו לרשימת ההשקה ומקבלים את שיעור 12 בחינם.">
+<meta property="og:description" content="כלים אמיתיים למכירות ולעסקים: 25 שיעורים מעשיים עם סתיו נחמיאס ב־ALL IN ONE ACADEMY. ההשקה בקרוב. נרשמים עכשיו לרשימת ההמתנה ומקבלים את שיעור 12 בחינם.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="he_IL">
 <meta property="og:site_name" content="ALL IN ONE ACADEMY">
@@ -480,10 +481,10 @@ footer .brand{color:var(--ink)}
 <meta property="og:image" content="https://allinonegroup.co.il/assets/og/og-academy.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="ALL IN ONE ACADEMY — קורס המכירות, השקה 1.1.2027, שיעור 12 חינם">
+<meta property="og:image:alt" content="ALL IN ONE ACADEMY — קורס המכירות, ההשקה בקרוב, שיעור 12 חינם">
 <meta name="twitter:image" content="https://allinonegroup.co.il/assets/og/og-academy.png">
 <meta name="twitter:title" content="קורס מכירות | ALL IN ONE ACADEMY">
-<meta name="twitter:description" content="כלים אמיתיים למכירות ולעסקים: 25 שיעורים מעשיים עם סתיו נחמיאס ב־ALL IN ONE ACADEMY. מחיר ההשקה המיוחד ייחשף ב־1.1.2027 בשעה 09:00. נרשמים עכשיו לרשימת ההשקה ומקבלים את שיעור 12 בחינם.">
+<meta name="twitter:description" content="כלים אמיתיים למכירות ולעסקים: 25 שיעורים מעשיים עם סתיו נחמיאס ב־ALL IN ONE ACADEMY. ההשקה בקרוב. נרשמים עכשיו לרשימת ההמתנה ומקבלים את שיעור 12 בחינם.">
 <!-- AIO-TRACKING config: Meta Pixel for ALL IN ONE ACADEMY (loaded by the helper below) -->
 <script>window.AIO_CONFIG = Object.assign(window.AIO_CONFIG || {}, { META_PIXEL_ID: '1746700940411963' });</script>
 <!-- AIO-TRACKING v1 START: unified UTM/click-id attribution + Meta Pixel helper (no-op while META_PIXEL_ID is empty) -->
@@ -687,7 +688,7 @@ footer .brand{color:var(--ink)}
         "priceCurrency": "ILS",
         "availability": "https://schema.org/PreOrder",
         "url": "https://allinonegroup.co.il/academy/",
-        "description": "מחיר ההשקה המיוחד ייחשף ב־1.1.2027 בשעה 09:00. נרשמים עכשיו לרשימת ההשקה ומקבלים את שיעור 12 בחינם."
+        "description": "ההשקה בקרוב. מחיר ההשקה המיוחד ייחשף במועד ההשקה. נרשמים עכשיו לרשימת ההמתנה ומקבלים את שיעור 12 בחינם."
       },
       "hasCourseInstance": {
         "@type": "CourseInstance",
@@ -706,7 +707,7 @@ footer .brand{color:var(--ink)}
           "name": "מתי נפתחת ההרשמה וכמה זה עולה?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "המכירה נפתחת ב־1 בינואר 2027 בשעה 09:00, ואז ייחשף מחיר ההשקה המיוחד. בינתיים נרשמים לרשימת ההשקה וצופים בשיעור 12 בחינם לאחר הזנת שם, טלפון ומייל ולחיצה על הכפתור כאן בעמוד."
+            "text": "ההשקה בקרוב, ואז ייחשף מחיר ההשקה המיוחד. בינתיים נרשמים לרשימת ההמתנה וצופים בשיעור 12 בחינם לאחר הזנת שם, טלפון ומייל ולחיצה על הכפתור כאן בעמוד."
           }
         },
         {
@@ -774,12 +775,12 @@ footer .brand{color:var(--ink)}
       <p class="lead">25 שיעורים מעשיים עם סתיו נחמיאס, המבוססים על ניסיון מהשטח. תלמדו להציג מוצר, להבין את הלקוח, להתמודד עם התנגדויות, לנהל משא ומתן ולבנות קשרים שמובילים לעסקאות חוזרות. מתאים למתחילים ולאנשי מכירות שרוצים להשתפר, לעצמאים ולשכירים.</p>
       <div class="hero-price" data-prelaunch-price>
         <span class="hero-price-tag">רשימת ההשקה פתוחה</span>
-        <p class="hero-price-note"><b>מחיר ההשקה המיוחד ייחשף ב־1.1.2027 בשעה 09:00.</b> נרשמים עכשיו לרשימת ההשקה ומקבלים את שיעור 12 בחינם.</p>
+        <p class="hero-price-note"><b>ההשקה בקרוב.</b> מחיר ההשקה המיוחד ייחשף במועד ההשקה. נרשמים עכשיו לרשימת ההמתנה ומקבלים את שיעור 12 בחינם.</p>
       </div>
       <div class="hero-cta">
         <a class="btn" href="#free-lesson">צפו בשיעור 12 בחינם</a>
       </div>
-      <p class="sale-note"><span class="dot" aria-hidden="true"></span><span data-sale-note>המכירה נפתחת ב־<b>1 בינואר 2027</b> במחיר ההשקה. בינתיים צפו בשיעור 12 בחינם.</span></p>
+      <p class="sale-note"><span class="dot" aria-hidden="true"></span><span data-sale-note><b>ההשקה בקרוב.</b> בינתיים הצטרפו לרשימת ההמתנה וצפו בשיעור 12 בחינם.</span></p>
     </div>
     <figure class="hero-video" style="margin:0">
       <video src="/assets/academy/hero-video.mp4" poster="/assets/academy/hero-poster.jpg" controls playsinline preload="none"
@@ -797,19 +798,17 @@ footer .brand{color:var(--ink)}
   </div>
 </div>
 
-<!-- LAUNCH COUNTDOWN -->
-<div class="launch-band">
+<!-- LAUNCH SOON -->
+<div class="launch-band" id="launch-soon">
   <div class="wrap">
-    <p class="soon">בקרוב · 1 בינואר 2027</p>
-    <h2>הספירה לאחור <span class="gold">החלה</span></h2>
-    <p class="sub">המכירה נפתחת ב־1 בינואר 2027 בשעה 09:00, ואז ייחשף מחיר ההשקה המיוחד. עד אז:</p>
-    <div class="countdown big" aria-label="ספירה לאחור לפתיחת המכירה ב־1 בינואר 2027">
-      <div><b data-cd-days>–</b><span>ימים</span></div>
-      <div><b data-cd-hours>–</b><span>שעות</span></div>
-      <div><b data-cd-mins>–</b><span>דקות</span></div>
-      <div><b data-cd-secs>–</b><span>שניות</span></div>
+    <p class="soon">ALL IN ONE ACADEMY</p>
+    <h2>ההשקה <span class="gold">בקרוב</span></h2>
+    <p class="sub">מחיר ההשקה המיוחד ייחשף במועד ההשקה. עד אז אפשר להצטרף לרשימת ההמתנה ולקבל עדכון בפתיחה.</p>
+    <div class="launch-soon" role="status">
+      <div class="soon-title">ההשקה בקרוב</div>
+      <p>השאירו פרטים בטופס שיעור 12 כאן בעמוד, ונעדכן אתכם כשההרשמה תיפתח.</p>
     </div>
-    <a class="btn" href="#free-lesson">בינתיים: צפו בשיעור 12 בחינם</a>
+    <a class="btn" href="#free-lesson">הצטרפו לרשימת ההמתנה</a>
   </div>
 </div>
 
@@ -838,7 +837,7 @@ footer .brand{color:var(--ink)}
         </div>
       </div>
       <div class="free-form-wrap" id="freeFormWrap">
-        <p class="buy-notice" id="buyNotice" role="status">המכירה נפתחת ב־<b>1 בינואר 2027 בשעה 09:00</b>, ואז ייחשף מחיר ההשקה המיוחד. בינתיים: צפו בשיעור 12 בחינם כאן בעמוד.</p>
+        <p class="buy-notice" id="buyNotice" role="status"><b>ההשקה בקרוב</b>, ואז ייחשף מחיר ההשקה המיוחד. בינתיים: הצטרפו לרשימת ההמתנה וצפו בשיעור 12 בחינם כאן בעמוד.</p>
         <h3>לצפייה חינם בשיעור 12</h3>
         <p>הזינו שם וטלפון ולחצו על הכפתור: השיעור ייפתח מיד כאן בעמוד. לאחר מכן יופיע כפתור וואטסאפ ירוק עם הודעה מוכנה הכוללת את השם והטלפון שהזנתם, לשליחה לסתיו בוואטסאפ העסקי 053-555-3630. ההודעה תישלח רק אם תלחצו על הכפתור ואז ״שלח״ בוואטסאפ.</p>
         <form id="leadForm" novalidate>
@@ -863,7 +862,7 @@ footer .brand{color:var(--ink)}
       </div>
       <div class="free-unlocked" id="freeUnlocked" role="status">
         <h3 id="unlockedTitle">השיעור פתוח. צפייה נעימה!</h3>
-        <p>השיעור פתוח כאן בעמוד — לחצו על ״נגנו את שיעור 12״. כדי שנוכל לעדכן אתכם, שלחו את הפרטים לסתיו בוואטסאפ העסקי 053-555-3630: ההודעה כבר מוכנה עם השם והטלפון שלכם, ותישלח רק אם תלחצו ״שלח״. אהבתם את שיעור 12? בקורס המלא מחכים לכם עוד 24 שיעורים מעשיים (התנגדויות, פסיכולוגיית מכירה, משא ומתן וסגירה). המכירה נפתחת ב־1 בינואר 2027 בשעה 09:00, ואז ייחשף מחיר ההשקה המיוחד.</p>
+        <p>השיעור פתוח כאן בעמוד — לחצו על ״נגנו את שיעור 12״. כדי שנוכל לעדכן אתכם, שלחו את הפרטים לסתיו בוואטסאפ העסקי 053-555-3630: ההודעה כבר מוכנה עם השם והטלפון שלכם, ותישלח רק אם תלחצו ״שלח״. אהבתם את שיעור 12? בקורס המלא מחכים לכם עוד 24 שיעורים מעשיים (התנגדויות, פסיכולוגיית מכירה, משא ומתן וסגירה). ההשקה בקרוב, ואז ייחשף מחיר ההשקה המיוחד.</p>
         <a class="btn wa-send" id="waFallback" href="https://wa.me/972535553630" target="_blank" rel="noopener">שלחו את הפרטים לסתיו בוואטסאפ · 053-555-3630</a>
         <p class="wa-hint">לחיצה פותחת את וואטסאפ עם הודעה מוכנה. ההודעה נשלחת רק אחרי לחיצה על ״שלח״.</p>
         <button class="btn ghost" type="button" id="playLessonBtn">▶ נגנו את שיעור 12</button>
@@ -1199,12 +1198,12 @@ footer .brand{color:var(--ink)}
   </div>
 </section>
 
-<!-- LAUNCH-1-1-2027-0900 START: purchase path (Grow). LOCKED + HIDDEN until 2027-01-01T09:00:00+02:00.
-     To open on launch morning (only after Stav's explicit approval and once the live Grow checkout URL is known):
+<!-- LAUNCH PURCHASE PATH START: Grow checkout. LOCKED + HIDDEN until Stav's explicit approval.
+     To open sales (only after Stav's explicit approval and once the live Grow checkout URL is known):
        1) put the Grow URL in data-grow-url="https://..." on #launchBuy and on the <a data-buy> below,
        2) set data-launch-enabled="true" on #launchBuy (the 1-line flip),
        3) remove the hidden attribute.
-     The script keeps this block hidden and inert unless ALL of these hold: enabled + https Grow URL + now >= 2027-01-01T09:00:00+02:00.
+     The script keeps this block hidden and inert unless ALL of these hold: enabled + https Grow URL.
      Launch prices are intentionally NOT stored in this file before launch. -->
 <section class="offer launch-buy" id="launchBuy" data-launch-buy-block data-launch-enabled="false" data-grow-url="" hidden aria-hidden="true" style="display:none!important">
   <div class="wrap">
@@ -1215,23 +1214,23 @@ footer .brand{color:var(--ink)}
     <a class="btn buy-btn" data-buy data-launch-buy href="#" aria-disabled="true" tabindex="-1" rel="noopener">להרשמה ורכישה עכשיו</a>
   </div>
 </section>
-<!-- LAUNCH-1-1-2027-0900 END -->
+<!-- LAUNCH PURCHASE PATH END -->
 
 <!-- OFFER / CHECKOUT -->
 <section class="offer" id="lead">
   <div class="wrap">
     <div class="sec-head">
-      <h2><span class="gold">מחיר ההשקה המיוחד</span> ייחשף ב־1.1.2027 בשעה 09:00</h2>
-      <p data-sale-note>המכירה נפתחת ב־<b>1 בינואר 2027 בשעה 09:00</b>. עד אז נרשמים לרשימת ההשקה וצופים בשיעור 12 בחינם.</p>
+      <h2><span class="gold">מחיר ההשקה המיוחד</span> ייחשף בהשקה</h2>
+      <p data-sale-note><b>ההשקה בקרוב.</b> עד אז נרשמים לרשימת ההמתנה וצופים בשיעור 12 בחינם.</p>
     </div>
     <div class="offer-grid">
       <div class="price-card">
         <h3>קורס המכירות המלא · 25 שיעורים</h3>
         <div class="price-row">
           <div class="price-big" style="font-size:clamp(1.6rem,5vw,2.4rem)">מחיר השקה מיוחד</div>
-          <span class="price-badge">ייחשף ב־1.1.2027 בשעה 09:00</span>
+          <span class="price-badge">ההשקה בקרוב</span>
         </div>
-        <p>כלים מעשיים למכירות ולעסקים במחיר נגיש. מחיר ההשקה המיוחד ייחשף ב־1.1.2027 בשעה 09:00. נרשמים עכשיו לרשימת ההשקה ומקבלים את שיעור 12 בחינם.</p>
+        <p>כלים מעשיים למכירות ולעסקים במחיר נגיש. מחיר ההשקה המיוחד ייחשף במועד ההשקה. נרשמים עכשיו לרשימת ההמתנה ומקבלים את שיעור 12 בחינם.</p>
         <ul>
           <li>קורס פרקטי שייתן לכם כלים לעולם העסקים והמכירות: 25 שיעורים מוקלטים עם גישה ללא הגבלה, מהמחשב או מהטלפון</li>
           <li>שיעור 12 פתוח לצפייה בחינם כבר עכשיו, לאחר הזנת פרטים ולחיצה על הכפתור</li>
@@ -1240,22 +1239,20 @@ footer .brand{color:var(--ink)}
           <li>הקורס הראשון של ALL IN ONE ACADEMY, ובהמשך קורסים פרונטליים אצל בעלי המקצוע</li>
         </ul>
         <a class="btn" href="#free-lesson">צפו בשיעור 12 בחינם</a>
-        <p class="secure-note" data-secure-note>המכירה נפתחת ב־1 בינואר 2027 · מחיר ההשקה בתוקף בשלושת החודשים הראשונים</p>
+        <p class="secure-note" data-secure-note>ההשקה בקרוב · מחיר ההשקה בתוקף בשלושת החודשים הראשונים</p>
       </div>
       <div class="lead-card">
-        <h3>המכירה נפתחת בעוד</h3>
-        <div class="countdown" id="countdown" aria-label="ספירה לאחור לפתיחת המכירה ב־1 בינואר 2027">
-          <div><b data-cd-days>–</b><span>ימים</span></div>
-          <div><b data-cd-hours>–</b><span>שעות</span></div>
-          <div><b data-cd-mins>–</b><span>דקות</span></div>
-          <div><b data-cd-secs>–</b><span>שניות</span></div>
+        <h3>ההשקה בקרוב</h3>
+        <div class="soon-inline" role="status">
+          <b>ההשקה בקרוב</b>
+          <span>הצטרפו לרשימת ההמתנה וקבלו עדכון כשההרשמה תיפתח.</span>
         </div>
         <ol class="steps">
-          <li><span class="n">1</span><div><b>צופים בשיעור 12 בחינם</b><span>מזינים שם וטלפון <a href="#free-lesson" style="color:var(--gold);font-weight:700">כאן למעלה</a> ולוחצים על הכפתור. השיעור נפתח מיד בעמוד, ויופיע כפתור וואטסאפ עם הודעה מוכנה; הפרטים יישלחו רק אם תלחצו עליו ואז ״שלח״.</span></div></li>
-          <li><span class="n">2</span><div><b>ב־1 בינואר המכירה נפתחת</b><span>המכירה תיפתח ב־1 בינואר 2027 בשעה 09:00, ואז ייחשף מחיר ההשקה המיוחד.</span></div></li>
+          <li><span class="n">1</span><div><b>מצטרפים לרשימת ההמתנה</b><span>מזינים שם וטלפון <a href="#free-lesson" style="color:var(--gold);font-weight:700">בטופס שיעור 12</a> ולוחצים על הכפתור. השיעור נפתח מיד בעמוד, ויופיע כפתור וואטסאפ עם הודעה מוכנה; הפרטים יישלחו רק אם תלחצו עליו ואז ״שלח״.</span></div></li>
+          <li><span class="n">2</span><div><b>מקבלים עדכון בהשקה</b><span>כשההרשמה תיפתח נעדכן אתכם, ואז ייחשף מחיר ההשקה המיוחד.</span></div></li>
           <li><span class="n">3</span><div><b>מתחילים ללמוד</b><span>גישה ללא הגבלה לכל 25 השיעורים מהטלפון או מהמחשב, בקצב שלכם, ותעודת סיום אישית בסוף.</span></div></li>
         </ol>
-        <a class="btn ghost" href="#free-lesson" style="width:100%;margin-top:26px">בינתיים: צפו בשיעור 12 בחינם</a>
+        <a class="btn ghost" href="#free-lesson" style="width:100%;margin-top:26px">הצטרפו לרשימת ההמתנה</a>
       </div>
     </div>
   </div>
@@ -1270,7 +1267,7 @@ footer .brand{color:var(--ink)}
     <div class="faq">
       <details>
         <summary>מתי נפתחת ההרשמה וכמה זה עולה?</summary>
-        <p>המכירה נפתחת ב־1 בינואר 2027 בשעה 09:00, ואז ייחשף מחיר ההשקה המיוחד. בינתיים נרשמים לרשימת ההשקה וצופים בשיעור 12 בחינם לאחר הזנת שם, טלפון ומייל ולחיצה על הכפתור כאן בעמוד.</p>
+        <p>ההשקה בקרוב, ואז ייחשף מחיר ההשקה המיוחד. בינתיים נרשמים לרשימת ההמתנה וצופים בשיעור 12 בחינם לאחר הזנת שם, טלפון ומייל ולחיצה על הכפתור כאן בעמוד.</p>
       </details>
       <details>
         <summary>איך לומדים?</summary>
@@ -1296,7 +1293,7 @@ footer .brand{color:var(--ink)}
 <footer>
   <div class="wrap">
     <div class="brand">ALL IN ONE<small>ACADEMY</small></div>
-    <p>קורס מכירות · 25 שיעורים · סתיו נחמיאס · ההשקה ב־1.1.2027 בשעה 09:00</p>
+    <p>קורס מכירות · 25 שיעורים · סתיו נחמיאס · ההשקה בקרוב</p>
     <p><a href="https://allinonegroup.co.il/" style="color:var(--gold);font-weight:700;text-decoration:none">חזרה ל־ALL IN ONE GROUP</a></p>
     <p style="font-size:.82rem;opacity:.85"><a href="./terms.html" style="color:var(--muted);text-decoration:none">תקנון</a> · <a href="./privacy.html" style="color:var(--muted);text-decoration:none">מדיניות פרטיות</a> · <a href="./cancellation.html" style="color:var(--muted);text-decoration:none">מדיניות ביטולים</a></p>
     <a href="#free-lesson" style="color:var(--gold);font-weight:700;text-decoration:none;padding:10px 2px">צפו בשיעור 12 בחינם ←</a>
@@ -1312,9 +1309,7 @@ footer .brand{color:var(--ink)}
 
 <script>
 (function(){
-  var openAt = Date.parse("2027-01-01T09:00:00+02:00"); /* פתיחת מכירה: 1.1.2027 בשעה 09:00, שעון ישראל */
-
-  /* LAUNCH-1-1-2027-0900: locked purchase path. Stays hidden unless enabled + Grow URL + after 09:00 on 1.1.2027 */
+  /* Locked purchase path. Stays hidden unless enabled + Grow URL. Sales stay closed until explicit approval. */
   var launchBuy = document.getElementById('launchBuy');
   function launchGrowUrl(){
     if(!launchBuy) return '';
@@ -1323,7 +1318,7 @@ footer .brand{color:var(--ink)}
     return /^https:\/\//.test(u) ? u : '';
   }
   function launchOpen(){
-    return !!launchBuy && launchBuy.getAttribute('data-launch-enabled') === 'true' && !!launchGrowUrl() && Date.now() >= openAt;
+    return !!launchBuy && launchBuy.getAttribute('data-launch-enabled') === 'true' && !!launchGrowUrl();
   }
   function syncLaunchBuy(){
     if(!launchBuy) return;
@@ -1358,21 +1353,6 @@ footer .brand{color:var(--ink)}
       }
     });
   });
-
-  /* ספירה לאחור לפתיחת המכירה */
-  function pad(n){ return (n < 10 ? '0' : '') + n; }
-  function setAll(attr, value){
-    document.querySelectorAll('[' + attr + ']').forEach(function(el){ el.textContent = value; });
-  }
-  function tickCountdown(){
-    var diff = Math.max(0, openAt - Date.now());
-    setAll('data-cd-days', Math.floor(diff / 86400000));
-    setAll('data-cd-hours', pad(Math.floor(diff / 3600000) % 24));
-    setAll('data-cd-mins', pad(Math.floor(diff / 60000) % 60));
-    setAll('data-cd-secs', pad(Math.floor(diff / 1000) % 60));
-  }
-  tickCountdown();
-  setInterval(tickCountdown, 1000);
 
   /* פס קנייה דביק במובייל */
   var bar = document.querySelector('.sticky-cta');
@@ -1554,7 +1534,7 @@ footer .brand{color:var(--ink)}
       'שם: ' + name + '\n' +
       'טלפון: ' + phone + '\n' +
       (email ? 'אימייל: ' + email + '\n' : '') +
-      'נרשמתי באתר לשיעור 12 חינם ("שפה מכירתית"). אשמח לעדכון כשהמכירה נפתחת ב-1 בינואר.';
+      'נרשמתי באתר לשיעור 12 חינם ("שפה מכירתית"). אני רוצה להצטרף לרשימת ההמתנה לאקדמיה ולקבל עדכון כשההרשמה תיפתח.';
     var wa = document.getElementById('waFallback');
     wa.href = 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(msg);
 
